@@ -60,6 +60,13 @@ def api_key() -> str | None:
     return ss.get("api_key") or None
 
 
+def has_key() -> bool:
+    return bool(api_key() or config.GEMINI_API_KEY)
+
+
+NEED_KEY = "Paste your free Gemini API key in the sidebar first (the demo works without one)."
+
+
 def explain_error(e: Exception) -> str:
     if isinstance(e, config.ConfigError):
         return "A Gemini API key is needed for this step. Paste your free key in the sidebar."
@@ -137,6 +144,9 @@ def input_screen():
     ss.keywords_text = ss.broad_text = ""
     if manual:
         go("competitors", comps=[{"name": "", "website": "", "reason": ""}])
+    if not has_key():
+        st.error(NEED_KEY, icon="🔑")
+        return
     try:
         with st.spinner("Asking the AI for competitors and checking their websites..."), gemini_client.use_key(api_key()):
             found = suggest_competitors(ss.company, ss.website or None, ss.about or None)
@@ -209,6 +219,9 @@ def competitor_screen():
                  for _, r in edited.iterrows() if str(r["name"] or "").strip() and str(r["name"]) != "None"]
         if not comps:
             st.error("Add at least one competitor.")
+            return
+        if not has_key():   # check before any site is visited, not after the downloads
+            st.error(NEED_KEY, icon="🔑")
             return
         ss.comps = [{**c, "reason": ""} for c in comps]
         go("running", run_args={"company": ss.company, "competitors": comps, "website": ss.website,

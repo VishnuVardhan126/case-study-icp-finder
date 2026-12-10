@@ -2,7 +2,7 @@
 
 **Type your company name. Find out which companies buy from your competitors, and why, from the competitors' own public case studies.**
 
-**Live demo:** _coming soon (link added after deployment)_ · opens on a saved example, no sign-up or API key needed.
+**▶ Live demo: [case-study-icp-finder.streamlit.app](https://case-study-icp-finder-zevtddnqkgqeturasfastc.streamlit.app/)** · opens on a saved example, no sign-up or API key needed. (If it says the app is asleep, click the button to wake it up: it takes about 30 seconds.)
 
 ![Demo: View demo, then Summary, Charts and Switch stories](docs/demo.gif)
 
@@ -118,14 +118,14 @@ Also always on:
 - **Google Gemini** (free tier, `google-genai` SDK, structured JSON output, temperature 0)
 - **requests + BeautifulSoup + lxml** (sitemaps, links), **trafilatura** (clean story text)
 - **Playwright** (optional: fallback for JavaScript pages, chart PNGs, PDF report)
-- **unittest**: 115 tests, no internet or API key needed
+- **unittest**: 116 tests, no internet or API key needed
 
 ## Run it locally
 
 You need Python 3.11+ and a free Gemini API key from [aistudio.google.com/apikey](https://aistudio.google.com/apikey). The demo works without a key.
 
 ```bash
-git clone https://github.com/<your-username>/case-study-icp-finder.git
+git clone https://github.com/VishnuVardhan126/case-study-icp-finder.git
 cd case-study-icp-finder
 python -m venv .venv
 .venv\Scripts\activate            # macOS/Linux: source .venv/bin/activate

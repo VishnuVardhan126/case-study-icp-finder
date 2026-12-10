@@ -83,6 +83,16 @@ class CloudAppTest(unittest.TestCase):
         # the key box is shown (no server key in the cloud)
         self.assertEqual(len(at.sidebar.text_input), 1)
 
+    def test_no_key_asks_for_key_before_any_work(self):
+        with cloud(), mock.patch("competitors.suggest_competitors") as suggest:
+            at = self.run_app()
+            at.sidebar.button[1].click().run()          # New analysis
+            next(t for t in at.text_input if t.label.startswith("Company name")).input("Freshdesk")
+            next(b for b in at.button if b.label == "Suggest competitors").click().run()
+        self.assertFalse(at.exception)
+        self.assertTrue(any("Gemini API key" in e.value for e in at.error))
+        suggest.assert_not_called()
+
     def test_local_opens_on_input(self):
         at = self.run_app()
         self.assertFalse(at.exception)

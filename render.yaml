@@ -1,0 +1,18 @@
+# Render Blueprint for the website's backend (FastAPI, free plan).
+# Render: New > Blueprint > pick this repo. No secrets here: visitors bring their own Gemini key.
+services:
+  - type: web
+    name: icp-finder-api
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements-api.txt
+    startCommand: uvicorn api.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.13.4
+      - key: ICP_CLOUD          # cloud limits (10 pages, max 30), no browser, never a server key
+        value: "1"
+      - key: ALLOWED_ORIGINS    # only the website may call the API
+        value: https://case-study-icp-finder.vercel.app

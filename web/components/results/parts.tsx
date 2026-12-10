@@ -142,7 +142,7 @@ export function StatCard({ label, value, sub }: { label: React.ReactNode; value:
   );
 }
 
-export function DownloadMenu({ downloads }: { downloads: Results["downloads"] }) {
+export function DownloadMenu({ downloads, canPrint = false }: { downloads: Results["downloads"]; canPrint?: boolean }) {
   const [open, setOpen] = useState(false);
   const ref = useRef<HTMLDivElement>(null);
   useEffect(() => {
@@ -157,7 +157,8 @@ export function DownloadMenu({ downloads }: { downloads: Results["downloads"] })
       document.removeEventListener("keydown", close);
     };
   }, [open]);
-  if (!downloads.length) return null;
+  const printItem = canPrint && !downloads.some((d) => d.file === "report.pdf");
+  if (!downloads.length && !printItem) return null;
   return (
     <div className="relative" ref={ref}>
       <button
@@ -174,6 +175,20 @@ export function DownloadMenu({ downloads }: { downloads: Results["downloads"] })
       </button>
       {open && (
         <div role="menu" className="absolute right-0 z-40 mt-2 w-60 rounded-xl border border-slate-200 bg-white p-1.5 shadow-lg">
+          {printItem && (
+            <button
+              type="button"
+              role="menuitem"
+              onClick={() => {
+                setOpen(false);
+                setTimeout(() => window.print(), 50);
+              }}
+              className="block w-full rounded-lg px-3 py-2 text-left hover:bg-slate-50 focus:bg-slate-50"
+            >
+              <div className="text-sm font-medium text-slate-800">PDF report</div>
+              <div className="text-xs text-slate-500">Print this page, or choose &ldquo;Save as PDF&rdquo;</div>
+            </button>
+          )}
           {downloads.map((d) => (
             <a
               key={d.file}

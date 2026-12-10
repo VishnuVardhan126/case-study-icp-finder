@@ -221,7 +221,7 @@ def check_facts_only(summary: list[str]) -> list[str]:
 # Claims about the user's product: price, speed, ease, quality. Allowed only when the
 # word is in what the user typed under "what you sell".
 CLAIM_RE = re.compile(r"\b(pric\w*|cheap\w*|afford\w*|cost-effective|superior\w*|faster|fastest|quick(?:er|est)|"
-                      r"easier|easiest|simpler|better|best|effortless\w*|seamless\w*|implementation|onboarding|"
+                      r"easier|easiest|simpler|best-in-class|effortless\w*|seamless\w*|implementation|onboarding|"
                       r"ROI|outperform\w*|unmatched|industry-leading|cutting-edge|world-class)\b", re.I)
 PRODUCT_NOUNS = r"(?:platform|product|solution|software|tool|capabilit(?:y|ies)|features?|offering)s?"
 CLAIM_VERBS = {"reduces", "reduce", "cuts", "cut", "saves", "save", "delivers", "deliver", "beats", "beat",
@@ -342,6 +342,7 @@ def claim_problems(sentence: str, company: str, about: str, terms: set[str] = fr
 
 
 NOT_SEEN_RE = re.compile(r"\bnot seen\b", re.I)
+NOT_SEEN_NEAR = 30   # characters between the group name and "not seen" ("Africa as a weak signal gap ")
 
 
 def not_seen_wrong(before: str, facts: dict, terms: set[str]) -> str:
@@ -352,7 +353,9 @@ def not_seen_wrong(before: str, facts: dict, terms: set[str]) -> str:
     spans = [(e, t) for t in terms for _, e in _spans(before, t, ignore_case=len(t) >= 6 and " " in t)]
     if not spans:
         return ""
-    last = max(spans)[1]
+    end, last = max(spans)
+    if len(before) - end > NOT_SEEN_NEAR:   # "...Africa while treating other markets as not seen": not about Africa
+        return ""
     return "" if last in zero else last
 
 
@@ -524,6 +527,7 @@ def group_members(df) -> dict[str, set[str]]:
     return groups
 
 
+LIST_GAP_RE = re.compile(r"\s*(?:,|,?\s+(?:and|or))\s*")   # between names in a list: ", " / " and " / ", or "
 SEP_RE = re.compile(r"\s*(?:/|&|\band\b)\s*", re.I)
 
 
@@ -566,8 +570,17 @@ def check_names(text: str, groups: dict[str, set[str]], customers: list[str]) ->
                       if sentence_start <= gs and ge <= s and not (gs <= s < ge) and g != name]
             if not before:
                 continue                      # no group in front of it: nothing to judge
-            group = max(before, key=lambda x: x[1])[2]
-            if name not in groups[group]:
+            # The closest group, plus groups listed right before it ("North America, Europe, and
+            # Middle East & Africa ... such as A, B, C": A may belong to any of the three).
+            chain = sorted(before, key=lambda x: x[1], reverse=True)
+            listed = [chain[0]]
+            for gs, ge, g in chain[1:]:
+                if LIST_GAP_RE.fullmatch(text[ge:listed[-1][0]]):
+                    listed.append((gs, ge, g))
+                else:
+                    break
+            group = listed[0][2]
+            if not any(name in groups[g] for _, _, g in listed):
                 flagged.append(f'"{name}" is not in "{group}"')
                 edits.append((e, " ⚠️[not in that group]"))
     for pos, rep in sorted(edits, reverse=True):

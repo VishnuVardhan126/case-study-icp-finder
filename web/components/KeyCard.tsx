@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useId, useState } from "react";
+import { API_URL } from "@/lib/api";
 import { checkGeminiKey } from "@/lib/gemini";
 import { KEY_STORAGE } from "@/lib/site";
 
@@ -16,6 +17,7 @@ export function KeyCard() {
   async function start(e: React.FormEvent) {
     e.preventDefault();
     setState({ status: "checking" });
+    if (API_URL) fetch(API_URL + "/api/health", { cache: "no-store" }).catch(() => {}); // wake the free server early
     const res = await checkGeminiKey(key);
     if (!res.ok) {
       setState({ status: "error", message: res.message });
@@ -43,7 +45,7 @@ export function KeyCard() {
               type={show ? "text" : "password"}
               autoComplete="off"
               spellCheck={false}
-              placeholder="AIza…"
+              placeholder="Paste your key"
               value={key}
               onChange={(e) => {
                 setKey(e.target.value);
@@ -106,7 +108,7 @@ export function KeyCard() {
         <svg className="mt-px h-3.5 w-3.5 shrink-0" viewBox="0 0 20 20" fill="currentColor" aria-hidden>
           <path fillRule="evenodd" d="M10 2a4 4 0 0 0-4 4v2H5a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h10a1 1 0 0 0 1-1V9a1 1 0 0 0-1-1h-1V6a4 4 0 0 0-4-4Zm2 6V6a2 2 0 1 0-4 0v2h4Z" />
         </svg>
-        Kept only in this browser tab. Start makes one tiny test call to Google to check it. Never saved on any server.
+        Kept only in this browser tab. Start makes one tiny test call to Google to check it. During an analysis our server uses it in memory, then forgets it: never saved or logged.
       </p>
 
       <details open className="group mt-5 rounded-xl bg-slate-50 px-4 py-3">

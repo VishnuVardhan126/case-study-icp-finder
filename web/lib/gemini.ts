@@ -6,7 +6,7 @@ export type KeyCheck =
 
 const MESSAGES = {
   empty: "Paste your Gemini API key first.",
-  format: "That doesn't look like a Gemini key. Keys start with \"AIza\" and have no spaces.",
+  format: "That doesn't look like a Gemini key. Copy the whole key from Google AI Studio, with no spaces.",
   invalid: "Google didn't accept this key. Check it was copied whole.",
   denied: "This key can't use Gemini. Create one at aistudio.google.com/apikey and try again.",
   quota: "Your free Gemini quota is used up for now. Try again tomorrow, or use another key.",
@@ -21,7 +21,8 @@ const fail = (kind: keyof typeof MESSAGES): KeyCheck => ({ ok: false, kind, mess
 export function keyShapeError(raw: string): KeyCheck | null {
   const key = raw.trim();
   if (!key) return fail("empty");
-  if (!/^AIza[0-9A-Za-z_-]{20,}$/.test(key)) return fail("format");
+  // Both formats: the older "AIza..." and the newer "AQ.Ab8..." keys. Google decides if it's valid.
+  if (!/^[0-9A-Za-z_.-]{20,200}$/.test(key)) return fail("format");
   return null;
 }
 

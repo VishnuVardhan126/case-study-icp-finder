@@ -51,7 +51,7 @@ function fmtDate(iso: string) {
   return isNaN(d.getTime()) ? iso : d.toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" });
 }
 
-export function ResultsView({ data: d, isDemo = false }: { data: Results; isDemo?: boolean }) {
+export function ResultsView({ data: d, isDemo = false, canPrint = false }: { data: Results; isDemo?: boolean; canPrint?: boolean }) {
   const active = useActiveSection();
   const sec = (k: string) => d.sections.find((s) => s.key === k);
   const t = d.tables;
@@ -63,7 +63,7 @@ export function ResultsView({ data: d, isDemo = false }: { data: Results; isDemo
   return (
     <>
       <SiteHeader sticky>
-        <Link href="/" className="hidden rounded-md px-3 py-2 text-slate-600 hover:bg-slate-50 hover:text-slate-900 sm:block">
+        <Link href="/new" className="hidden rounded-md px-3 py-2 text-slate-600 hover:bg-slate-50 hover:text-slate-900 sm:block">
           New analysis
         </Link>
       </SiteHeader>
@@ -85,10 +85,10 @@ export function ResultsView({ data: d, isDemo = false }: { data: Results; isDemo
               </p>
             </div>
             <div className="no-print flex items-center gap-2">
-              <Link href="/" className="h-10 rounded-lg border border-slate-300 bg-white px-4 text-sm font-medium leading-10 text-slate-800 hover:bg-slate-50">
-                Start your own
+              <Link href={isDemo ? "/" : "/new"} className="h-10 rounded-lg border border-slate-300 bg-white px-4 text-sm font-medium leading-10 text-slate-800 hover:bg-slate-50">
+                {isDemo ? "Start your own" : "New analysis"}
               </Link>
-              <DownloadMenu downloads={d.downloads} />
+              <DownloadMenu downloads={d.downloads} canPrint={canPrint} />
             </div>
           </div>
 

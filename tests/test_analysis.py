@@ -329,6 +329,15 @@ class AdviceCheckTests(unittest.TestCase):
         bad = {"gaps": "Treat Retail & E-commerce as a gap not seen in this sample."}   # it has 1 row
         self.assertTrue(any("not seen" in p for p in self.problems(bad)))
 
+    def test_no_false_alarms_from_a_small_live_run(self):
+        # Real r8 text from a 3-case-study test run (2026-12-10) that was wrongly flagged.
+        self.assertEqual(self.problems({"regions": "North America: 3 of 6.", "regions_advice":
+                                        "Test your messaging in North America to see which region responds best."}), [])
+        zero = self.facts["gaps"]["not_seen_industries"][0]
+        self.assertEqual(self.problems({"gaps": f"Retail & E-commerce has 1 of 6; {zero} is not seen.",
+                                        "gaps_advice": "Explore openings in Retail & E-commerce while treating "
+                                                       "unrepresented markets as not seen in this sample."}), [])
+
     def test_flagged_sentence_is_marked_and_retried_once(self):
         calls = []
 
@@ -402,6 +411,15 @@ class NameCheckTests(unittest.TestCase):
         self.assertEqual(fl, [])
         _, fl = report.check_names("Efficiency and automation results, as at Bolt.", groups, ["Bolt"])
         self.assertEqual(fl, ['"Bolt" is not in "Efficiency / automation"'])
+
+    def test_customers_after_a_list_of_groups(self):
+        groups = {"North America": {"Acme"}, "Europe": {"Beta"}, "APAC": {"Gamma"}, "Enterprise": {"Delta"}}
+        cust = ["Acme", "Beta", "Gamma", "Delta"]
+        _, flagged = report.check_names("North America, Europe, and APAC each appear once, such as Acme, Beta and Gamma.",
+                                        groups, cust)
+        self.assertEqual(flagged, [], "any group of the list counts")
+        _, flagged = report.check_names("Enterprise wins in APAC, such as Delta.", groups, cust)
+        self.assertEqual(len(flagged), 1, "not a list ('wins in'): only the closest group counts")
 
     def test_nearest_group_in_same_sentence_only(self):
         _, fl = report.check_names("Enterprise is rare. Acme is a good story.", self.groups, self.names)

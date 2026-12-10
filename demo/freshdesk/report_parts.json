@@ -1,0 +1,68 @@
+{
+ "text": {
+  "summary": [
+   "Case studies show that Software & SaaS represents 26 of 88 (30%) of competitor wins.",
+   "Support departments account for 37 of 88 (42%) of competitor wins.",
+   "Manager / Lead seniority represents 25 of 88 (28%) of competitor wins.",
+   "Efficiency / automation is cited in 61 of 88 (69%) of competitor case studies.",
+   "Fragmented Systems and Silos is noted as a problem in 37 of 88 (42%) of competitor case studies."
+  ],
+  "industries": "Competitors win most often in Software & SaaS such as Bitfocus, AI21 Labs, and DFIN, as well as Financial Services & Fintech such as Katapult, 3Commas, and Asaas. You should build targeted messaging addressing software and financial workflows to counter these competitor strongholds. Note that Healthcare & Life Sciences such as FitForMe, Dental Intelligence, and Birdie Care is a weak signal at 3 of 88 (3%), so exercise caution before prioritizing this sector.",
+  "sizes": "The size data is too thin for a strong size recommendation, showing 45 of 88 (51%) known sizes. Competitors win deals across Enterprise such as Amadori, Bluesun Hotels & Resorts, and Boyd Corporation, and Mid-Market such as Bitfocus, Camplify, and Checkwriters. You should collect more firmographic data on your target accounts to establish a clearer size-based strategy.",
+  "regions": "Competitors win frequently in North America such as Bitfocus, Code for America, and DFIN, and Europe such as Amadori, 3Commas, and Nortek. You should align your regional sales campaigns to target these two geographic areas where case studies are most concentrated. Note that Middle East & Africa such as AI21 Labs is a weak signal at 1 of 88 (1%), meaning it is not a primary geographic strength.",
+  "personas": "Competitors win primarily when selling to Support departments such as ISSA, 3Commas, and BGL, and Manager / Lead seniority such as Bluesun Hotels & Resorts, Appliances Online, and BGL. You should tailor your pitches directly to support managers who feel the immediate impact of ticket volumes. Engage these personas by highlighting how your tools reduce support backlogs and improve daily workflows.",
+  "pains": "Competitors win by solving Fragmented Systems and Silos such as Amadori, Appliances Online, and Asaas, and Rapid Business Growth such as Bitfocus, 3Commas, and Asaas. You should position your help desk software as a unified omnichannel solution that eliminates disconnected tools. Emphasize how your platform handles high ticket volumes smoothly when businesses experience rapid scaling.",
+  "proof": "Competitors use metrics like Efficiency / automation seen in Amadori, 3Commas, and Asaas, and Time saved / speed seen in Bitfocus, AI21 Labs, and Asaas to validate their wins. You should incorporate similar speed and efficiency benchmarks into your customer success stories. Highlight specific figures like Code for America increasing conversations received by 300% to prove high-volume capability.",
+  "competitors": "Competitors include HubSpot, Intercom, and Zendesk, with Zendesk previously used by 16 of 88 (18%) of these accounts such as Bluesun Hotels & Resorts, 3Commas, and Camplify. HubSpot wins heavily in Enterprise at 13 of 29 (45%), while Intercom shows no clear top size with 4 values tied at 1 of 30 (3%) each, making Intercom's size data a weak signal. You should build displacement campaigns specifically targeting accounts currently using Zendesk or migrating away from HubSpot and Intercom.",
+  "gaps": "Competitor case studies show gaps in sectors like Real Estate & Construction at 0 of 88 (0%) and Transportation & Logistics such as a single win at 1 of 88 (1%). You should explore these underserved industries where competitors have a minimal public footprint. Additionally, target regions with low representation such as India at 0 of 88 (0%) to capture unaddressed market demand."
+ },
+ "confidence_md": "- **Sample:** 88 case studies. This is the competitors' own marketing: it shows who they *choose to show*, not their whole customer base.\n- **Sampling per competitor** (at most 30 per competitor, not all of them):\n  - Zendesk: 29 used of 359 found (newest by sitemap date).\n  - Intercom: 30 used of 43 found (first in sitemap order (no dates)).\n  - HubSpot: 29 used of 428 found (most relevant to the keywords: read the newest 428 and scored them; 162 of 428 screened pages matched the keywords).\n  - ServiceNow: **not in this report**: the site blocks automated visitors, so nothing could be read. Its customers are missing from every table.\n- **Relevance keywords** (pages were scored on these in the URL, title and page tags, plus mentions in the text): strong help desk, customer support, ticketing, omnichannel support, self service, ai agents, service hub, service cloud; broad (count less; a page with only these is used only to fill up): support. A competitor whose line above says *newest* was not filtered: its newest stories were used as they are.\n- **Skipped pages:** 1 page(s) were not used (not a case study, or the vendor's story about itself); see skipped_pages.csv.\n- **Unknown per field** (the page did not say it):\n\n| Field | Unknown |\n|---|---|\n| industry_category | 0 of 88 (0%) |\n| company_size_bucket | 70 of 88 (80%) |\n| size_label | 59 of 88 (67%) |\n| region | 18 of 88 (20%) |\n| buyer_job_title | 4 of 88 (5%) |\n| buyer_department | 3 of 88 (3%) |\n| problem_before | 0 of 88 (0%) |\n| trigger | 1 of 88 (1%) |\n| previous_tool | 36 of 88 (41%) |\n| size (band or label) | 43 of 88 (49%) |\n| key_metrics (none) | 1 of 88 (1%) |\n\n- **Inferred industries** (the page never names an industry; category picked from what the company does): 1 of 88: Canva (Zendesk, Software & SaaS). Run with --exclude-inferred to leave them out.\n- **Company size:** known for 45 of 88 (51%) (employee band or the page's size label). Too thin for strong size advice (at least 60% of rows need a known size).\n- **Weak signal** = fewer than 5 case studies. Small groups and 'gaps' can be chance: one more scrape could change them.\n- **How results were grouped:** result types use keyword rules in analysis.py (no AI); problem and trigger themes were named and assigned by Gemini in one cached call, then counted by code.\n  - Theme check found: id 18 (SPOC Automation) used a theme name that is not in the list; id 21 (Sticos) used a theme name that is not in the list; id 28 (Youth on Course) used a theme name that is not in the list; id 29 (3Commas) used a theme name that is not in the list; id 31 (AgriWebb) used a theme name that is not in the list; id 41 (Fresh Technology) used a theme name that is not in the list; id 46 (Living Spaces) used a theme name that is not in the list; id 47 (Mebit) used a theme name that is not in the list; id 50 (Otus) used a theme name that is not in the list; id 55 (Rebag) used a theme name that is not in the list; id 66 (GiveDirectly) used a theme name that is not in the list; id 74 (Perk) used a theme name that is not in the list; id 80 (Serasa Experian) used a theme name that is not in the list; id 81 (Solo by MYOB) used a theme name that is not in the list\n- **Buyer department is almost never 'unknown'** (3 of 88 (3%)): Gemini picks one even when the page only describes a team. Treat it as softer than job title.\n- **Checks on the AI-written text:** every number was compared with the tables and every customer name with the data. Nothing needed correcting. Nothing flagged.",
+ "fixed": [],
+ "flagged": [],
+ "sampling": [
+  {
+   "competitor": "Zendesk",
+   "slug": "zendesk",
+   "status": "ok",
+   "found": 359,
+   "used": 29,
+   "how": "newest by sitemap date",
+   "mode": "newest",
+   "limit": 30,
+   "notes": ""
+  },
+  {
+   "competitor": "Intercom",
+   "slug": "intercom",
+   "status": "ok",
+   "found": 43,
+   "used": 30,
+   "how": "first in sitemap order (no dates)",
+   "mode": "newest",
+   "limit": 30,
+   "notes": "Found case studies in customer sitemaps; skipped 7 other sitemaps."
+  },
+  {
+   "competitor": "HubSpot",
+   "slug": "hubspot",
+   "status": "ok",
+   "found": 428,
+   "used": 29,
+   "how": "most relevant to the keywords: read the newest 428 and scored them; 162 of 428 screened pages matched the keywords",
+   "mode": "relevant",
+   "limit": 30,
+   "notes": ""
+  },
+  {
+   "competitor": "ServiceNow",
+   "slug": "servicenow",
+   "status": "blocked",
+   "found": 0,
+   "used": 0,
+   "how": "first in sitemap order (no dates)",
+   "mode": "newest",
+   "limit": 30,
+   "notes": "Homepage with requests: timeout (no answer); Homepage with browser too: HTTP 403"
+  }
+ ]
+}

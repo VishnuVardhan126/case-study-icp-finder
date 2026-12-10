@@ -1,0 +1,6 @@
+[browser]
+gatherUsageStats = false
+
+[client]
+# Hide the developer menu (Deploy, Rerun...) for visitors.
+toolbarMode = "minimal"

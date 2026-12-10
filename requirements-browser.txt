@@ -1,0 +1,6 @@
+# Optional, for running on your own computer: the browser fallback for JavaScript pages,
+# chart PNGs and the PDF report. The app works without it (HTML charts, no PDF).
+#   pip install -r requirements-browser.txt
+#   python -m playwright install chromium
+-r requirements.txt
+playwright==1.65.3

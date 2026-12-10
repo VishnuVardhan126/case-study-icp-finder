@@ -1,0 +1,4215 @@
+{
+  "competitor": "HubSpot",
+  "slug": "hubspot",
+  "mode": "relevant",
+  "limit": 30,
+  "keywords": [
+    "help desk",
+    "customer support",
+    "ticketing",
+    "omnichannel support",
+    "self service",
+    "ai agents",
+    "service hub",
+    "service cloud"
+  ],
+  "broad_keywords": [
+    "support"
+  ],
+  "found": 428,
+  "screened": 428,
+  "dated": true,
+  "note": "162 of 428 screened pages matched the keywords",
+  "selected": [
+    {
+      "url": "https://www.hubspot.com/case-studies/youth-on-course",
+      "title": "Youth on Course",
+      "date": "2026-08-07",
+      "score": 20,
+      "strong": [
+        "help desk",
+        "ticketing",
+        "service hub",
+        "support"
+      ],
+      "text_hits": 21
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/oolio",
+      "title": "Oolio",
+      "date": "2025-12-19",
+      "score": 20,
+      "strong": [
+        "help desk",
+        "ticketing",
+        "service hub",
+        "support"
+      ],
+      "text_hits": 26
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/hubspot-on-service-hub",
+      "title": "HubSpot’s Customer Support Team Saves $2.3M in Annual Headcount With Service Hub",
+      "date": "2026-10-19",
+      "score": 17,
+      "strong": [
+        "customer support",
+        "service hub",
+        "support"
+      ],
+      "text_hits": 28
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/bitfocus-customer-agent",
+      "title": "Bitfocus Gave Caseworkers 40% of Their Time Back So More People Get the Help They Need",
+      "date": "2026-07-22",
+      "score": 17,
+      "strong": [
+        "ticketing",
+        "service hub",
+        "support"
+      ],
+      "text_hits": 26
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/kaplan",
+      "title": "Kaplan Streamlines Communications for Superior Customer Service, Reducing Response Times by 30% with Breeze",
+      "date": "2026-07-21",
+      "score": 17,
+      "strong": [
+        "ticketing",
+        "service hub",
+        "support"
+      ],
+      "text_hits": 17
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/checkwriters",
+      "title": "Checkwriters Grows Revenue by 20% After Salesforce Switch",
+      "date": "2026-07-14",
+      "score": 17,
+      "strong": [
+        "help desk",
+        "service hub",
+        "support"
+      ],
+      "text_hits": 18
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/sticos",
+      "title": "How Sticos Gave Accountants Instant Support and Their Clients Faster Results with HubSpot's Customer Agent",
+      "date": "2026-04-20",
+      "score": 17,
+      "strong": [
+        "ticketing",
+        "service hub",
+        "support"
+      ],
+      "text_hits": 29
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/fitforme",
+      "title": "Aircall x HubSpot: From Calls to Customers: FitForMe's Growth Story",
+      "date": "2026-03-26",
+      "score": 17,
+      "strong": [
+        "customer support",
+        "service hub",
+        "support"
+      ],
+      "text_hits": 11
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/inspectionxpert",
+      "title": "How HubSpot Helped InspectionXpert Decrease Support Tickets by 25%",
+      "date": "2025-12-19",
+      "score": 17,
+      "strong": [
+        "ticketing",
+        "service hub",
+        "support"
+      ],
+      "text_hits": 52
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/virtual-dental-care",
+      "title": "Virtual Dental Care Streamlines Business by Migrating to the HubSpot CRM Platform",
+      "date": "2025-12-19",
+      "score": 17,
+      "strong": [
+        "customer support",
+        "service hub",
+        "support"
+      ],
+      "text_hits": 12
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/sunsail-and-the-moorings",
+      "title": "Sunsail and The Moorings",
+      "date": "2025-12-19",
+      "score": 17,
+      "strong": [
+        "customer support",
+        "service hub",
+        "support"
+      ],
+      "text_hits": 15
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/swapfiets",
+      "title": "Swapfiets",
+      "date": "2025-12-19",
+      "score": 16,
+      "strong": [
+        "ticketing",
+        "service hub",
+        "support"
+      ],
+      "text_hits": 9
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/megaworld-lifestyle-malls",
+      "title": "Megaworld Lifestyle Malls",
+      "date": "2025-12-19",
+      "score": 15,
+      "strong": [
+        "ticketing",
+        "service hub"
+      ],
+      "text_hits": 9
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/camplify",
+      "title": "How Camplify Helps Hirers Hit the Road and Owners Keep Earning With Relevant Answers From HubSpot's Customer Agent",
+      "date": "2026-12-07",
+      "score": 14,
+      "strong": [
+        "service hub",
+        "support"
+      ],
+      "text_hits": 12
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/issa-customer-agent",
+      "title": "How ISSA Gets Answers 4x Faster for Aspiring Health & Fitness Professionals with HubSpot's Breeze Customer Agent",
+      "date": "2026-07-22",
+      "score": 14,
+      "strong": [
+        "service hub",
+        "support"
+      ],
+      "text_hits": 17
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/wilderness-motorhomes",
+      "title": "Wilderness Motorhomes | Case Study | APAC",
+      "date": "2026-06-18",
+      "score": 14,
+      "strong": [
+        "service hub",
+        "support"
+      ],
+      "text_hits": 11
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/synergym-customer-agent",
+      "title": "How Synergym Answers 85% of Member Questions Instantly While Opening a New Gym Every Week",
+      "date": "2026-06-17",
+      "score": 14,
+      "strong": [
+        "service hub",
+        "support"
+      ],
+      "text_hits": 10
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/riverside-insights-unified-crm",
+      "title": "How Riverside Insights Empowers Educators to Act in Time for Students",
+      "date": "2026-05-20",
+      "score": 14,
+      "strong": [
+        "service hub",
+        "support"
+      ],
+      "text_hits": 12
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/untold",
+      "title": "UNTOLD",
+      "date": "2025-12-19",
+      "score": 14,
+      "strong": [
+        "ticketing",
+        "service hub"
+      ],
+      "text_hits": 8
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/amadori",
+      "title": "AMADORI",
+      "date": "2025-12-19",
+      "score": 14,
+      "strong": [
+        "ticketing",
+        "service hub"
+      ],
+      "text_hits": 8
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/how-santa-cruz-bicycles-service-hub",
+      "title": "How Santa Cruz Bicycles Uses Service Hub to Scale Customer Happiness as They Grow",
+      "date": "2026-08-31",
+      "score": 13,
+      "strong": [
+        "service hub"
+      ],
+      "text_hits": 19
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/how-energysage-became-a-faster-more-trusted-partner-to-every-homeowner-going-solar-with-hubspot-agent-cli-cutting-weeks-of-work-to-a-single-day",
+      "title": "How EnergySage Became a Faster, More Trusted Partner to Every Homeowner Going Solar with HubSpot Agent CLI",
+      "date": "2026-06-26",
+      "score": 13,
+      "strong": [
+        "ticketing"
+      ],
+      "text_hits": 19
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/resellerratings",
+      "title": "ResellerRatings Increases New Customer Growth by 60% With the Help of the HubSpot CRM Platform",
+      "date": "2026-01-27",
+      "score": 13,
+      "strong": [
+        "service hub"
+      ],
+      "text_hits": 12
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/kuntze",
+      "title": "Kuntze Grows Its Team 66% with the HubSpot CRM Platform",
+      "date": "2025-12-19",
+      "score": 13,
+      "strong": [
+        "service hub"
+      ],
+      "text_hits": 16
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/boydcorporation",
+      "title": "Boyd Switches from Pardot and Captures 82% More High Quality Leads",
+      "date": "2025-12-19",
+      "score": 13,
+      "strong": [
+        "ticketing",
+        "service hub"
+      ],
+      "text_hits": 7
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/katapult",
+      "title": "Katapult Earns Consistent 4.4-Star Customer Reviews",
+      "date": "2025-12-19",
+      "score": 13,
+      "strong": [
+        "service hub"
+      ],
+      "text_hits": 21
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/spoc-automation",
+      "title": "SPOC Automation Increased Total Video Views by 968%",
+      "date": "2025-12-19",
+      "score": 13,
+      "strong": [
+        "service hub"
+      ],
+      "text_hits": 11
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/six-flow",
+      "title": "Six & Flow",
+      "date": "2025-12-19",
+      "score": 13,
+      "strong": [
+        "service hub"
+      ],
+      "text_hits": 11
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/bluesun-hotels-resorts",
+      "title": "Bluesun Hotels & Resorts",
+      "date": "2025-12-19",
+      "score": 13,
+      "strong": [
+        "service hub"
+      ],
+      "text_hits": 13
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/colnago",
+      "title": "Colnago",
+      "date": "2025-12-19",
+      "score": 13,
+      "strong": [
+        "customer support",
+        "service hub",
+        "support"
+      ],
+      "text_hits": 6
+    }
+  ],
+  "made_at": "2026-12-09T08:22:11+00:00",
+  "relevant": 162,
+  "backup": 53,
+  "scores": [
+    {
+      "url": "https://www.hubspot.com/case-studies/youth-on-course",
+      "score": 20,
+      "strong": [
+        "help desk",
+        "ticketing",
+        "service hub",
+        "support"
+      ],
+      "text_hits": 21,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/oolio",
+      "score": 20,
+      "strong": [
+        "help desk",
+        "ticketing",
+        "service hub",
+        "support"
+      ],
+      "text_hits": 26,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/hubspot-on-service-hub",
+      "score": 17,
+      "strong": [
+        "customer support",
+        "service hub",
+        "support"
+      ],
+      "text_hits": 28,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/bitfocus-customer-agent",
+      "score": 17,
+      "strong": [
+        "ticketing",
+        "service hub",
+        "support"
+      ],
+      "text_hits": 26,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/kaplan",
+      "score": 17,
+      "strong": [
+        "ticketing",
+        "service hub",
+        "support"
+      ],
+      "text_hits": 17,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/checkwriters",
+      "score": 17,
+      "strong": [
+        "help desk",
+        "service hub",
+        "support"
+      ],
+      "text_hits": 18,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/sticos",
+      "score": 17,
+      "strong": [
+        "ticketing",
+        "service hub",
+        "support"
+      ],
+      "text_hits": 29,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/fitforme",
+      "score": 17,
+      "strong": [
+        "customer support",
+        "service hub",
+        "support"
+      ],
+      "text_hits": 11,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/inspectionxpert",
+      "score": 17,
+      "strong": [
+        "ticketing",
+        "service hub",
+        "support"
+      ],
+      "text_hits": 52,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/virtual-dental-care",
+      "score": 17,
+      "strong": [
+        "customer support",
+        "service hub",
+        "support"
+      ],
+      "text_hits": 12,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/sunsail-and-the-moorings",
+      "score": 17,
+      "strong": [
+        "customer support",
+        "service hub",
+        "support"
+      ],
+      "text_hits": 15,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/swapfiets",
+      "score": 16,
+      "strong": [
+        "ticketing",
+        "service hub",
+        "support"
+      ],
+      "text_hits": 9,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/megaworld-lifestyle-malls",
+      "score": 15,
+      "strong": [
+        "ticketing",
+        "service hub"
+      ],
+      "text_hits": 9,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/camplify",
+      "score": 14,
+      "strong": [
+        "service hub",
+        "support"
+      ],
+      "text_hits": 12,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/issa-customer-agent",
+      "score": 14,
+      "strong": [
+        "service hub",
+        "support"
+      ],
+      "text_hits": 17,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/wilderness-motorhomes",
+      "score": 14,
+      "strong": [
+        "service hub",
+        "support"
+      ],
+      "text_hits": 11,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/synergym-customer-agent",
+      "score": 14,
+      "strong": [
+        "service hub",
+        "support"
+      ],
+      "text_hits": 10,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/riverside-insights-unified-crm",
+      "score": 14,
+      "strong": [
+        "service hub",
+        "support"
+      ],
+      "text_hits": 12,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/untold",
+      "score": 14,
+      "strong": [
+        "ticketing",
+        "service hub"
+      ],
+      "text_hits": 8,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/amadori",
+      "score": 14,
+      "strong": [
+        "ticketing",
+        "service hub"
+      ],
+      "text_hits": 8,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/how-santa-cruz-bicycles-service-hub",
+      "score": 13,
+      "strong": [
+        "service hub"
+      ],
+      "text_hits": 19,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/how-energysage-became-a-faster-more-trusted-partner-to-every-homeowner-going-solar-with-hubspot-agent-cli-cutting-weeks-of-work-to-a-single-day",
+      "score": 13,
+      "strong": [
+        "ticketing"
+      ],
+      "text_hits": 19,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/resellerratings",
+      "score": 13,
+      "strong": [
+        "service hub"
+      ],
+      "text_hits": 12,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/kuntze",
+      "score": 13,
+      "strong": [
+        "service hub"
+      ],
+      "text_hits": 16,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/boydcorporation",
+      "score": 13,
+      "strong": [
+        "ticketing",
+        "service hub"
+      ],
+      "text_hits": 7,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/katapult",
+      "score": 13,
+      "strong": [
+        "service hub"
+      ],
+      "text_hits": 21,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/spoc-automation",
+      "score": 13,
+      "strong": [
+        "service hub"
+      ],
+      "text_hits": 11,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/six-flow",
+      "score": 13,
+      "strong": [
+        "service hub"
+      ],
+      "text_hits": 11,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/bluesun-hotels-resorts",
+      "score": 13,
+      "strong": [
+        "service hub"
+      ],
+      "text_hits": 13,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/colnago",
+      "score": 13,
+      "strong": [
+        "customer support",
+        "service hub",
+        "support"
+      ],
+      "text_hits": 6,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/code41",
+      "score": 13,
+      "strong": [
+        "service hub"
+      ],
+      "text_hits": 13,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/konica-minolta",
+      "score": 12,
+      "strong": [
+        "customer support",
+        "support"
+      ],
+      "text_hits": 8,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/bisa-seguros-0",
+      "score": 11,
+      "strong": [
+        "service hub",
+        "support"
+      ],
+      "text_hits": 7,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/exp-realty-breeze-customer-agent",
+      "score": 11,
+      "strong": [
+        "service hub",
+        "support"
+      ],
+      "text_hits": 7,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/positec-group",
+      "score": 11,
+      "strong": [
+        "ticketing",
+        "service hub"
+      ],
+      "text_hits": 5,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/tekman-education",
+      "score": 11,
+      "strong": [
+        "support"
+      ],
+      "text_hits": 12,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/legartis-0",
+      "score": 11,
+      "strong": [
+        "service hub",
+        "support"
+      ],
+      "text_hits": 7,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/fantini-rubinetti",
+      "score": 11,
+      "strong": [
+        "ticketing",
+        "service hub"
+      ],
+      "text_hits": 5,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/take-note",
+      "score": 11,
+      "strong": [
+        "customer support",
+        "service hub",
+        "support"
+      ],
+      "text_hits": 4,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/convierte-m%C3%A1s",
+      "score": 11,
+      "strong": [
+        "service hub"
+      ],
+      "text_hits": 8,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/peakflo",
+      "score": 11,
+      "strong": [
+        "service hub"
+      ],
+      "text_hits": 8,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/middleby-corporation",
+      "score": 10,
+      "strong": [
+        "service hub",
+        "support"
+      ],
+      "text_hits": 6,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/telavox",
+      "score": 10,
+      "strong": [
+        "service hub"
+      ],
+      "text_hits": 7,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/precision",
+      "score": 10,
+      "strong": [],
+      "text_hits": 16,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/wilier-triestina",
+      "score": 10,
+      "strong": [],
+      "text_hits": 11,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/mindgram",
+      "score": 10,
+      "strong": [
+        "service hub"
+      ],
+      "text_hits": 7,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/jeeves",
+      "score": 10,
+      "strong": [],
+      "text_hits": 10,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/coachhub-0",
+      "score": 10,
+      "strong": [
+        "service hub"
+      ],
+      "text_hits": 7,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/plytix",
+      "score": 10,
+      "strong": [],
+      "text_hits": 10,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/exp-realty",
+      "score": 10,
+      "strong": [
+        "service hub"
+      ],
+      "text_hits": 7,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/sellics",
+      "score": 10,
+      "strong": [],
+      "text_hits": 20,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/startups/stories/customers/meandu",
+      "score": 10,
+      "strong": [],
+      "text_hits": 15,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/how-turno-turned-mountains-of-customer-data-into-guest-experiences-that-actually-deliver-with-hubspots-connector-for-claude",
+      "score": 9,
+      "strong": [],
+      "text_hits": 9,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/stella",
+      "score": 9,
+      "strong": [
+        "service hub"
+      ],
+      "text_hits": 6,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/smash-my-trash-case-study",
+      "score": 9,
+      "strong": [],
+      "text_hits": 9,
+      "relevant": false,
+      "backup": true
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/dentally",
+      "score": 9,
+      "strong": [
+        "service hub"
+      ],
+      "text_hits": 6,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/joyous",
+      "score": 9,
+      "strong": [
+        "service hub"
+      ],
+      "text_hits": 6,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/growth-tribe",
+      "score": 9,
+      "strong": [
+        "service hub"
+      ],
+      "text_hits": 6,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/marq",
+      "score": 8,
+      "strong": [
+        "service hub",
+        "support"
+      ],
+      "text_hits": 4,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/dopper",
+      "score": 8,
+      "strong": [],
+      "text_hits": 8,
+      "relevant": false,
+      "backup": true
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/allica-bank",
+      "score": 8,
+      "strong": [
+        "service hub"
+      ],
+      "text_hits": 5,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/gostudent-0",
+      "score": 8,
+      "strong": [
+        "service hub"
+      ],
+      "text_hits": 5,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/europe-express",
+      "score": 8,
+      "strong": [
+        "service hub"
+      ],
+      "text_hits": 5,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/von-poll",
+      "score": 8,
+      "strong": [
+        "service hub"
+      ],
+      "text_hits": 5,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/bruntwork",
+      "score": 8,
+      "strong": [
+        "service hub"
+      ],
+      "text_hits": 5,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/booxi",
+      "score": 8,
+      "strong": [
+        "service hub"
+      ],
+      "text_hits": 5,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/hungryhungry",
+      "score": 8,
+      "strong": [
+        "service hub"
+      ],
+      "text_hits": 5,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/medicalert-foundation-canada",
+      "score": 8,
+      "strong": [
+        "service hub"
+      ],
+      "text_hits": 5,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/trustquay",
+      "score": 8,
+      "strong": [
+        "service hub"
+      ],
+      "text_hits": 5,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/roofmaxx",
+      "score": 8,
+      "strong": [
+        "service hub"
+      ],
+      "text_hits": 5,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/startups/stories/customers/global-startup-awards",
+      "score": 8,
+      "strong": [
+        "support"
+      ],
+      "text_hits": 7,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/tradeprint-customer-agent",
+      "score": 7,
+      "strong": [
+        "service hub",
+        "support"
+      ],
+      "text_hits": 3,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/ving",
+      "score": 7,
+      "strong": [
+        "service hub"
+      ],
+      "text_hits": 4,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/hungryhungry-loop-marketing",
+      "score": 7,
+      "strong": [],
+      "text_hits": 7,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/hr-cloud",
+      "score": 7,
+      "strong": [],
+      "text_hits": 7,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/accommodation.co.uk",
+      "score": 7,
+      "strong": [],
+      "text_hits": 7,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/britishredcrosstraining",
+      "score": 7,
+      "strong": [
+        "service hub"
+      ],
+      "text_hits": 4,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/turnk",
+      "score": 7,
+      "strong": [
+        "support"
+      ],
+      "text_hits": 6,
+      "relevant": false,
+      "backup": true
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/yulife",
+      "score": 7,
+      "strong": [
+        "service hub"
+      ],
+      "text_hits": 4,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/eternal-works",
+      "score": 7,
+      "strong": [
+        "service hub",
+        "support"
+      ],
+      "text_hits": 3,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/commission-factory",
+      "score": 7,
+      "strong": [
+        "service hub",
+        "support"
+      ],
+      "text_hits": 3,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/vinomofo",
+      "score": 7,
+      "strong": [
+        "service hub"
+      ],
+      "text_hits": 4,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/allied-wire-and-cable",
+      "score": 7,
+      "strong": [
+        "service hub"
+      ],
+      "text_hits": 4,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/newcastle-university",
+      "score": 7,
+      "strong": [],
+      "text_hits": 7,
+      "relevant": false,
+      "backup": true
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/iex-group",
+      "score": 7,
+      "strong": [
+        "service hub"
+      ],
+      "text_hits": 4,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/esdes-business-school",
+      "score": 7,
+      "strong": [
+        "service hub"
+      ],
+      "text_hits": 4,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/prowly",
+      "score": 7,
+      "strong": [
+        "service hub"
+      ],
+      "text_hits": 4,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/helsinki-partners",
+      "score": 7,
+      "strong": [
+        "service hub",
+        "support"
+      ],
+      "text_hits": 3,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/pleo",
+      "score": 7,
+      "strong": [
+        "service hub"
+      ],
+      "text_hits": 4,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/lean-discovery-group",
+      "score": 7,
+      "strong": [
+        "service hub"
+      ],
+      "text_hits": 4,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/terrascope",
+      "score": 7,
+      "strong": [
+        "service hub"
+      ],
+      "text_hits": 4,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/mv-agusta",
+      "score": 7,
+      "strong": [
+        "service hub"
+      ],
+      "text_hits": 4,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/finalcad-0",
+      "score": 7,
+      "strong": [],
+      "text_hits": 7,
+      "relevant": false,
+      "backup": true
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/the-royal-mint",
+      "score": 7,
+      "strong": [
+        "service hub"
+      ],
+      "text_hits": 4,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/reed",
+      "score": 7,
+      "strong": [
+        "service hub"
+      ],
+      "text_hits": 4,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/ntucfirstcampus",
+      "score": 7,
+      "strong": [],
+      "text_hits": 7,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/international-schools-partnership",
+      "score": 7,
+      "strong": [
+        "service hub"
+      ],
+      "text_hits": 4,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/startups/case-studies/make-influence",
+      "score": 7,
+      "strong": [],
+      "text_hits": 7,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/momentive",
+      "score": 6,
+      "strong": [],
+      "text_hits": 6,
+      "relevant": false,
+      "backup": true
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/ignite-national",
+      "score": 6,
+      "strong": [
+        "service hub",
+        "support"
+      ],
+      "text_hits": 2,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/ekol-logistics",
+      "score": 6,
+      "strong": [
+        "service hub"
+      ],
+      "text_hits": 3,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/angel-city",
+      "score": 6,
+      "strong": [],
+      "text_hits": 6,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/mastermover",
+      "score": 6,
+      "strong": [
+        "service hub"
+      ],
+      "text_hits": 3,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/nutritional-coaching-institute-hubspot-payments",
+      "score": 6,
+      "strong": [
+        "service hub"
+      ],
+      "text_hits": 3,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/liquidity-services",
+      "score": 6,
+      "strong": [
+        "service hub"
+      ],
+      "text_hits": 3,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/smartpricing",
+      "score": 6,
+      "strong": [
+        "service hub"
+      ],
+      "text_hits": 3,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/mc-saatchi-group",
+      "score": 6,
+      "strong": [
+        "service hub"
+      ],
+      "text_hits": 3,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/functionly",
+      "score": 6,
+      "strong": [
+        "service hub"
+      ],
+      "text_hits": 3,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/cenareo",
+      "score": 6,
+      "strong": [
+        "service hub"
+      ],
+      "text_hits": 3,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/exodus-adventure-travel",
+      "score": 6,
+      "strong": [
+        "service hub"
+      ],
+      "text_hits": 3,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/easyship",
+      "score": 6,
+      "strong": [
+        "self service"
+      ],
+      "text_hits": 3,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/new-charter-technologies",
+      "score": 6,
+      "strong": [
+        "support"
+      ],
+      "text_hits": 5,
+      "relevant": false,
+      "backup": true
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/carprousa.com",
+      "score": 6,
+      "strong": [
+        "service hub",
+        "support"
+      ],
+      "text_hits": 2,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/fatebenefratelli",
+      "score": 6,
+      "strong": [],
+      "text_hits": 6,
+      "relevant": false,
+      "backup": true
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/instrumental-group-hubspot-payments",
+      "score": 6,
+      "strong": [],
+      "text_hits": 6,
+      "relevant": false,
+      "backup": true
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/tractable",
+      "score": 6,
+      "strong": [
+        "service hub"
+      ],
+      "text_hits": 3,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/askcody",
+      "score": 6,
+      "strong": [
+        "service hub"
+      ],
+      "text_hits": 3,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/aidexa",
+      "score": 6,
+      "strong": [
+        "service hub"
+      ],
+      "text_hits": 3,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/snapraise",
+      "score": 6,
+      "strong": [
+        "service hub"
+      ],
+      "text_hits": 3,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/tutorocean",
+      "score": 6,
+      "strong": [],
+      "text_hits": 6,
+      "relevant": false,
+      "backup": true
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/springernature",
+      "score": 6,
+      "strong": [
+        "customer support",
+        "support"
+      ],
+      "text_hits": 2,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/timelog",
+      "score": 6,
+      "strong": [
+        "service hub"
+      ],
+      "text_hits": 3,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/seedlegals",
+      "score": 6,
+      "strong": [
+        "service hub"
+      ],
+      "text_hits": 3,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/arc",
+      "score": 5,
+      "strong": [],
+      "text_hits": 5,
+      "relevant": false,
+      "backup": true
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/panoramic-doors-customer-agent",
+      "score": 5,
+      "strong": [
+        "service hub",
+        "support"
+      ],
+      "text_hits": 1,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/workvivo",
+      "score": 5,
+      "strong": [],
+      "text_hits": 5,
+      "relevant": false,
+      "backup": true
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/ideal-vorsorge",
+      "score": 5,
+      "strong": [
+        "service hub"
+      ],
+      "text_hits": 2,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/babbel",
+      "score": 5,
+      "strong": [
+        "service hub"
+      ],
+      "text_hits": 2,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/cambiobike",
+      "score": 5,
+      "strong": [
+        "support"
+      ],
+      "text_hits": 4,
+      "relevant": false,
+      "backup": true
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/reposit-power",
+      "score": 5,
+      "strong": [],
+      "text_hits": 5,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/winnie",
+      "score": 5,
+      "strong": [
+        "service hub"
+      ],
+      "text_hits": 2,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/rakuten-advertising",
+      "score": 5,
+      "strong": [
+        "service hub"
+      ],
+      "text_hits": 2,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/pure-bookkeeping",
+      "score": 5,
+      "strong": [
+        "service hub"
+      ],
+      "text_hits": 2,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/kaks.io-labs",
+      "score": 5,
+      "strong": [
+        "service hub"
+      ],
+      "text_hits": 2,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/colt",
+      "score": 5,
+      "strong": [],
+      "text_hits": 5,
+      "relevant": false,
+      "backup": true
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/xoxoday",
+      "score": 5,
+      "strong": [
+        "service hub"
+      ],
+      "text_hits": 2,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/d-velop",
+      "score": 5,
+      "strong": [
+        "service hub"
+      ],
+      "text_hits": 2,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/startups/stories/customers/papaya-global",
+      "score": 5,
+      "strong": [],
+      "text_hits": 5,
+      "relevant": false,
+      "backup": true
+    },
+    {
+      "url": "https://www.hubspot.com/startups/stories/customers/sleekflow",
+      "score": 5,
+      "strong": [
+        "support"
+      ],
+      "text_hits": 4,
+      "relevant": false,
+      "backup": true
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/motor",
+      "score": 4,
+      "strong": [
+        "ai agents"
+      ],
+      "text_hits": 1,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/startups/stories/customers/introw",
+      "score": 4,
+      "strong": [],
+      "text_hits": 4,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/startups/stories/customers/thoughtly",
+      "score": 4,
+      "strong": [],
+      "text_hits": 4,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/concierge-wealth-management-agent-builder",
+      "score": 4,
+      "strong": [
+        "service hub"
+      ],
+      "text_hits": 1,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/alacrity-solutions",
+      "score": 4,
+      "strong": [
+        "support"
+      ],
+      "text_hits": 3,
+      "relevant": false,
+      "backup": true
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/first-alliance-credit-union",
+      "score": 4,
+      "strong": [
+        "service hub"
+      ],
+      "text_hits": 1,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/myzone",
+      "score": 4,
+      "strong": [],
+      "text_hits": 4,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/agoda",
+      "score": 4,
+      "strong": [
+        "support"
+      ],
+      "text_hits": 3,
+      "relevant": false,
+      "backup": true
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/kahoot",
+      "score": 4,
+      "strong": [
+        "service hub"
+      ],
+      "text_hits": 1,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/obo",
+      "score": 4,
+      "strong": [
+        "support"
+      ],
+      "text_hits": 3,
+      "relevant": false,
+      "backup": true
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/apps-without-code-hubspot-payments",
+      "score": 4,
+      "strong": [
+        "service hub"
+      ],
+      "text_hits": 1,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/university-college-of-dublin-professional-academy",
+      "score": 4,
+      "strong": [
+        "service hub"
+      ],
+      "text_hits": 1,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/shore",
+      "score": 4,
+      "strong": [
+        "service hub"
+      ],
+      "text_hits": 1,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/fullstack-agency",
+      "score": 4,
+      "strong": [
+        "support"
+      ],
+      "text_hits": 3,
+      "relevant": false,
+      "backup": true
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/insights",
+      "score": 4,
+      "strong": [],
+      "text_hits": 4,
+      "relevant": false,
+      "backup": true
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/the-linux-foundation",
+      "score": 4,
+      "strong": [],
+      "text_hits": 4,
+      "relevant": false,
+      "backup": true
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/thought-leader-systems",
+      "score": 4,
+      "strong": [],
+      "text_hits": 4,
+      "relevant": false,
+      "backup": true
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/2030-builders-generates-80-roi-and-revolutionizes-sales-outreach-with-hubspot-starter-customer-platform",
+      "score": 4,
+      "strong": [
+        "service hub"
+      ],
+      "text_hits": 1,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/infinity",
+      "score": 4,
+      "strong": [
+        "customer support",
+        "support"
+      ],
+      "text_hits": 0,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/connectd",
+      "score": 4,
+      "strong": [
+        "service hub"
+      ],
+      "text_hits": 1,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/brauer",
+      "score": 4,
+      "strong": [],
+      "text_hits": 4,
+      "relevant": false,
+      "backup": true
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/igeolise",
+      "score": 4,
+      "strong": [],
+      "text_hits": 4,
+      "relevant": false,
+      "backup": true
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/flexmr",
+      "score": 4,
+      "strong": [
+        "service hub"
+      ],
+      "text_hits": 1,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/wingtra",
+      "score": 4,
+      "strong": [
+        "service hub"
+      ],
+      "text_hits": 1,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/smartbug",
+      "score": 4,
+      "strong": [
+        "service hub"
+      ],
+      "text_hits": 1,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/international-carwash-association-hubspot-payments",
+      "score": 4,
+      "strong": [],
+      "text_hits": 4,
+      "relevant": false,
+      "backup": true
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/loop-and-tie",
+      "score": 4,
+      "strong": [
+        "service hub"
+      ],
+      "text_hits": 1,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/how-first-crafted-a-global-digital-strategy-that-drives-impact",
+      "score": 4,
+      "strong": [],
+      "text_hits": 4,
+      "relevant": false,
+      "backup": true
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/salescommunications",
+      "score": 4,
+      "strong": [],
+      "text_hits": 4,
+      "relevant": false,
+      "backup": true
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/weightwatchers",
+      "score": 4,
+      "strong": [],
+      "text_hits": 4,
+      "relevant": false,
+      "backup": true
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/talent-garden",
+      "score": 4,
+      "strong": [
+        "service hub"
+      ],
+      "text_hits": 1,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/conte.it-prestiti",
+      "score": 4,
+      "strong": [],
+      "text_hits": 4,
+      "relevant": false,
+      "backup": true
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/hudl",
+      "score": 3,
+      "strong": [
+        "support"
+      ],
+      "text_hits": 2,
+      "relevant": false,
+      "backup": true
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/in-18-finds-ideal-clients-and-gets-paid-faster-with-hubspot",
+      "score": 3,
+      "strong": [],
+      "text_hits": 3,
+      "relevant": false,
+      "backup": true
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/2030-builders-hubspot-starter-customer-platform-drives-one-third-of-the-startup-2030-builders-total-revenue",
+      "score": 3,
+      "strong": [
+        "service hub"
+      ],
+      "text_hits": 0,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/teamwork.com",
+      "score": 3,
+      "strong": [
+        "service hub"
+      ],
+      "text_hits": 0,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/canceriq",
+      "score": 3,
+      "strong": [
+        "service hub"
+      ],
+      "text_hits": 0,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/mobilize.net-and-metrie",
+      "score": 3,
+      "strong": [
+        "service hub"
+      ],
+      "text_hits": 0,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/stax-payments-prospecting-agent",
+      "score": 3,
+      "strong": [
+        "support"
+      ],
+      "text_hits": 2,
+      "relevant": false,
+      "backup": true
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/g2",
+      "score": 3,
+      "strong": [
+        "service hub"
+      ],
+      "text_hits": 0,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/thomas-witt-consulting",
+      "score": 3,
+      "strong": [
+        "service hub"
+      ],
+      "text_hits": 0,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/dryft",
+      "score": 3,
+      "strong": [
+        "service hub"
+      ],
+      "text_hits": 0,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/autostore",
+      "score": 3,
+      "strong": [
+        "service hub"
+      ],
+      "text_hits": 0,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/garrett-metal-detectors",
+      "score": 3,
+      "strong": [
+        "service hub"
+      ],
+      "text_hits": 0,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/innova-schools-colombia",
+      "score": 3,
+      "strong": [],
+      "text_hits": 3,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/keepcup",
+      "score": 3,
+      "strong": [
+        "service hub"
+      ],
+      "text_hits": 0,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/studio-proper",
+      "score": 3,
+      "strong": [
+        "service hub"
+      ],
+      "text_hits": 0,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/unipart",
+      "score": 3,
+      "strong": [],
+      "text_hits": 3,
+      "relevant": false,
+      "backup": true
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/volopay",
+      "score": 3,
+      "strong": [],
+      "text_hits": 3,
+      "relevant": false,
+      "backup": true
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/aermec",
+      "score": 3,
+      "strong": [
+        "support"
+      ],
+      "text_hits": 2,
+      "relevant": false,
+      "backup": true
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/winbound",
+      "score": 3,
+      "strong": [
+        "service hub"
+      ],
+      "text_hits": 0,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/trussle",
+      "score": 3,
+      "strong": [
+        "service hub"
+      ],
+      "text_hits": 0,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/eclecticiq",
+      "score": 3,
+      "strong": [],
+      "text_hits": 3,
+      "relevant": false,
+      "backup": true
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/arduino",
+      "score": 3,
+      "strong": [],
+      "text_hits": 3,
+      "relevant": false,
+      "backup": true
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/inbound-fintech",
+      "score": 3,
+      "strong": [],
+      "text_hits": 3,
+      "relevant": false,
+      "backup": true
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/the-knowledge-academy",
+      "score": 3,
+      "strong": [
+        "service hub"
+      ],
+      "text_hits": 0,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/inbox-storage",
+      "score": 3,
+      "strong": [
+        "service hub"
+      ],
+      "text_hits": 0,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/uploan",
+      "score": 3,
+      "strong": [
+        "support"
+      ],
+      "text_hits": 2,
+      "relevant": false,
+      "backup": true
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/loginext",
+      "score": 3,
+      "strong": [],
+      "text_hits": 3,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/t-pro",
+      "score": 3,
+      "strong": [],
+      "text_hits": 3,
+      "relevant": false,
+      "backup": true
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/greenly",
+      "score": 3,
+      "strong": [],
+      "text_hits": 3,
+      "relevant": false,
+      "backup": true
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/mvc-group",
+      "score": 3,
+      "strong": [
+        "support"
+      ],
+      "text_hits": 2,
+      "relevant": false,
+      "backup": true
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/flinks",
+      "score": 3,
+      "strong": [
+        "support"
+      ],
+      "text_hits": 2,
+      "relevant": false,
+      "backup": true
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/jedox",
+      "score": 3,
+      "strong": [],
+      "text_hits": 3,
+      "relevant": false,
+      "backup": true
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/stafford-global",
+      "score": 3,
+      "strong": [],
+      "text_hits": 3,
+      "relevant": false,
+      "backup": true
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/knowledge-academy-sales-hub",
+      "score": 3,
+      "strong": [
+        "service hub"
+      ],
+      "text_hits": 0,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/storykit",
+      "score": 3,
+      "strong": [
+        "service hub"
+      ],
+      "text_hits": 0,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/dual-asia-pacific",
+      "score": 3,
+      "strong": [],
+      "text_hits": 3,
+      "relevant": false,
+      "backup": true
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/casio",
+      "score": 3,
+      "strong": [],
+      "text_hits": 3,
+      "relevant": false,
+      "backup": true
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/communicorpuk",
+      "score": 3,
+      "strong": [],
+      "text_hits": 3,
+      "relevant": false,
+      "backup": true
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/viessmann",
+      "score": 3,
+      "strong": [],
+      "text_hits": 3,
+      "relevant": false,
+      "backup": true
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/brixcrm",
+      "score": 3,
+      "strong": [
+        "service hub"
+      ],
+      "text_hits": 0,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/inboundcycle",
+      "score": 3,
+      "strong": [],
+      "text_hits": 3,
+      "relevant": false,
+      "backup": true
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/6clicks",
+      "score": 3,
+      "strong": [
+        "support"
+      ],
+      "text_hits": 2,
+      "relevant": false,
+      "backup": true
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/triage-staffing",
+      "score": 3,
+      "strong": [
+        "service hub"
+      ],
+      "text_hits": 0,
+      "relevant": true,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/startups/stories/customers/darwinbox",
+      "score": 3,
+      "strong": [],
+      "text_hits": 3,
+      "relevant": false,
+      "backup": true
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/liquidity-services-marketing-studio",
+      "score": 2,
+      "strong": [],
+      "text_hits": 2,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/sandler-sales-hub",
+      "score": 2,
+      "strong": [],
+      "text_hits": 2,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/crown-bioscience-keeps-drug-developers-in-the-right-conversations-at-every-stage-with-hubspots-nurture-agent-and-marketing-studio",
+      "score": 2,
+      "strong": [
+        "support"
+      ],
+      "text_hits": 1,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/octagos-breeze-assistant",
+      "score": 2,
+      "strong": [],
+      "text_hits": 2,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/how-cyber-advisors-made-sure-no-business-in-crisis-got-ignored-with-hubspots-prospecting-agent",
+      "score": 2,
+      "strong": [
+        "support"
+      ],
+      "text_hits": 1,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/acumen",
+      "score": 2,
+      "strong": [],
+      "text_hits": 2,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/workleap",
+      "score": 2,
+      "strong": [],
+      "text_hits": 2,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/crunch-fitness",
+      "score": 2,
+      "strong": [],
+      "text_hits": 2,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/golds-gym-so-cal",
+      "score": 2,
+      "strong": [],
+      "text_hits": 2,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/exodata",
+      "score": 2,
+      "strong": [
+        "support"
+      ],
+      "text_hits": 1,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/mindvalley",
+      "score": 2,
+      "strong": [
+        "support"
+      ],
+      "text_hits": 1,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/payplug",
+      "score": 2,
+      "strong": [],
+      "text_hits": 2,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/mfs",
+      "score": 2,
+      "strong": [],
+      "text_hits": 2,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/nuvei-streamlines-its-digital-campaigns-and-improves-reporting",
+      "score": 2,
+      "strong": [],
+      "text_hits": 2,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/clearwing",
+      "score": 2,
+      "strong": [],
+      "text_hits": 2,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/snp",
+      "score": 2,
+      "strong": [],
+      "text_hits": 2,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/bitdefender",
+      "score": 2,
+      "strong": [],
+      "text_hits": 2,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/binary-stream",
+      "score": 2,
+      "strong": [],
+      "text_hits": 2,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/building-a-close-knit-digital-network-to-end-student-hunger",
+      "score": 2,
+      "strong": [
+        "support"
+      ],
+      "text_hits": 1,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/immoportal-0",
+      "score": 2,
+      "strong": [],
+      "text_hits": 2,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/wayflyer",
+      "score": 2,
+      "strong": [],
+      "text_hits": 2,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/nqm-funding",
+      "score": 2,
+      "strong": [],
+      "text_hits": 2,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/propeller-aero",
+      "score": 2,
+      "strong": [],
+      "text_hits": 2,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/jobbio",
+      "score": 2,
+      "strong": [],
+      "text_hits": 2,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/signavio",
+      "score": 2,
+      "strong": [],
+      "text_hits": 2,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/australian-institute-of-fitness",
+      "score": 2,
+      "strong": [],
+      "text_hits": 2,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/apm-property-management-apm",
+      "score": 2,
+      "strong": [],
+      "text_hits": 2,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/greater-good-charities",
+      "score": 2,
+      "strong": [],
+      "text_hits": 2,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/media-garcia-commerce-hub",
+      "score": 2,
+      "strong": [],
+      "text_hits": 2,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/one4marketing",
+      "score": 2,
+      "strong": [],
+      "text_hits": 2,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/txt-group",
+      "score": 2,
+      "strong": [
+        "support"
+      ],
+      "text_hits": 1,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/latigid",
+      "score": 2,
+      "strong": [],
+      "text_hits": 2,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/wahi",
+      "score": 2,
+      "strong": [
+        "support"
+      ],
+      "text_hits": 1,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/cold-jet",
+      "score": 2,
+      "strong": [],
+      "text_hits": 2,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/assoconnect",
+      "score": 2,
+      "strong": [],
+      "text_hits": 2,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/studytube",
+      "score": 2,
+      "strong": [],
+      "text_hits": 2,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/the-chopping-block",
+      "score": 2,
+      "strong": [],
+      "text_hits": 2,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/talmundo",
+      "score": 2,
+      "strong": [],
+      "text_hits": 2,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/corinium",
+      "score": 2,
+      "strong": [],
+      "text_hits": 2,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/dtj-design",
+      "score": 2,
+      "strong": [],
+      "text_hits": 2,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/piwik-pro",
+      "score": 2,
+      "strong": [],
+      "text_hits": 2,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/agicap",
+      "score": 2,
+      "strong": [],
+      "text_hits": 2,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/scrums.com",
+      "score": 2,
+      "strong": [],
+      "text_hits": 2,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/galbani-professionale",
+      "score": 2,
+      "strong": [
+        "support"
+      ],
+      "text_hits": 1,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/virtamed",
+      "score": 2,
+      "strong": [],
+      "text_hits": 2,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/franchise-brokers-association",
+      "score": 1,
+      "strong": [
+        "support"
+      ],
+      "text_hits": 0,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/taboola",
+      "score": 1,
+      "strong": [],
+      "text_hits": 1,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/greenplaces-custom-signals",
+      "score": 1,
+      "strong": [
+        "support"
+      ],
+      "text_hits": 0,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/aerotech",
+      "score": 1,
+      "strong": [
+        "support"
+      ],
+      "text_hits": 0,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/inymbus-aeo",
+      "score": 1,
+      "strong": [],
+      "text_hits": 1,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/how-the-mortgage-office-gets-private-lenders-to-the-right-solution-faster-with-hubspots-deal-progression",
+      "score": 1,
+      "strong": [],
+      "text_hits": 1,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/qwikkit-content-agent-aeo",
+      "score": 1,
+      "strong": [],
+      "text_hits": 1,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/finalsite-aeo",
+      "score": 1,
+      "strong": [],
+      "text_hits": 1,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/kelly-services",
+      "score": 1,
+      "strong": [],
+      "text_hits": 1,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/sendle",
+      "score": 1,
+      "strong": [],
+      "text_hits": 1,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/eventus",
+      "score": 1,
+      "strong": [],
+      "text_hits": 1,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/morehouse-college",
+      "score": 1,
+      "strong": [],
+      "text_hits": 1,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/pingman",
+      "score": 1,
+      "strong": [],
+      "text_hits": 1,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/velux",
+      "score": 1,
+      "strong": [],
+      "text_hits": 1,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/agicap-1",
+      "score": 1,
+      "strong": [],
+      "text_hits": 1,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/sandler",
+      "score": 1,
+      "strong": [],
+      "text_hits": 1,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/vesper",
+      "score": 1,
+      "strong": [],
+      "text_hits": 1,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/startups/stories/customers/respond.io",
+      "score": 1,
+      "strong": [],
+      "text_hits": 1,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/wwf",
+      "score": 1,
+      "strong": [],
+      "text_hits": 1,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/eastridge",
+      "score": 1,
+      "strong": [],
+      "text_hits": 1,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/motorola-solutions",
+      "score": 1,
+      "strong": [],
+      "text_hits": 1,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/hr-connect",
+      "score": 1,
+      "strong": [
+        "support"
+      ],
+      "text_hits": 0,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/bluleadz",
+      "score": 1,
+      "strong": [
+        "support"
+      ],
+      "text_hits": 0,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/effe-perfect-wellness",
+      "score": 1,
+      "strong": [],
+      "text_hits": 1,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/posizionate",
+      "score": 1,
+      "strong": [],
+      "text_hits": 1,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/globalwebindex",
+      "score": 1,
+      "strong": [
+        "support"
+      ],
+      "text_hits": 0,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/rws",
+      "score": 1,
+      "strong": [],
+      "text_hits": 1,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/engagerocket",
+      "score": 1,
+      "strong": [],
+      "text_hits": 1,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/deep-instinct",
+      "score": 1,
+      "strong": [],
+      "text_hits": 1,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/quinyx",
+      "score": 1,
+      "strong": [],
+      "text_hits": 1,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/wellers-accountants",
+      "score": 1,
+      "strong": [],
+      "text_hits": 1,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/paidy",
+      "score": 1,
+      "strong": [],
+      "text_hits": 1,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/glints",
+      "score": 1,
+      "strong": [],
+      "text_hits": 1,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/flight-centre-travel-academy",
+      "score": 1,
+      "strong": [],
+      "text_hits": 1,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/recreational-group",
+      "score": 1,
+      "strong": [],
+      "text_hits": 1,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/idthepopulationexperts",
+      "score": 1,
+      "strong": [],
+      "text_hits": 1,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/docplanner",
+      "score": 1,
+      "strong": [],
+      "text_hits": 1,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/webikeo",
+      "score": 1,
+      "strong": [],
+      "text_hits": 1,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/markentive",
+      "score": 1,
+      "strong": [],
+      "text_hits": 1,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/tracksuit-0",
+      "score": 1,
+      "strong": [],
+      "text_hits": 1,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/foleon",
+      "score": 1,
+      "strong": [],
+      "text_hits": 1,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/paytrail",
+      "score": 1,
+      "strong": [],
+      "text_hits": 1,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/top-carpets-and-floors",
+      "score": 1,
+      "strong": [
+        "support"
+      ],
+      "text_hits": 0,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/onefile",
+      "score": 1,
+      "strong": [
+        "support"
+      ],
+      "text_hits": 0,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/netguru",
+      "score": 1,
+      "strong": [],
+      "text_hits": 1,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/condeco",
+      "score": 1,
+      "strong": [],
+      "text_hits": 1,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/patsnap",
+      "score": 1,
+      "strong": [],
+      "text_hits": 1,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/nexford-university",
+      "score": 1,
+      "strong": [],
+      "text_hits": 1,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/insurance-for-texans",
+      "score": 1,
+      "strong": [],
+      "text_hits": 1,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/ramp",
+      "score": 1,
+      "strong": [],
+      "text_hits": 1,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/santagostino",
+      "score": 1,
+      "strong": [
+        "support"
+      ],
+      "text_hits": 0,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/transpoco",
+      "score": 1,
+      "strong": [],
+      "text_hits": 1,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/lincoln-minster-school",
+      "score": 1,
+      "strong": [
+        "support"
+      ],
+      "text_hits": 0,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/paiv",
+      "score": 1,
+      "strong": [],
+      "text_hits": 1,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/sandow",
+      "score": 1,
+      "strong": [],
+      "text_hits": 1,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/athabasca-university",
+      "score": 1,
+      "strong": [],
+      "text_hits": 1,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/templafy",
+      "score": 1,
+      "strong": [
+        "support"
+      ],
+      "text_hits": 0,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/storemaven",
+      "score": 1,
+      "strong": [],
+      "text_hits": 1,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/spitfire-inbound",
+      "score": 1,
+      "strong": [],
+      "text_hits": 1,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/instant-factoring",
+      "score": 1,
+      "strong": [
+        "support"
+      ],
+      "text_hits": 0,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/golden-bees",
+      "score": 1,
+      "strong": [
+        "support"
+      ],
+      "text_hits": 0,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/firefly-reservations",
+      "score": 1,
+      "strong": [],
+      "text_hits": 1,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/nile",
+      "score": 1,
+      "strong": [],
+      "text_hits": 1,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/varnish-software",
+      "score": 1,
+      "strong": [],
+      "text_hits": 1,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/rankmi",
+      "score": 1,
+      "strong": [],
+      "text_hits": 1,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/happy-marketer",
+      "score": 1,
+      "strong": [],
+      "text_hits": 1,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/weel",
+      "score": 1,
+      "strong": [],
+      "text_hits": 1,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/tumblr",
+      "score": 1,
+      "strong": [],
+      "text_hits": 1,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/shipley-asia-pacific",
+      "score": 1,
+      "strong": [
+        "support"
+      ],
+      "text_hits": 0,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/connectd-trumpet",
+      "score": 1,
+      "strong": [
+        "support"
+      ],
+      "text_hits": 0,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/zapier",
+      "score": 1,
+      "strong": [],
+      "text_hits": 1,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/concentrate",
+      "score": 1,
+      "strong": [],
+      "text_hits": 1,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/prestashop-0",
+      "score": 1,
+      "strong": [],
+      "text_hits": 1,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/lucanet",
+      "score": 1,
+      "strong": [
+        "support"
+      ],
+      "text_hits": 0,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/niswey",
+      "score": 1,
+      "strong": [],
+      "text_hits": 1,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/learnfast",
+      "score": 1,
+      "strong": [],
+      "text_hits": 1,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/sold-out",
+      "score": 1,
+      "strong": [
+        "support"
+      ],
+      "text_hits": 0,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/izooto",
+      "score": 1,
+      "strong": [],
+      "text_hits": 1,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/conte.it-assicurazioni-cane-e-gatto",
+      "score": 1,
+      "strong": [],
+      "text_hits": 1,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/graphisoft",
+      "score": 1,
+      "strong": [
+        "support"
+      ],
+      "text_hits": 0,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/startups/customer-stories/goldcast",
+      "score": 1,
+      "strong": [],
+      "text_hits": 1,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/startups/stories/customers/pennylane",
+      "score": 1,
+      "strong": [],
+      "text_hits": 1,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/clearwing-marketing-studio",
+      "score": 0,
+      "strong": [],
+      "text_hits": 0,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/limelight-software-prospecting-agent",
+      "score": 0,
+      "strong": [],
+      "text_hits": 0,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/led-lighting-supply",
+      "score": 0,
+      "strong": [],
+      "text_hits": 0,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/ceros-sales-hub",
+      "score": 0,
+      "strong": [],
+      "text_hits": 0,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/revenuewell",
+      "score": 0,
+      "strong": [],
+      "text_hits": 0,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/ignite-reading-agent-builder",
+      "score": 0,
+      "strong": [],
+      "text_hits": 0,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/threekit-aeo",
+      "score": 0,
+      "strong": [],
+      "text_hits": 0,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/night-zookeeper",
+      "score": 0,
+      "strong": [],
+      "text_hits": 0,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/care.com",
+      "score": 0,
+      "strong": [],
+      "text_hits": 0,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/spocket",
+      "score": 0,
+      "strong": [],
+      "text_hits": 0,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/classpass",
+      "score": 0,
+      "strong": [],
+      "text_hits": 0,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/vision33-prospecting-agent",
+      "score": 0,
+      "strong": [],
+      "text_hits": 0,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/major-tom-prospecting-agent",
+      "score": 0,
+      "strong": [],
+      "text_hits": 0,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/morehouse",
+      "score": 0,
+      "strong": [],
+      "text_hits": 0,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/mercantile-bank-aeo",
+      "score": 0,
+      "strong": [],
+      "text_hits": 0,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/fresha-aeo",
+      "score": 0,
+      "strong": [],
+      "text_hits": 0,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/sandler-aeo",
+      "score": 0,
+      "strong": [],
+      "text_hits": 0,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/customers/user-blog-guest-blogging-guidelines",
+      "score": 0,
+      "strong": [],
+      "text_hits": 0,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/global-schools-foundation",
+      "score": 0,
+      "strong": [],
+      "text_hits": 0,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/airstream",
+      "score": 0,
+      "strong": [],
+      "text_hits": 0,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/ignite-reading",
+      "score": 0,
+      "strong": [],
+      "text_hits": 0,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/gfk",
+      "score": 0,
+      "strong": [],
+      "text_hits": 0,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/airdna",
+      "score": 0,
+      "strong": [],
+      "text_hits": 0,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/kameleoon",
+      "score": 0,
+      "strong": [],
+      "text_hits": 0,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/bridgerev",
+      "score": 0,
+      "strong": [],
+      "text_hits": 0,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/ehl-swiss-school-of-tourism-and-hospitality",
+      "score": 0,
+      "strong": [],
+      "text_hits": 0,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/consafe-logistics",
+      "score": 0,
+      "strong": [],
+      "text_hits": 0,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/transfunnel-consulting",
+      "score": 0,
+      "strong": [],
+      "text_hits": 0,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/nuvemshop",
+      "score": 0,
+      "strong": [],
+      "text_hits": 0,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/strategic-ic",
+      "score": 0,
+      "strong": [],
+      "text_hits": 0,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/psb-academy",
+      "score": 0,
+      "strong": [],
+      "text_hits": 0,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/ldc",
+      "score": 0,
+      "strong": [],
+      "text_hits": 0,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/mesa-labs",
+      "score": 0,
+      "strong": [],
+      "text_hits": 0,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/north-american-home-financing",
+      "score": 0,
+      "strong": [],
+      "text_hits": 0,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/nci",
+      "score": 0,
+      "strong": [],
+      "text_hits": 0,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/yoh",
+      "score": 0,
+      "strong": [],
+      "text_hits": 0,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/giant-swarm",
+      "score": 0,
+      "strong": [],
+      "text_hits": 0,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/software2",
+      "score": 0,
+      "strong": [],
+      "text_hits": 0,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/new-breed",
+      "score": 0,
+      "strong": [],
+      "text_hits": 0,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/rentokil-initial",
+      "score": 0,
+      "strong": [],
+      "text_hits": 0,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/alleanza-assicurazioni",
+      "score": 0,
+      "strong": [],
+      "text_hits": 0,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/yubi",
+      "score": 0,
+      "strong": [],
+      "text_hits": 0,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/tecmilenio",
+      "score": 0,
+      "strong": [],
+      "text_hits": 0,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/impact",
+      "score": 0,
+      "strong": [],
+      "text_hits": 0,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/doordash",
+      "score": 0,
+      "strong": [],
+      "text_hits": 0,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/spc",
+      "score": 0,
+      "strong": [],
+      "text_hits": 0,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/tpd",
+      "score": 0,
+      "strong": [],
+      "text_hits": 0,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/keatext",
+      "score": 0,
+      "strong": [],
+      "text_hits": 0,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/ardigen",
+      "score": 0,
+      "strong": [],
+      "text_hits": 0,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/wsc-group",
+      "score": 0,
+      "strong": [],
+      "text_hits": 0,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/refuel4",
+      "score": 0,
+      "strong": [],
+      "text_hits": 0,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/olx-romania-increased-business-user-adoption-by-153-with-hubspot",
+      "score": 0,
+      "strong": [],
+      "text_hits": 0,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/australian-training-colleges",
+      "score": 0,
+      "strong": [],
+      "text_hits": 0,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/trekksoft",
+      "score": 0,
+      "strong": [],
+      "text_hits": 0,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/adriacamps",
+      "score": 0,
+      "strong": [],
+      "text_hits": 0,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/talent-clue",
+      "score": 0,
+      "strong": [],
+      "text_hits": 0,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/lendio",
+      "score": 0,
+      "strong": [],
+      "text_hits": 0,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/reachfive",
+      "score": 0,
+      "strong": [],
+      "text_hits": 0,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/iadvize",
+      "score": 0,
+      "strong": [],
+      "text_hits": 0,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/suzuki",
+      "score": 0,
+      "strong": [],
+      "text_hits": 0,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/evaluagent",
+      "score": 0,
+      "strong": [],
+      "text_hits": 0,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/vanilla-forums",
+      "score": 0,
+      "strong": [],
+      "text_hits": 0,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/belkins",
+      "score": 0,
+      "strong": [],
+      "text_hits": 0,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/campmany-abogados",
+      "score": 0,
+      "strong": [],
+      "text_hits": 0,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/triaster",
+      "score": 0,
+      "strong": [],
+      "text_hits": 0,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/yondu",
+      "score": 0,
+      "strong": [],
+      "text_hits": 0,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/accord-mortgages",
+      "score": 0,
+      "strong": [],
+      "text_hits": 0,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/critizr",
+      "score": 0,
+      "strong": [],
+      "text_hits": 0,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/re/max-romania-increased-leads-by-114-with-hubspot",
+      "score": 0,
+      "strong": [],
+      "text_hits": 0,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/caxton-payments",
+      "score": 0,
+      "strong": [],
+      "text_hits": 0,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/combined-arms",
+      "score": 0,
+      "strong": [],
+      "text_hits": 0,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/trusted-shops",
+      "score": 0,
+      "strong": [],
+      "text_hits": 0,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/tum-asia",
+      "score": 0,
+      "strong": [],
+      "text_hits": 0,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/secret-source-marketing",
+      "score": 0,
+      "strong": [],
+      "text_hits": 0,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/le-wagon",
+      "score": 0,
+      "strong": [],
+      "text_hits": 0,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/skriware",
+      "score": 0,
+      "strong": [],
+      "text_hits": 0,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/aes-international",
+      "score": 0,
+      "strong": [],
+      "text_hits": 0,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/insinkerator",
+      "score": 0,
+      "strong": [],
+      "text_hits": 0,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/stratenet",
+      "score": 0,
+      "strong": [],
+      "text_hits": 0,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/archimedia",
+      "score": 0,
+      "strong": [],
+      "text_hits": 0,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/cardup",
+      "score": 0,
+      "strong": [],
+      "text_hits": 0,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/storehub",
+      "score": 0,
+      "strong": [],
+      "text_hits": 0,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/case-studies/oxygen-two-point-zero",
+      "score": 0,
+      "strong": [],
+      "text_hits": 0,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/startups/stories/customers/vendr",
+      "score": 0,
+      "strong": [],
+      "text_hits": 0,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/startups/stories/customers/finn",
+      "score": 0,
+      "strong": [],
+      "text_hits": 0,
+      "relevant": false,
+      "backup": false
+    },
+    {
+      "url": "https://www.hubspot.com/startups/stories/customers/apify",
+      "score": 0,
+      "strong": [],
+      "text_hits": 0,
+      "relevant": false,
+      "backup": false
+    }
+  ]
+}

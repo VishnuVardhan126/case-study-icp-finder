@@ -1,0 +1,4817 @@
+{
+ "n": 88,
+ "per_competitor": {
+  "HubSpot": 29,
+  "Intercom": 30,
+  "Zendesk": 29
+ },
+ "industry": {
+  "n": 88,
+  "unknown": 0,
+  "rows": [
+   {
+    "value": "Software & SaaS",
+    "count": 26,
+    "pct": 30,
+    "label": "26 of 88 (30%)",
+    "weak": false,
+    "examples": [
+     {
+      "customer": "Bitfocus",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/bitfocus-customer-agent"
+     },
+     {
+      "customer": "AI21 Labs",
+      "competitor": "Intercom",
+      "url": "https://www.intercom.com/customers/ai21-labs"
+     },
+     {
+      "customer": "DFIN",
+      "competitor": "Zendesk",
+      "url": "https://www.zendesk.com/customer/dfin/"
+     }
+    ]
+   },
+   {
+    "value": "Financial Services & Fintech",
+    "count": 16,
+    "pct": 18,
+    "label": "16 of 88 (18%)",
+    "weak": false,
+    "examples": [
+     {
+      "customer": "Katapult",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/katapult"
+     },
+     {
+      "customer": "3Commas",
+      "competitor": "Intercom",
+      "url": "https://www.intercom.com/customers/3commas"
+     },
+     {
+      "customer": "Asaas",
+      "competitor": "Zendesk",
+      "url": "https://www.zendesk.com/customer/asaas/"
+     }
+    ]
+   },
+   {
+    "value": "Retail & E-commerce",
+    "count": 10,
+    "pct": 11,
+    "label": "10 of 88 (11%)",
+    "weak": false,
+    "examples": [
+     {
+      "customer": "Megaworld Lifestyle Malls",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/megaworld-lifestyle-malls"
+     },
+     {
+      "customer": "Appliances Online",
+      "competitor": "Intercom",
+      "url": "https://www.intercom.com/customers/appliances-online"
+     },
+     {
+      "customer": "Coco Republic",
+      "competitor": "Zendesk",
+      "url": "https://www.zendesk.com/customer/coco-republic/"
+     }
+    ]
+   },
+   {
+    "value": "Travel, Hospitality & Food",
+    "count": 6,
+    "pct": 7,
+    "label": "6 of 88 (7%)",
+    "weak": false,
+    "examples": [
+     {
+      "customer": "Amadori",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/amadori"
+     },
+     {
+      "customer": "Stonegate Group",
+      "competitor": "Zendesk",
+      "url": "https://www.zendesk.com/customer/stonegate-group/"
+     },
+     {
+      "customer": "Bluesun Hotels & Resorts",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/bluesun-hotels-resorts"
+     }
+    ]
+   },
+   {
+    "value": "Manufacturing & Industrial",
+    "count": 6,
+    "pct": 7,
+    "label": "6 of 88 (7%)",
+    "weak": false,
+    "examples": [
+     {
+      "customer": "Boyd Corporation",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/boydcorporation"
+     },
+     {
+      "customer": "Nortek",
+      "competitor": "Zendesk",
+      "url": "https://www.zendesk.com/customer/nortek/"
+     },
+     {
+      "customer": "Kuntze Instruments",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/kuntze"
+     }
+    ]
+   },
+   {
+    "value": "Education",
+    "count": 5,
+    "pct": 6,
+    "label": "5 of 88 (6%)",
+    "weak": false,
+    "examples": [
+     {
+      "customer": "ISSA",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/issa-customer-agent"
+     },
+     {
+      "customer": "Otus",
+      "competitor": "Intercom",
+      "url": "https://www.intercom.com/customers/otus"
+     },
+     {
+      "customer": "Kaplan Early Learning Company",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/kaplan"
+     }
+    ]
+   },
+   {
+    "value": "Media, Entertainment & Gaming",
+    "count": 4,
+    "pct": 5,
+    "label": "4 of 88 (5%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "Colnago",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/colnago"
+     },
+     {
+      "customer": "Catapult",
+      "competitor": "Zendesk",
+      "url": "https://www.zendesk.com/customer/catapult/"
+     },
+     {
+      "customer": "Synergym",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/synergym-customer-agent"
+     }
+    ]
+   },
+   {
+    "value": "Healthcare & Life Sciences",
+    "count": 3,
+    "pct": 3,
+    "label": "3 of 88 (3%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "FitForMe",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/fitforme"
+     },
+     {
+      "customer": "Dental Intelligence",
+      "competitor": "Intercom",
+      "url": "https://www.intercom.com/customers/dental-intelligence"
+     },
+     {
+      "customer": "Birdie Care",
+      "competitor": "Intercom",
+      "url": "https://www.intercom.com/customers/birdie-care"
+     }
+    ]
+   },
+   {
+    "value": "Consumer Services",
+    "count": 3,
+    "pct": 3,
+    "label": "3 of 88 (3%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "ResellerRatings",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/resellerratings"
+     },
+     {
+      "customer": "Qantas Loyalty",
+      "competitor": "Zendesk",
+      "url": "https://www.zendesk.com/customer/qantas-loyalty/"
+     },
+     {
+      "customer": "Swapfiets",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/swapfiets"
+     }
+    ]
+   },
+   {
+    "value": "Government & Nonprofit",
+    "count": 3,
+    "pct": 3,
+    "label": "3 of 88 (3%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "Youth on Course",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/youth-on-course"
+     },
+     {
+      "customer": "GiveDirectly",
+      "competitor": "Zendesk",
+      "url": "https://www.zendesk.com/customer/givedirectly/"
+     },
+     {
+      "customer": "The Smith Family",
+      "competitor": "Zendesk",
+      "url": "https://www.zendesk.com/customer/the-smith-family/"
+     }
+    ]
+   },
+   {
+    "value": "Other",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "Perk",
+      "competitor": "Zendesk",
+      "url": "https://www.zendesk.com/customer/perk-es/"
+     }
+    ]
+   },
+   {
+    "value": "Professional & Business Services",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "Checkwriters",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/checkwriters"
+     }
+    ]
+   },
+   {
+    "value": "Marketing & Advertising",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "Six & Flow",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/six-flow"
+     }
+    ]
+   },
+   {
+    "value": "Transportation & Logistics",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "Motiva",
+      "competitor": "Zendesk",
+      "url": "https://www.zendesk.com/customer/motiva/"
+     }
+    ]
+   },
+   {
+    "value": "Energy & Utilities",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "EnergySage",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/how-energysage-became-a-faster-more-trusted-partner-to-every-homeowner-going-solar-with-hubspot-agent-cli-cutting-weeks-of-work-to-a-single-day"
+     }
+    ]
+   },
+   {
+    "value": "Telecommunications",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "Star21",
+      "competitor": "Zendesk",
+      "url": "https://www.zendesk.com/customer/star21/"
+     }
+    ]
+   },
+   {
+    "value": "unknown",
+    "count": 0,
+    "pct": 0,
+    "label": "0 of 88 (0%)",
+    "weak": false,
+    "examples": []
+   }
+  ]
+ },
+ "industry_by_competitor": {
+  "rows": [
+   "Software & SaaS",
+   "Financial Services & Fintech",
+   "Retail & E-commerce",
+   "Manufacturing & Industrial",
+   "Travel, Hospitality & Food",
+   "Education",
+   "Media, Entertainment & Gaming",
+   "Consumer Services",
+   "Government & Nonprofit",
+   "Healthcare & Life Sciences",
+   "Marketing & Advertising",
+   "Energy & Utilities",
+   "Professional & Business Services",
+   "Other",
+   "Telecommunications",
+   "Transportation & Logistics"
+  ],
+  "cols": [
+   "HubSpot",
+   "Intercom",
+   "Zendesk"
+  ],
+  "counts": [
+   [
+    5,
+    15,
+    6
+   ],
+   [
+    1,
+    6,
+    9
+   ],
+   [
+    1,
+    5,
+    4
+   ],
+   [
+    4,
+    0,
+    2
+   ],
+   [
+    5,
+    0,
+    1
+   ],
+   [
+    3,
+    2,
+    0
+   ],
+   [
+    3,
+    0,
+    1
+   ],
+   [
+    2,
+    0,
+    1
+   ],
+   [
+    1,
+    0,
+    2
+   ],
+   [
+    1,
+    2,
+    0
+   ],
+   [
+    1,
+    0,
+    0
+   ],
+   [
+    1,
+    0,
+    0
+   ],
+   [
+    1,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    1
+   ],
+   [
+    0,
+    0,
+    1
+   ],
+   [
+    0,
+    0,
+    1
+   ]
+  ],
+  "col_n": {
+   "HubSpot": 29,
+   "Intercom": 30,
+   "Zendesk": 29
+  }
+ },
+ "size": {
+  "n": 88,
+  "unknown": 43,
+  "rows": [
+   {
+    "value": "1-50",
+    "count": 2,
+    "pct": 2,
+    "label": "2 of 88 (2%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "Kuntze Instruments",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/kuntze"
+     },
+     {
+      "customer": "Dental Intelligence",
+      "competitor": "Intercom",
+      "url": "https://www.intercom.com/customers/dental-intelligence"
+     }
+    ]
+   },
+   {
+    "value": "51-200",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "Envoy",
+      "competitor": "Intercom",
+      "url": "https://www.intercom.com/customers/envoy"
+     }
+    ]
+   },
+   {
+    "value": "201-1000",
+    "count": 6,
+    "pct": 7,
+    "label": "6 of 88 (7%)",
+    "weak": false,
+    "examples": [
+     {
+      "customer": "Wilderness Motorhomes",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/wilderness-motorhomes"
+     },
+     {
+      "customer": "Catapult",
+      "competitor": "Zendesk",
+      "url": "https://www.zendesk.com/customer/catapult/"
+     },
+     {
+      "customer": "Liberty Tax",
+      "competitor": "Zendesk",
+      "url": "https://www.zendesk.com/customer/liberty-tax/"
+     }
+    ]
+   },
+   {
+    "value": "1001-5000",
+    "count": 6,
+    "pct": 7,
+    "label": "6 of 88 (7%)",
+    "weak": false,
+    "examples": [
+     {
+      "customer": "Living Spaces",
+      "competitor": "Intercom",
+      "url": "https://www.intercom.com/customers/livingspaces"
+     },
+     {
+      "customer": "DFIN",
+      "competitor": "Zendesk",
+      "url": "https://www.zendesk.com/customer/dfin/"
+     },
+     {
+      "customer": "Lucid Software",
+      "competitor": "Zendesk",
+      "url": "https://www.zendesk.com/customer/lucid-software-es/"
+     }
+    ]
+   },
+   {
+    "value": "5000+",
+    "count": 3,
+    "pct": 3,
+    "label": "3 of 88 (3%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "Atlassian",
+      "competitor": "Intercom",
+      "url": "https://www.intercom.com/customers/atlassian"
+     },
+     {
+      "customer": "Motiva",
+      "competitor": "Zendesk",
+      "url": "https://www.zendesk.com/customer/motiva/"
+     },
+     {
+      "customer": "Thoughtworks",
+      "competitor": "Zendesk",
+      "url": "https://www.zendesk.com/customer/thoughtworks/"
+     }
+    ]
+   },
+   {
+    "value": "Small Business",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "InspectionXpert",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/inspectionxpert"
+     }
+    ]
+   },
+   {
+    "value": "Mid-Market",
+    "count": 12,
+    "pct": 14,
+    "label": "12 of 88 (14%)",
+    "weak": false,
+    "examples": [
+     {
+      "customer": "Bitfocus",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/bitfocus-customer-agent"
+     },
+     {
+      "customer": "Camplify",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/camplify"
+     },
+     {
+      "customer": "Checkwriters",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/checkwriters"
+     }
+    ]
+   },
+   {
+    "value": "Enterprise",
+    "count": 13,
+    "pct": 15,
+    "label": "13 of 88 (15%)",
+    "weak": false,
+    "examples": [
+     {
+      "customer": "Amadori",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/amadori"
+     },
+     {
+      "customer": "Bluesun Hotels & Resorts",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/bluesun-hotels-resorts"
+     },
+     {
+      "customer": "Boyd Corporation",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/boydcorporation"
+     }
+    ]
+   },
+   {
+    "value": "Large Enterprise",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "Synergym",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/synergym-customer-agent"
+     }
+    ]
+   },
+   {
+    "value": "unknown",
+    "count": 43,
+    "pct": 49,
+    "label": "43 of 88 (49%)",
+    "weak": false,
+    "examples": []
+   }
+  ]
+ },
+ "size_source": {
+  "n": 88,
+  "unknown": 43,
+  "rows": [
+   {
+    "value": "employee band",
+    "count": 18,
+    "pct": 20,
+    "label": "18 of 88 (20%)",
+    "weak": false,
+    "examples": [
+     {
+      "customer": "Kuntze Instruments",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/kuntze"
+     },
+     {
+      "customer": "Atlassian",
+      "competitor": "Intercom",
+      "url": "https://www.intercom.com/customers/atlassian"
+     },
+     {
+      "customer": "Catapult",
+      "competitor": "Zendesk",
+      "url": "https://www.zendesk.com/customer/catapult/"
+     }
+    ]
+   },
+   {
+    "value": "size label",
+    "count": 27,
+    "pct": 31,
+    "label": "27 of 88 (31%)",
+    "weak": false,
+    "examples": [
+     {
+      "customer": "Amadori",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/amadori"
+     },
+     {
+      "customer": "Bitfocus",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/bitfocus-customer-agent"
+     },
+     {
+      "customer": "Bluesun Hotels & Resorts",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/bluesun-hotels-resorts"
+     }
+    ]
+   },
+   {
+    "value": "unknown",
+    "count": 43,
+    "pct": 49,
+    "label": "43 of 88 (49%)",
+    "weak": false,
+    "examples": []
+   }
+  ]
+ },
+ "size_band_only": {
+  "n": 88,
+  "unknown": 70,
+  "rows": [
+   {
+    "value": "1-50",
+    "count": 2,
+    "pct": 2,
+    "label": "2 of 88 (2%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "Kuntze Instruments",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/kuntze"
+     },
+     {
+      "customer": "Dental Intelligence",
+      "competitor": "Intercom",
+      "url": "https://www.intercom.com/customers/dental-intelligence"
+     }
+    ]
+   },
+   {
+    "value": "51-200",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "Envoy",
+      "competitor": "Intercom",
+      "url": "https://www.intercom.com/customers/envoy"
+     }
+    ]
+   },
+   {
+    "value": "201-1000",
+    "count": 6,
+    "pct": 7,
+    "label": "6 of 88 (7%)",
+    "weak": false,
+    "examples": [
+     {
+      "customer": "Wilderness Motorhomes",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/wilderness-motorhomes"
+     },
+     {
+      "customer": "Catapult",
+      "competitor": "Zendesk",
+      "url": "https://www.zendesk.com/customer/catapult/"
+     },
+     {
+      "customer": "Liberty Tax",
+      "competitor": "Zendesk",
+      "url": "https://www.zendesk.com/customer/liberty-tax/"
+     }
+    ]
+   },
+   {
+    "value": "1001-5000",
+    "count": 6,
+    "pct": 7,
+    "label": "6 of 88 (7%)",
+    "weak": false,
+    "examples": [
+     {
+      "customer": "Living Spaces",
+      "competitor": "Intercom",
+      "url": "https://www.intercom.com/customers/livingspaces"
+     },
+     {
+      "customer": "DFIN",
+      "competitor": "Zendesk",
+      "url": "https://www.zendesk.com/customer/dfin/"
+     },
+     {
+      "customer": "Lucid Software",
+      "competitor": "Zendesk",
+      "url": "https://www.zendesk.com/customer/lucid-software-es/"
+     }
+    ]
+   },
+   {
+    "value": "5000+",
+    "count": 3,
+    "pct": 3,
+    "label": "3 of 88 (3%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "Atlassian",
+      "competitor": "Intercom",
+      "url": "https://www.intercom.com/customers/atlassian"
+     },
+     {
+      "customer": "Motiva",
+      "competitor": "Zendesk",
+      "url": "https://www.zendesk.com/customer/motiva/"
+     },
+     {
+      "customer": "Thoughtworks",
+      "competitor": "Zendesk",
+      "url": "https://www.zendesk.com/customer/thoughtworks/"
+     }
+    ]
+   },
+   {
+    "value": "unknown",
+    "count": 70,
+    "pct": 80,
+    "label": "70 of 88 (80%)",
+    "weak": false,
+    "examples": []
+   }
+  ]
+ },
+ "region": {
+  "n": 88,
+  "unknown": 18,
+  "rows": [
+   {
+    "value": "North America",
+    "count": 23,
+    "pct": 26,
+    "label": "23 of 88 (26%)",
+    "weak": false,
+    "examples": [
+     {
+      "customer": "Bitfocus",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/bitfocus-customer-agent"
+     },
+     {
+      "customer": "Code for America",
+      "competitor": "Intercom",
+      "url": "https://www.intercom.com/customers/code-for-america"
+     },
+     {
+      "customer": "DFIN",
+      "competitor": "Zendesk",
+      "url": "https://www.zendesk.com/customer/dfin/"
+     }
+    ]
+   },
+   {
+    "value": "Europe",
+    "count": 21,
+    "pct": 24,
+    "label": "21 of 88 (24%)",
+    "weak": false,
+    "examples": [
+     {
+      "customer": "Amadori",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/amadori"
+     },
+     {
+      "customer": "3Commas",
+      "competitor": "Intercom",
+      "url": "https://www.intercom.com/customers/3commas"
+     },
+     {
+      "customer": "Nortek",
+      "competitor": "Zendesk",
+      "url": "https://www.zendesk.com/customer/nortek/"
+     }
+    ]
+   },
+   {
+    "value": "APAC",
+    "count": 18,
+    "pct": 20,
+    "label": "18 of 88 (20%)",
+    "weak": false,
+    "examples": [
+     {
+      "customer": "Camplify",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/camplify"
+     },
+     {
+      "customer": "AgriWebb",
+      "competitor": "Intercom",
+      "url": "https://www.intercom.com/customers/agriwebb"
+     },
+     {
+      "customer": "BGL",
+      "competitor": "Zendesk",
+      "url": "https://www.zendesk.com/customer/bgl/"
+     }
+    ]
+   },
+   {
+    "value": "LATAM",
+    "count": 7,
+    "pct": 8,
+    "label": "7 of 88 (8%)",
+    "weak": false,
+    "examples": [
+     {
+      "customer": "Ideris",
+      "competitor": "Intercom",
+      "url": "https://www.intercom.com/customers/ideris"
+     },
+     {
+      "customer": "Asaas",
+      "competitor": "Zendesk",
+      "url": "https://www.zendesk.com/customer/asaas/"
+     },
+     {
+      "customer": "Inter",
+      "competitor": "Intercom",
+      "url": "https://www.intercom.com/customers/inter"
+     }
+    ]
+   },
+   {
+    "value": "Middle East & Africa",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "AI21 Labs",
+      "competitor": "Intercom",
+      "url": "https://www.intercom.com/customers/ai21-labs"
+     }
+    ]
+   },
+   {
+    "value": "unknown",
+    "count": 18,
+    "pct": 20,
+    "label": "18 of 88 (20%)",
+    "weak": false,
+    "examples": []
+   }
+  ]
+ },
+ "department": {
+  "n": 88,
+  "unknown": 3,
+  "rows": [
+   {
+    "value": "Support",
+    "count": 37,
+    "pct": 42,
+    "label": "37 of 88 (42%)",
+    "weak": false,
+    "examples": [
+     {
+      "customer": "ISSA",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/issa-customer-agent"
+     },
+     {
+      "customer": "3Commas",
+      "competitor": "Intercom",
+      "url": "https://www.intercom.com/customers/3commas"
+     },
+     {
+      "customer": "BGL",
+      "competitor": "Zendesk",
+      "url": "https://www.zendesk.com/customer/bgl/"
+     }
+    ]
+   },
+   {
+    "value": "Exec",
+    "count": 14,
+    "pct": 16,
+    "label": "14 of 88 (16%)",
+    "weak": false,
+    "examples": [
+     {
+      "customer": "Checkwriters",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/checkwriters"
+     },
+     {
+      "customer": "GreenPal",
+      "competitor": "Intercom",
+      "url": "https://www.intercom.com/customers/greenpal"
+     },
+     {
+      "customer": "Asaas",
+      "competitor": "Zendesk",
+      "url": "https://www.zendesk.com/customer/asaas/"
+     }
+    ]
+   },
+   {
+    "value": "Ops",
+    "count": 13,
+    "pct": 15,
+    "label": "13 of 88 (15%)",
+    "weak": false,
+    "examples": [
+     {
+      "customer": "Bitfocus",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/bitfocus-customer-agent"
+     },
+     {
+      "customer": "Fresh Technology",
+      "competitor": "Intercom",
+      "url": "https://www.intercom.com/customers/fresh-technology"
+     },
+     {
+      "customer": "Lucid Software",
+      "competitor": "Zendesk",
+      "url": "https://www.zendesk.com/customer/lucid-software-es/"
+     }
+    ]
+   },
+   {
+    "value": "IT",
+    "count": 11,
+    "pct": 12,
+    "label": "11 of 88 (12%)",
+    "weak": false,
+    "examples": [
+     {
+      "customer": "Amadori",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/amadori"
+     },
+     {
+      "customer": "Retention.com",
+      "competitor": "Intercom",
+      "url": "https://www.intercom.com/customers/retention-com"
+     },
+     {
+      "customer": "DFIN",
+      "competitor": "Zendesk",
+      "url": "https://www.zendesk.com/customer/dfin/"
+     }
+    ]
+   },
+   {
+    "value": "Marketing",
+    "count": 7,
+    "pct": 8,
+    "label": "7 of 88 (8%)",
+    "weak": false,
+    "examples": [
+     {
+      "customer": "Boyd Corporation",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/boydcorporation"
+     },
+     {
+      "customer": "Code for America",
+      "competitor": "Intercom",
+      "url": "https://www.intercom.com/customers/code-for-america"
+     },
+     {
+      "customer": "Katapult",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/katapult"
+     }
+    ]
+   },
+   {
+    "value": "Sales",
+    "count": 3,
+    "pct": 3,
+    "label": "3 of 88 (3%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "Bluesun Hotels & Resorts",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/bluesun-hotels-resorts"
+     },
+     {
+      "customer": "AgriWebb",
+      "competitor": "Intercom",
+      "url": "https://www.intercom.com/customers/agriwebb"
+     },
+     {
+      "customer": "Envoy",
+      "competitor": "Intercom",
+      "url": "https://www.intercom.com/customers/envoy"
+     }
+    ]
+   },
+   {
+    "value": "unknown",
+    "count": 3,
+    "pct": 3,
+    "label": "3 of 88 (3%)",
+    "weak": false,
+    "examples": []
+   }
+  ]
+ },
+ "department_by_competitor": {
+  "rows": [
+   "Support",
+   "Exec",
+   "Ops",
+   "IT",
+   "Marketing",
+   "Sales",
+   "unknown"
+  ],
+  "cols": [
+   "HubSpot",
+   "Intercom",
+   "Zendesk"
+  ],
+  "counts": [
+   [
+    6,
+    16,
+    15
+   ],
+   [
+    3,
+    4,
+    7
+   ],
+   [
+    4,
+    5,
+    4
+   ],
+   [
+    7,
+    1,
+    3
+   ],
+   [
+    5,
+    2,
+    0
+   ],
+   [
+    1,
+    2,
+    0
+   ],
+   [
+    3,
+    0,
+    0
+   ]
+  ],
+  "col_n": {
+   "HubSpot": 29,
+   "Intercom": 30,
+   "Zendesk": 29
+  }
+ },
+ "seniority": {
+  "n": 88,
+  "unknown": 4,
+  "rows": [
+   {
+    "value": "C-level / Founder",
+    "count": 10,
+    "pct": 11,
+    "label": "10 of 88 (11%)",
+    "weak": false,
+    "examples": [
+     {
+      "customer": "Bitfocus",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/bitfocus-customer-agent"
+     },
+     {
+      "customer": "Code for America",
+      "competitor": "Intercom",
+      "url": "https://www.intercom.com/customers/code-for-america"
+     },
+     {
+      "customer": "Asaas",
+      "competitor": "Zendesk",
+      "url": "https://www.zendesk.com/customer/asaas/"
+     }
+    ]
+   },
+   {
+    "value": "VP",
+    "count": 9,
+    "pct": 10,
+    "label": "9 of 88 (10%)",
+    "weak": false,
+    "examples": [
+     {
+      "customer": "Checkwriters",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/checkwriters"
+     },
+     {
+      "customer": "3Commas",
+      "competitor": "Intercom",
+      "url": "https://www.intercom.com/customers/3commas"
+     },
+     {
+      "customer": "Catapult",
+      "competitor": "Zendesk",
+      "url": "https://www.zendesk.com/customer/catapult/"
+     }
+    ]
+   },
+   {
+    "value": "Head of",
+    "count": 17,
+    "pct": 19,
+    "label": "17 of 88 (19%)",
+    "weak": false,
+    "examples": [
+     {
+      "customer": "Megaworld Lifestyle Malls",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/megaworld-lifestyle-malls"
+     },
+     {
+      "customer": "AI21 Labs",
+      "competitor": "Intercom",
+      "url": "https://www.intercom.com/customers/ai21-labs"
+     },
+     {
+      "customer": "Deputy",
+      "competitor": "Zendesk",
+      "url": "https://www.zendesk.com/customer/deputy/"
+     }
+    ]
+   },
+   {
+    "value": "Director",
+    "count": 16,
+    "pct": 18,
+    "label": "16 of 88 (18%)",
+    "weak": false,
+    "examples": [
+     {
+      "customer": "ISSA",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/issa-customer-agent"
+     },
+     {
+      "customer": "AgriWebb",
+      "competitor": "Intercom",
+      "url": "https://www.intercom.com/customers/agriwebb"
+     },
+     {
+      "customer": "Motiva",
+      "competitor": "Zendesk",
+      "url": "https://www.zendesk.com/customer/motiva/"
+     }
+    ]
+   },
+   {
+    "value": "Manager / Lead",
+    "count": 25,
+    "pct": 28,
+    "label": "25 of 88 (28%)",
+    "weak": false,
+    "examples": [
+     {
+      "customer": "Bluesun Hotels & Resorts",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/bluesun-hotels-resorts"
+     },
+     {
+      "customer": "Appliances Online",
+      "competitor": "Intercom",
+      "url": "https://www.intercom.com/customers/appliances-online"
+     },
+     {
+      "customer": "BGL",
+      "competitor": "Zendesk",
+      "url": "https://www.zendesk.com/customer/bgl/"
+     }
+    ]
+   },
+   {
+    "value": "Individual contributor",
+    "count": 7,
+    "pct": 8,
+    "label": "7 of 88 (8%)",
+    "weak": false,
+    "examples": [
+     {
+      "customer": "EnergySage",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/how-energysage-became-a-faster-more-trusted-partner-to-every-homeowner-going-solar-with-hubspot-agent-cli-cutting-weeks-of-work-to-a-single-day"
+     },
+     {
+      "customer": "Ideris",
+      "competitor": "Intercom",
+      "url": "https://www.intercom.com/customers/ideris"
+     },
+     {
+      "customer": "Liberty Tax",
+      "competitor": "Zendesk",
+      "url": "https://www.zendesk.com/customer/liberty-tax/"
+     }
+    ]
+   },
+   {
+    "value": "unknown",
+    "count": 4,
+    "pct": 5,
+    "label": "4 of 88 (5%)",
+    "weak": false,
+    "examples": []
+   }
+  ]
+ },
+ "job_titles": {
+  "n": 88,
+  "unknown": 4,
+  "rows": [
+   {
+    "value": "Director of Marketing",
+    "count": 2,
+    "pct": 2,
+    "label": "2 of 88 (2%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "Katapult",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/katapult"
+     },
+     {
+      "customer": "Virtual Dental Care",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/virtual-dental-care"
+     }
+    ]
+   },
+   {
+    "value": "Director of Customer Experience",
+    "count": 2,
+    "pct": 2,
+    "label": "2 of 88 (2%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "Frame.io",
+      "competitor": "Intercom",
+      "url": "https://www.intercom.com/customers/frame-io"
+     },
+     {
+      "customer": "Motiva",
+      "competitor": "Zendesk",
+      "url": "https://www.zendesk.com/customer/motiva/"
+     }
+    ]
+   },
+   {
+    "value": "Director of Revenue Operations",
+    "count": 2,
+    "pct": 2,
+    "label": "2 of 88 (2%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "SPOC Automation",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/spoc-automation"
+     },
+     {
+      "customer": "Fresh Technology",
+      "competitor": "Intercom",
+      "url": "https://www.intercom.com/customers/fresh-technology"
+     }
+    ]
+   },
+   {
+    "value": "Head of Customer Experience",
+    "count": 2,
+    "pct": 2,
+    "label": "2 of 88 (2%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "RateMyAgent",
+      "competitor": "Intercom",
+      "url": "https://www.intercom.com/customers/ratemyagent"
+     },
+     {
+      "customer": "Trodo",
+      "competitor": "Zendesk",
+      "url": "https://www.zendesk.com/customer/trodo/"
+     }
+    ]
+   },
+   {
+    "value": "Head of Operations",
+    "count": 2,
+    "pct": 2,
+    "label": "2 of 88 (2%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "Outschool",
+      "competitor": "Intercom",
+      "url": "https://www.intercom.com/customers/outschool"
+     },
+     {
+      "customer": "Shine",
+      "competitor": "Intercom",
+      "url": "https://www.intercom.com/customers/shine"
+     }
+    ]
+   },
+   {
+    "value": "Head of Community Support",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "Pitch",
+      "competitor": "Intercom",
+      "url": "https://www.intercom.com/customers/pitch"
+     }
+    ]
+   },
+   {
+    "value": "Vice President of Operational Excellence and CX",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "MadeiraMadeira",
+      "competitor": "Zendesk",
+      "url": "https://www.zendesk.com/customer/madeiramadeira/"
+     }
+    ]
+   },
+   {
+    "value": "Customer Success Manager and RevOps lead",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "Sticos",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/sticos"
+     }
+    ]
+   },
+   {
+    "value": "COO and Head of Customer Experience",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "Asaas",
+      "competitor": "Zendesk",
+      "url": "https://www.zendesk.com/customer/asaas/"
+     }
+    ]
+   },
+   {
+    "value": "Head of Support",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "Atlassian",
+      "competitor": "Intercom",
+      "url": "https://www.intercom.com/customers/atlassian"
+     }
+    ]
+   },
+   {
+    "value": "Director of People Operations and Compliance",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "Perk",
+      "competitor": "Zendesk",
+      "url": "https://www.zendesk.com/customer/perk-es/"
+     }
+    ]
+   },
+   {
+    "value": "Vice President of Product Support",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "Catapult",
+      "competitor": "Zendesk",
+      "url": "https://www.zendesk.com/customer/catapult/"
+     }
+    ]
+   },
+   {
+    "value": "Chief Consumer Officer",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "Rebag",
+      "competitor": "Intercom",
+      "url": "https://www.intercom.com/customers/rebag"
+     }
+    ]
+   },
+   {
+    "value": "Sr. Manager of Revenue Operations",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "Riverside Insights",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/riverside-insights-unified-crm"
+     }
+    ]
+   },
+   {
+    "value": "Executive Vice President",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "Checkwriters",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/checkwriters"
+     }
+    ]
+   },
+   {
+    "value": "Customer Service Manager for Australia and New Zealand",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "Bailey Nelson",
+      "competitor": "Intercom",
+      "url": "https://www.intercom.com/customers/bailey-nelson"
+     }
+    ]
+   },
+   {
+    "value": "Senior Revenue Operations Lead",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "Birdie Care",
+      "competitor": "Intercom",
+      "url": "https://www.intercom.com/customers/birdie-care"
+     }
+    ]
+   },
+   {
+    "value": "Technology Business Partner",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "FitForMe",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/fitforme"
+     }
+    ]
+   },
+   {
+    "value": "Founder",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "Six & Flow",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/six-flow"
+     }
+    ]
+   },
+   {
+    "value": "Marketing Director",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "Ringostat",
+      "competitor": "Intercom",
+      "url": "https://www.intercom.com/customers/ringostat"
+     }
+    ]
+   },
+   {
+    "value": "SVP of Workplace Services and Infrastructure",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "DFIN",
+      "competitor": "Zendesk",
+      "url": "https://www.zendesk.com/customer/dfin/"
+     }
+    ]
+   },
+   {
+    "value": "Chief Technology Officer",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "Camplify",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/camplify"
+     }
+    ]
+   },
+   {
+    "value": "Chief Communications and Marketing Officer",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "Code for America",
+      "competitor": "Intercom",
+      "url": "https://www.intercom.com/customers/code-for-america"
+     }
+    ]
+   },
+   {
+    "value": "Vice President of Marketing and RevOps",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "ResellerRatings",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/resellerratings"
+     }
+    ]
+   },
+   {
+    "value": "Head of Customer Experience Group",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "Megaworld Lifestyle Malls",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/megaworld-lifestyle-malls"
+     }
+    ]
+   },
+   {
+    "value": "Director of Support",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "ISSA",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/issa-customer-agent"
+     }
+    ]
+   },
+   {
+    "value": "VP of E-commerce",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "Living Spaces",
+      "competitor": "Intercom",
+      "url": "https://www.intercom.com/customers/livingspaces"
+     }
+    ]
+   },
+   {
+    "value": "Chief Operating Officer",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "Bitfocus",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/bitfocus-customer-agent"
+     }
+    ]
+   },
+   {
+    "value": "Principal HubSpot Architect",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "EnergySage",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/how-energysage-became-a-faster-more-trusted-partner-to-every-homeowner-going-solar-with-hubspot-agent-cli-cutting-weeks-of-work-to-a-single-day"
+     }
+    ]
+   },
+   {
+    "value": "Rider Support Lead",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "Santa Cruz Bicycles",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/how-santa-cruz-bicycles-service-hub"
+     }
+    ]
+   },
+   {
+    "value": "AVP of Support Services",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "Liberty Tax",
+      "competitor": "Zendesk",
+      "url": "https://www.zendesk.com/customer/liberty-tax/"
+     }
+    ]
+   },
+   {
+    "value": "Head of User Voice",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "Canva",
+      "competitor": "Zendesk",
+      "url": "https://www.zendesk.com/customer/canva/"
+     }
+    ]
+   },
+   {
+    "value": "Head of CRM",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "Sunsail and The Moorings",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/sunsail-and-the-moorings"
+     }
+    ]
+   },
+   {
+    "value": "Head of Digital and CX",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "Sealy",
+      "competitor": "Zendesk",
+      "url": "https://www.zendesk.com/customer/sealy-of-australia/"
+     }
+    ]
+   },
+   {
+    "value": "Senior Technical Marketing Manager",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "Boyd Corporation",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/boydcorporation"
+     }
+    ]
+   },
+   {
+    "value": "Project Manager, Customer Experience",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "Petstock",
+      "competitor": "Zendesk",
+      "url": "https://www.zendesk.com/customer/petstock/"
+     }
+    ]
+   },
+   {
+    "value": "Technical Operations Manager",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "Retention.com",
+      "competitor": "Intercom",
+      "url": "https://www.intercom.com/customers/retention-com"
+     }
+    ]
+   },
+   {
+    "value": "Project Lead for CX",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "BGL",
+      "competitor": "Zendesk",
+      "url": "https://www.zendesk.com/customer/bgl/"
+     }
+    ]
+   },
+   {
+    "value": "Technical Program Manager, Emergency Cash",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "GiveDirectly",
+      "competitor": "Zendesk",
+      "url": "https://www.zendesk.com/customer/givedirectly/"
+     }
+    ]
+   },
+   {
+    "value": "Head of Products and Services",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "Star21",
+      "competitor": "Zendesk",
+      "url": "https://www.zendesk.com/customer/star21/"
+     }
+    ]
+   },
+   {
+    "value": "Brand Manager",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "Synergym",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/synergym-customer-agent"
+     }
+    ]
+   },
+   {
+    "value": "Vice President, People Operations",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "Lucid Software",
+      "competitor": "Zendesk",
+      "url": "https://www.zendesk.com/customer/lucid-software-es/"
+     }
+    ]
+   },
+   {
+    "value": "Customer Experience Product Manager",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "RecargaPay",
+      "competitor": "Zendesk",
+      "url": "https://www.zendesk.com/customer/recargapay/"
+     }
+    ]
+   },
+   {
+    "value": "CIO",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "Thoughtworks",
+      "competitor": "Zendesk",
+      "url": "https://www.zendesk.com/customer/thoughtworks/"
+     }
+    ]
+   },
+   {
+    "value": "General Manager",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "Solo by MYOB",
+      "competitor": "Zendesk",
+      "url": "https://www.zendesk.com/customer/solo-by-myob/"
+     }
+    ]
+   },
+   {
+    "value": "Commercial Operations Manager",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "Nortek",
+      "competitor": "Zendesk",
+      "url": "https://www.zendesk.com/customer/nortek/"
+     }
+    ]
+   },
+   {
+    "value": "Head of Customer Support",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "Deputy",
+      "competitor": "Zendesk",
+      "url": "https://www.zendesk.com/customer/deputy/"
+     }
+    ]
+   },
+   {
+    "value": "Senior Vice President of Customer Experience at Mimecast",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "Mimecast",
+      "competitor": "Zendesk",
+      "url": "https://www.zendesk.com/customer/mimecast/"
+     }
+    ]
+   },
+   {
+    "value": "Solutions & Client Experience Analyst",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "Inter",
+      "competitor": "Intercom",
+      "url": "https://www.intercom.com/customers/inter"
+     }
+    ]
+   },
+   {
+    "value": "Head of Customer Care",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "Resurs Bank",
+      "competitor": "Zendesk",
+      "url": "https://www.zendesk.com/customer/resurs-bank/"
+     }
+    ]
+   },
+   {
+    "value": "Senior Operations Excellence, E-Commerce",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "Qantas Loyalty",
+      "competitor": "Zendesk",
+      "url": "https://www.zendesk.com/customer/qantas-loyalty/"
+     }
+    ]
+   },
+   {
+    "value": "Director of Member Relations",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "Unéo",
+      "competitor": "Zendesk",
+      "url": "https://www.zendesk.com/customer/uneo/"
+     }
+    ]
+   },
+   {
+    "value": "Head of Digital & Sustainability",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "Wilderness Motorhomes",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/wilderness-motorhomes"
+     }
+    ]
+   },
+   {
+    "value": "Project Manager",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "Kuntze Instruments",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/kuntze"
+     }
+    ]
+   },
+   {
+    "value": "Acting National Manager of Customer Experience and Strategy, Fundraising",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "The Smith Family",
+      "competitor": "Zendesk",
+      "url": "https://www.zendesk.com/customer/the-smith-family/"
+     }
+    ]
+   },
+   {
+    "value": "Customer Experience Manager",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "Coco Republic",
+      "competitor": "Zendesk",
+      "url": "https://www.zendesk.com/customer/coco-republic/"
+     }
+    ]
+   },
+   {
+    "value": "Customer Care Director",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "Serasa Experian",
+      "competitor": "Zendesk",
+      "url": "https://www.zendesk.com/customer/serasa-experian/"
+     }
+    ]
+   },
+   {
+    "value": "CRM Administrator",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "Oolio",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/oolio"
+     }
+    ]
+   },
+   {
+    "value": "Director of Member Success",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "Youth on Course",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/youth-on-course"
+     }
+    ]
+   },
+   {
+    "value": "Product Manager of the Support Team",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "KOHO",
+      "competitor": "Zendesk",
+      "url": "https://www.zendesk.com/customer/koho/"
+     }
+    ]
+   },
+   {
+    "value": "Business Transformation Lead",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "Stonegate Group",
+      "competitor": "Zendesk",
+      "url": "https://www.zendesk.com/customer/stonegate-group/"
+     }
+    ]
+   },
+   {
+    "value": "Senior Director of Customer Engagement",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "Kaplan Early Learning Company",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/kaplan"
+     }
+    ]
+   },
+   {
+    "value": "Chief Support Officer",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "Miss Group",
+      "competitor": "Intercom",
+      "url": "https://www.intercom.com/customers/miss-group"
+     }
+    ]
+   },
+   {
+    "value": "Support Desk Manager",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "PayShepherd",
+      "competitor": "Intercom",
+      "url": "https://www.intercom.com/customers/payshepherd"
+     }
+    ]
+   },
+   {
+    "value": "Director of Client Success",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "Otus",
+      "competitor": "Intercom",
+      "url": "https://www.intercom.com/customers/otus"
+     }
+    ]
+   },
+   {
+    "value": "Global Head of Customer Support",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "Fathom",
+      "competitor": "Intercom",
+      "url": "https://www.intercom.com/customers/fathom"
+     }
+    ]
+   },
+   {
+    "value": "Account Development Representative Manager",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "Envoy",
+      "competitor": "Intercom",
+      "url": "https://www.intercom.com/customers/envoy"
+     }
+    ]
+   },
+   {
+    "value": "Senior Project Manager",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "Swapfiets",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/swapfiets"
+     }
+    ]
+   },
+   {
+    "value": "Director of Operations",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "Mebit",
+      "competitor": "Intercom",
+      "url": "https://www.intercom.com/customers/mebit"
+     }
+    ]
+   },
+   {
+    "value": "Business Intelligence Coordinator",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "Ideris",
+      "competitor": "Intercom",
+      "url": "https://www.intercom.com/customers/ideris"
+     }
+    ]
+   },
+   {
+    "value": "Head of User Operations",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "AI21 Labs",
+      "competitor": "Intercom",
+      "url": "https://www.intercom.com/customers/ai21-labs"
+     }
+    ]
+   },
+   {
+    "value": "Support Manager",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "Dental Intelligence",
+      "competitor": "Intercom",
+      "url": "https://www.intercom.com/customers/dental-intelligence"
+     }
+    ]
+   },
+   {
+    "value": "CEO and Founder",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "Hospitable",
+      "competitor": "Intercom",
+      "url": "https://www.intercom.com/customers/hospitable"
+     }
+    ]
+   },
+   {
+    "value": "Online Sales Manager",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "Bluesun Hotels & Resorts",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/bluesun-hotels-resorts"
+     }
+    ]
+   },
+   {
+    "value": "Vice President of Customer Experience",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "3Commas",
+      "competitor": "Intercom",
+      "url": "https://www.intercom.com/customers/3commas"
+     }
+    ]
+   },
+   {
+    "value": "Engine Room Manager",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "Appliances Online",
+      "competitor": "Intercom",
+      "url": "https://www.intercom.com/customers/appliances-online"
+     }
+    ]
+   },
+   {
+    "value": "Director of Sales",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "AgriWebb",
+      "competitor": "Intercom",
+      "url": "https://www.intercom.com/customers/agriwebb"
+     }
+    ]
+   },
+   {
+    "value": "CEO and Co-Founder",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "GreenPal",
+      "competitor": "Intercom",
+      "url": "https://www.intercom.com/customers/greenpal"
+     }
+    ]
+   },
+   {
+    "value": "Head of Customer Success",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "October",
+      "competitor": "Intercom",
+      "url": "https://www.intercom.com/customers/october"
+     }
+    ]
+   },
+   {
+    "value": "unknown",
+    "count": 4,
+    "pct": 5,
+    "label": "4 of 88 (5%)",
+    "weak": false,
+    "examples": []
+   }
+  ]
+ },
+ "previous_tool": {
+  "n": 88,
+  "unknown": 36,
+  "rows": [
+   {
+    "value": "Zendesk",
+    "count": 16,
+    "pct": 18,
+    "label": "16 of 88 (18%)",
+    "weak": false,
+    "examples": [
+     {
+      "customer": "Bluesun Hotels & Resorts",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/bluesun-hotels-resorts"
+     },
+     {
+      "customer": "3Commas",
+      "competitor": "Intercom",
+      "url": "https://www.intercom.com/customers/3commas"
+     },
+     {
+      "customer": "Camplify",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/camplify"
+     }
+    ]
+   },
+   {
+    "value": "Email / shared inbox",
+    "count": 14,
+    "pct": 16,
+    "label": "14 of 88 (16%)",
+    "weak": false,
+    "examples": [
+     {
+      "customer": "Sunsail and The Moorings",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/sunsail-and-the-moorings"
+     },
+     {
+      "customer": "AI21 Labs",
+      "competitor": "Intercom",
+      "url": "https://www.intercom.com/customers/ai21-labs"
+     },
+     {
+      "customer": "GiveDirectly",
+      "competitor": "Zendesk",
+      "url": "https://www.zendesk.com/customer/givedirectly/"
+     }
+    ]
+   },
+   {
+    "value": "Salesforce",
+    "count": 9,
+    "pct": 10,
+    "label": "9 of 88 (10%)",
+    "weak": false,
+    "examples": [
+     {
+      "customer": "Checkwriters",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/checkwriters"
+     },
+     {
+      "customer": "Dental Intelligence",
+      "competitor": "Intercom",
+      "url": "https://www.intercom.com/customers/dental-intelligence"
+     },
+     {
+      "customer": "Catapult",
+      "competitor": "Zendesk",
+      "url": "https://www.zendesk.com/customer/catapult/"
+     }
+    ]
+   },
+   {
+    "value": "Legacy / in-house system",
+    "count": 5,
+    "pct": 6,
+    "label": "5 of 88 (6%)",
+    "weak": false,
+    "examples": [
+     {
+      "customer": "Asaas",
+      "competitor": "Zendesk",
+      "url": "https://www.zendesk.com/customer/asaas/"
+     },
+     {
+      "customer": "MadeiraMadeira",
+      "competitor": "Zendesk",
+      "url": "https://www.zendesk.com/customer/madeiramadeira/"
+     },
+     {
+      "customer": "Petstock",
+      "competitor": "Zendesk",
+      "url": "https://www.zendesk.com/customer/petstock/"
+     }
+    ]
+   },
+   {
+    "value": "Freshdesk",
+    "count": 4,
+    "pct": 5,
+    "label": "4 of 88 (5%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "Camplify",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/camplify"
+     },
+     {
+      "customer": "ISSA",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/issa-customer-agent"
+     },
+     {
+      "customer": "Oolio",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/oolio"
+     }
+    ]
+   },
+   {
+    "value": "Spreadsheets / docs",
+    "count": 3,
+    "pct": 3,
+    "label": "3 of 88 (3%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "Riverside Insights",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/riverside-insights-unified-crm"
+     },
+     {
+      "customer": "Stonegate Group",
+      "competitor": "Zendesk",
+      "url": "https://www.zendesk.com/customer/stonegate-group/"
+     },
+     {
+      "customer": "Sunsail and The Moorings",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/sunsail-and-the-moorings"
+     }
+    ]
+   },
+   {
+    "value": "Phone / chat channels",
+    "count": 3,
+    "pct": 3,
+    "label": "3 of 88 (3%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "Envoy",
+      "competitor": "Intercom",
+      "url": "https://www.intercom.com/customers/envoy"
+     },
+     {
+      "customer": "Miss Group",
+      "competitor": "Intercom",
+      "url": "https://www.intercom.com/customers/miss-group"
+     },
+     {
+      "customer": "Ringostat",
+      "competitor": "Intercom",
+      "url": "https://www.intercom.com/customers/ringostat"
+     }
+    ]
+   },
+   {
+    "value": "HubSpot",
+    "count": 2,
+    "pct": 2,
+    "label": "2 of 88 (2%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "Virtual Dental Care",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/virtual-dental-care"
+     },
+     {
+      "customer": "RateMyAgent",
+      "competitor": "Intercom",
+      "url": "https://www.intercom.com/customers/ratemyagent"
+     }
+    ]
+   },
+   {
+    "value": "Intercom",
+    "count": 2,
+    "pct": 2,
+    "label": "2 of 88 (2%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "Deputy",
+      "competitor": "Zendesk",
+      "url": "https://www.zendesk.com/customer/deputy/"
+     },
+     {
+      "customer": "KOHO",
+      "competitor": "Zendesk",
+      "url": "https://www.zendesk.com/customer/koho/"
+     }
+    ]
+   },
+   {
+    "value": "LiveLeader",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "Sticos",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/sticos"
+     }
+    ]
+   },
+   {
+    "value": "NetSuite",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "Riverside Insights",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/riverside-insights-unified-crm"
+     }
+    ]
+   },
+   {
+    "value": "Tableau",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "Riverside Insights",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/riverside-insights-unified-crm"
+     }
+    ]
+   },
+   {
+    "value": "Help Scout",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "Frame.io",
+      "competitor": "Intercom",
+      "url": "https://www.intercom.com/customers/frame-io"
+     }
+    ]
+   },
+   {
+    "value": "LiveChat",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "SPOC Automation",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/spoc-automation"
+     }
+    ]
+   },
+   {
+    "value": "HubSpot Workflows",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "EnergySage",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/how-energysage-became-a-faster-more-trusted-partner-to-every-homeowner-going-solar-with-hubspot-agent-cli-cutting-weeks-of-work-to-a-single-day"
+     }
+    ]
+   },
+   {
+    "value": "HubSpot CRM",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "Santa Cruz Bicycles",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/how-santa-cruz-bicycles-service-hub"
+     }
+    ]
+   },
+   {
+    "value": "Zoho CRM",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "InspectionXpert",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/inspectionxpert"
+     }
+    ]
+   },
+   {
+    "value": "ActiveCampaign",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "InspectionXpert",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/inspectionxpert"
+     }
+    ]
+   },
+   {
+    "value": "Helpjuice",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "InspectionXpert",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/inspectionxpert"
+     }
+    ]
+   },
+   {
+    "value": "Teams",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "Sunsail and The Moorings",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/sunsail-and-the-moorings"
+     }
+    ]
+   },
+   {
+    "value": "Pardot",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "Boyd Corporation",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/boydcorporation"
+     }
+    ]
+   },
+   {
+    "value": "WordPress",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "Retention.com",
+      "competitor": "Intercom",
+      "url": "https://www.intercom.com/customers/retention-com"
+     }
+    ]
+   },
+   {
+    "value": "Bluehost",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "Virtual Dental Care",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/virtual-dental-care"
+     }
+    ]
+   },
+   {
+    "value": "WordPress paid plugins",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "Virtual Dental Care",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/virtual-dental-care"
+     }
+    ]
+   },
+   {
+    "value": "Calendly",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "Virtual Dental Care",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/virtual-dental-care"
+     }
+    ]
+   },
+   {
+    "value": "Hootsuite",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "Virtual Dental Care",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/virtual-dental-care"
+     }
+    ]
+   },
+   {
+    "value": "Infusionsoft",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "Virtual Dental Care",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/virtual-dental-care"
+     }
+    ]
+   },
+   {
+    "value": "IBM Watson",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "Inter",
+      "competitor": "Intercom",
+      "url": "https://www.intercom.com/customers/inter"
+     }
+    ]
+   },
+   {
+    "value": "Pipedrive",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "Kuntze Instruments",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/kuntze"
+     }
+    ]
+   },
+   {
+    "value": "Zoho",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "Oolio",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/oolio"
+     }
+    ]
+   },
+   {
+    "value": "ConnectWise",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "Oolio",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/oolio"
+     }
+    ]
+   },
+   {
+    "value": "Jira Service Management",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "PayShepherd",
+      "competitor": "Intercom",
+      "url": "https://www.intercom.com/customers/payshepherd"
+     }
+    ]
+   },
+   {
+    "value": "unknown",
+    "count": 36,
+    "pct": 41,
+    "label": "36 of 88 (41%)",
+    "weak": false,
+    "examples": []
+   }
+  ]
+ },
+ "metric_types": {
+  "n": 88,
+  "unknown": 1,
+  "rows": [
+   {
+    "value": "Efficiency / automation",
+    "count": 61,
+    "pct": 69,
+    "label": "61 of 88 (69%)",
+    "weak": false,
+    "examples": [
+     {
+      "customer": "Amadori",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/amadori"
+     },
+     {
+      "customer": "3Commas",
+      "competitor": "Intercom",
+      "url": "https://www.intercom.com/customers/3commas"
+     },
+     {
+      "customer": "Asaas",
+      "competitor": "Zendesk",
+      "url": "https://www.zendesk.com/customer/asaas/"
+     }
+    ]
+   },
+   {
+    "value": "Time saved / speed",
+    "count": 52,
+    "pct": 59,
+    "label": "52 of 88 (59%)",
+    "weak": false,
+    "examples": [
+     {
+      "customer": "Bitfocus",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/bitfocus-customer-agent"
+     },
+     {
+      "customer": "AI21 Labs",
+      "competitor": "Intercom",
+      "url": "https://www.intercom.com/customers/ai21-labs"
+     },
+     {
+      "customer": "Asaas",
+      "competitor": "Zendesk",
+      "url": "https://www.zendesk.com/customer/asaas/"
+     }
+    ]
+   },
+   {
+    "value": "CSAT / NPS",
+    "count": 34,
+    "pct": 39,
+    "label": "34 of 88 (39%)",
+    "weak": false,
+    "examples": [
+     {
+      "customer": "InspectionXpert",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/inspectionxpert"
+     },
+     {
+      "customer": "3Commas",
+      "competitor": "Intercom",
+      "url": "https://www.intercom.com/customers/3commas"
+     },
+     {
+      "customer": "Asaas",
+      "competitor": "Zendesk",
+      "url": "https://www.zendesk.com/customer/asaas/"
+     }
+    ]
+   },
+   {
+    "value": "Other",
+    "count": 24,
+    "pct": 27,
+    "label": "24 of 88 (27%)",
+    "weak": false,
+    "examples": [
+     {
+      "customer": "Amadori",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/amadori"
+     },
+     {
+      "customer": "Code for America",
+      "competitor": "Intercom",
+      "url": "https://www.intercom.com/customers/code-for-america"
+     },
+     {
+      "customer": "BGL",
+      "competitor": "Zendesk",
+      "url": "https://www.zendesk.com/customer/bgl/"
+     }
+    ]
+   },
+   {
+    "value": "Revenue / conversion",
+    "count": 18,
+    "pct": 20,
+    "label": "18 of 88 (20%)",
+    "weak": false,
+    "examples": [
+     {
+      "customer": "Bluesun Hotels & Resorts",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/bluesun-hotels-resorts"
+     },
+     {
+      "customer": "AgriWebb",
+      "competitor": "Intercom",
+      "url": "https://www.intercom.com/customers/agriwebb"
+     },
+     {
+      "customer": "KOHO",
+      "competitor": "Zendesk",
+      "url": "https://www.zendesk.com/customer/koho/"
+     }
+    ]
+   },
+   {
+    "value": "Cost saved",
+    "count": 14,
+    "pct": 16,
+    "label": "14 of 88 (16%)",
+    "weak": false,
+    "examples": [
+     {
+      "customer": "Bitfocus",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/bitfocus-customer-agent"
+     },
+     {
+      "customer": "AgriWebb",
+      "competitor": "Intercom",
+      "url": "https://www.intercom.com/customers/agriwebb"
+     },
+     {
+      "customer": "KOHO",
+      "competitor": "Zendesk",
+      "url": "https://www.zendesk.com/customer/koho/"
+     }
+    ]
+   },
+   {
+    "value": "unknown",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": false,
+    "examples": []
+   }
+  ]
+ },
+ "metrics_total": 329,
+ "problem_theme": {
+  "n": 88,
+  "unknown": 0,
+  "rows": [
+   {
+    "value": "Fragmented Systems and Silos",
+    "count": 37,
+    "pct": 42,
+    "label": "37 of 88 (42%)",
+    "weak": false,
+    "examples": [
+     {
+      "customer": "Amadori",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/amadori"
+     },
+     {
+      "customer": "Appliances Online",
+      "competitor": "Intercom",
+      "url": "https://www.intercom.com/customers/appliances-online"
+     },
+     {
+      "customer": "Asaas",
+      "competitor": "Zendesk",
+      "url": "https://www.zendesk.com/customer/asaas/"
+     }
+    ]
+   },
+   {
+    "value": "Support Overload and Backlogs",
+    "count": 17,
+    "pct": 19,
+    "label": "17 of 88 (19%)",
+    "weak": false,
+    "examples": [
+     {
+      "customer": "Bitfocus",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/bitfocus-customer-agent"
+     },
+     {
+      "customer": "Bailey Nelson",
+      "competitor": "Intercom",
+      "url": "https://www.intercom.com/customers/bailey-nelson"
+     },
+     {
+      "customer": "BGL",
+      "competitor": "Zendesk",
+      "url": "https://www.zendesk.com/customer/bgl/"
+     }
+    ]
+   },
+   {
+    "value": "Other (unmatched)",
+    "count": 13,
+    "pct": 15,
+    "label": "13 of 88 (15%)",
+    "weak": false,
+    "examples": [
+     {
+      "customer": "SPOC Automation",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/spoc-automation"
+     },
+     {
+      "customer": "3Commas",
+      "competitor": "Intercom",
+      "url": "https://www.intercom.com/customers/3commas"
+     },
+     {
+      "customer": "GiveDirectly",
+      "competitor": "Zendesk",
+      "url": "https://www.zendesk.com/customer/givedirectly/"
+     }
+    ]
+   },
+   {
+    "value": "Outdated Legacy Technology",
+    "count": 12,
+    "pct": 14,
+    "label": "12 of 88 (14%)",
+    "weak": false,
+    "examples": [
+     {
+      "customer": "Boyd Corporation",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/boydcorporation"
+     },
+     {
+      "customer": "AI21 Labs",
+      "competitor": "Intercom",
+      "url": "https://www.intercom.com/customers/ai21-labs"
+     },
+     {
+      "customer": "MadeiraMadeira",
+      "competitor": "Zendesk",
+      "url": "https://www.zendesk.com/customer/madeiramadeira/"
+     }
+    ]
+   },
+   {
+    "value": "Scaling and Headcount Pressures",
+    "count": 7,
+    "pct": 8,
+    "label": "7 of 88 (8%)",
+    "weak": false,
+    "examples": [
+     {
+      "customer": "Checkwriters",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/checkwriters"
+     },
+     {
+      "customer": "Inter",
+      "competitor": "Intercom",
+      "url": "https://www.intercom.com/customers/inter"
+     },
+     {
+      "customer": "KOHO",
+      "competitor": "Zendesk",
+      "url": "https://www.zendesk.com/customer/koho/"
+     }
+    ]
+   },
+   {
+    "value": "Lack of Visibility and Data",
+    "count": 2,
+    "pct": 2,
+    "label": "2 of 88 (2%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "Atlassian",
+      "competitor": "Intercom",
+      "url": "https://www.intercom.com/customers/atlassian"
+     },
+     {
+      "customer": "Canva",
+      "competitor": "Zendesk",
+      "url": "https://www.zendesk.com/customer/canva/"
+     }
+    ]
+   },
+   {
+    "value": "unknown",
+    "count": 0,
+    "pct": 0,
+    "label": "0 of 88 (0%)",
+    "weak": false,
+    "examples": []
+   }
+  ]
+ },
+ "trigger_theme": {
+  "n": 88,
+  "unknown": 1,
+  "rows": [
+   {
+    "value": "Rapid Business Growth",
+    "count": 51,
+    "pct": 58,
+    "label": "51 of 88 (58%)",
+    "weak": false,
+    "examples": [
+     {
+      "customer": "Bitfocus",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/bitfocus-customer-agent"
+     },
+     {
+      "customer": "3Commas",
+      "competitor": "Intercom",
+      "url": "https://www.intercom.com/customers/3commas"
+     },
+     {
+      "customer": "Asaas",
+      "competitor": "Zendesk",
+      "url": "https://www.zendesk.com/customer/asaas/"
+     }
+    ]
+   },
+   {
+    "value": "Mergers and Digital Transformation",
+    "count": 11,
+    "pct": 12,
+    "label": "11 of 88 (12%)",
+    "weak": false,
+    "examples": [
+     {
+      "customer": "Amadori",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/amadori"
+     },
+     {
+      "customer": "Atlassian",
+      "competitor": "Intercom",
+      "url": "https://www.intercom.com/customers/atlassian"
+     },
+     {
+      "customer": "Colnago",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/colnago"
+     }
+    ]
+   },
+   {
+    "value": "Adopting Automation and AI",
+    "count": 10,
+    "pct": 11,
+    "label": "10 of 88 (11%)",
+    "weak": false,
+    "examples": [
+     {
+      "customer": "InspectionXpert",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/inspectionxpert"
+     },
+     {
+      "customer": "AI21 Labs",
+      "competitor": "Intercom",
+      "url": "https://www.intercom.com/customers/ai21-labs"
+     },
+     {
+      "customer": "Catapult",
+      "competitor": "Zendesk",
+      "url": "https://www.zendesk.com/customer/catapult/"
+     }
+    ]
+   },
+   {
+    "value": "Contract Expiration and Tool Replacement",
+    "count": 8,
+    "pct": 9,
+    "label": "8 of 88 (9%)",
+    "weak": false,
+    "examples": [
+     {
+      "customer": "Boyd Corporation",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/boydcorporation"
+     },
+     {
+      "customer": "Ideris",
+      "competitor": "Intercom",
+      "url": "https://www.intercom.com/customers/ideris"
+     },
+     {
+      "customer": "DFIN",
+      "competitor": "Zendesk",
+      "url": "https://www.zendesk.com/customer/dfin/"
+     }
+    ]
+   },
+   {
+    "value": "Pandemic and External Surges",
+    "count": 6,
+    "pct": 7,
+    "label": "6 of 88 (7%)",
+    "weak": false,
+    "examples": [
+     {
+      "customer": "SPOC Automation",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/spoc-automation"
+     },
+     {
+      "customer": "Code for America",
+      "competitor": "Intercom",
+      "url": "https://www.intercom.com/customers/code-for-america"
+     },
+     {
+      "customer": "GiveDirectly",
+      "competitor": "Zendesk",
+      "url": "https://www.zendesk.com/customer/givedirectly/"
+     }
+    ]
+   },
+   {
+    "value": "Other (unmatched)",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": true,
+    "examples": [
+     {
+      "customer": "Sticos",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/sticos"
+     }
+    ]
+   },
+   {
+    "value": "unknown",
+    "count": 1,
+    "pct": 1,
+    "label": "1 of 88 (1%)",
+    "weak": false,
+    "examples": []
+   }
+  ]
+ },
+ "size_known": {
+  "count": 45,
+  "n": 88,
+  "label": "45 of 88 (51%)",
+  "enough_for_strong_advice": false,
+  "rule": "at least 60% of rows need a known size"
+ },
+ "gaps": {
+  "industries": [
+   {
+    "value": "Healthcare & Life Sciences",
+    "count": 3,
+    "label": "3 of 88 (3%)"
+   },
+   {
+    "value": "Media, Entertainment & Gaming",
+    "count": 4,
+    "label": "4 of 88 (5%)"
+   },
+   {
+    "value": "Transportation & Logistics",
+    "count": 1,
+    "label": "1 of 88 (1%)"
+   },
+   {
+    "value": "Real Estate & Construction",
+    "count": 0,
+    "label": "0 of 88 (0%)"
+   },
+   {
+    "value": "Professional & Business Services",
+    "count": 1,
+    "label": "1 of 88 (1%)"
+   },
+   {
+    "value": "Marketing & Advertising",
+    "count": 1,
+    "label": "1 of 88 (1%)"
+   },
+   {
+    "value": "Telecommunications",
+    "count": 1,
+    "label": "1 of 88 (1%)"
+   },
+   {
+    "value": "Government & Nonprofit",
+    "count": 3,
+    "label": "3 of 88 (3%)"
+   },
+   {
+    "value": "Energy & Utilities",
+    "count": 1,
+    "label": "1 of 88 (1%)"
+   },
+   {
+    "value": "Consumer Services",
+    "count": 3,
+    "label": "3 of 88 (3%)"
+   }
+  ],
+  "regions": [
+   {
+    "value": "India",
+    "count": 0,
+    "label": "0 of 88 (0%)"
+   },
+   {
+    "value": "Middle East & Africa",
+    "count": 1,
+    "label": "1 of 88 (1%)"
+   }
+  ]
+ },
+ "competitors": {
+  "HubSpot": {
+   "n": 29,
+   "industry": {
+    "value": "Software & SaaS / Travel, Hospitality & Food",
+    "count": 5,
+    "label": "5 of 29 (17%) each",
+    "weak": false,
+    "tied": 2
+   },
+   "department": {
+    "value": "IT",
+    "count": 7,
+    "label": "7 of 29 (24%)",
+    "weak": false,
+    "tied": 1
+   },
+   "region": {
+    "value": "Europe",
+    "count": 9,
+    "label": "9 of 29 (31%)",
+    "weak": false,
+    "tied": 1
+   },
+   "size": {
+    "value": "Enterprise",
+    "count": 13,
+    "label": "13 of 29 (45%)",
+    "weak": false,
+    "tied": 1
+   },
+   "size_known": "29 of 29 (100%)",
+   "metric_type": {
+    "value": "Efficiency / automation",
+    "count": 16,
+    "label": "16 of 29 (55%)",
+    "weak": false,
+    "tied": 1
+   },
+   "industry_table": {
+    "n": 29,
+    "unknown": 0,
+    "rows": [
+     {
+      "value": "Software & SaaS",
+      "count": 5,
+      "pct": 17,
+      "label": "5 of 29 (17%)",
+      "weak": false,
+      "examples": [
+       {
+        "customer": "Bitfocus",
+        "competitor": "HubSpot",
+        "url": "https://www.hubspot.com/case-studies/bitfocus-customer-agent"
+       },
+       {
+        "customer": "InspectionXpert",
+        "competitor": "HubSpot",
+        "url": "https://www.hubspot.com/case-studies/inspectionxpert"
+       },
+       {
+        "customer": "Oolio",
+        "competitor": "HubSpot",
+        "url": "https://www.hubspot.com/case-studies/oolio"
+       }
+      ]
+     },
+     {
+      "value": "Travel, Hospitality & Food",
+      "count": 5,
+      "pct": 17,
+      "label": "5 of 29 (17%)",
+      "weak": false,
+      "examples": [
+       {
+        "customer": "Amadori",
+        "competitor": "HubSpot",
+        "url": "https://www.hubspot.com/case-studies/amadori"
+       },
+       {
+        "customer": "Bluesun Hotels & Resorts",
+        "competitor": "HubSpot",
+        "url": "https://www.hubspot.com/case-studies/bluesun-hotels-resorts"
+       },
+       {
+        "customer": "Camplify",
+        "competitor": "HubSpot",
+        "url": "https://www.hubspot.com/case-studies/camplify"
+       }
+      ]
+     },
+     {
+      "value": "Manufacturing & Industrial",
+      "count": 4,
+      "pct": 14,
+      "label": "4 of 29 (14%)",
+      "weak": true,
+      "examples": [
+       {
+        "customer": "Boyd Corporation",
+        "competitor": "HubSpot",
+        "url": "https://www.hubspot.com/case-studies/boydcorporation"
+       },
+       {
+        "customer": "Kuntze Instruments",
+        "competitor": "HubSpot",
+        "url": "https://www.hubspot.com/case-studies/kuntze"
+       },
+       {
+        "customer": "SPOC Automation",
+        "competitor": "HubSpot",
+        "url": "https://www.hubspot.com/case-studies/spoc-automation"
+       }
+      ]
+     },
+     {
+      "value": "Education",
+      "count": 3,
+      "pct": 10,
+      "label": "3 of 29 (10%)",
+      "weak": true,
+      "examples": [
+       {
+        "customer": "ISSA",
+        "competitor": "HubSpot",
+        "url": "https://www.hubspot.com/case-studies/issa-customer-agent"
+       },
+       {
+        "customer": "Kaplan Early Learning Company",
+        "competitor": "HubSpot",
+        "url": "https://www.hubspot.com/case-studies/kaplan"
+       },
+       {
+        "customer": "Riverside Insights",
+        "competitor": "HubSpot",
+        "url": "https://www.hubspot.com/case-studies/riverside-insights-unified-crm"
+       }
+      ]
+     },
+     {
+      "value": "Media, Entertainment & Gaming",
+      "count": 3,
+      "pct": 10,
+      "label": "3 of 29 (10%)",
+      "weak": true,
+      "examples": [
+       {
+        "customer": "Colnago",
+        "competitor": "HubSpot",
+        "url": "https://www.hubspot.com/case-studies/colnago"
+       },
+       {
+        "customer": "Synergym",
+        "competitor": "HubSpot",
+        "url": "https://www.hubspot.com/case-studies/synergym-customer-agent"
+       },
+       {
+        "customer": "UNTOLD",
+        "competitor": "HubSpot",
+        "url": "https://www.hubspot.com/case-studies/untold"
+       }
+      ]
+     },
+     {
+      "value": "Consumer Services",
+      "count": 2,
+      "pct": 7,
+      "label": "2 of 29 (7%)",
+      "weak": true,
+      "examples": [
+       {
+        "customer": "ResellerRatings",
+        "competitor": "HubSpot",
+        "url": "https://www.hubspot.com/case-studies/resellerratings"
+       },
+       {
+        "customer": "Swapfiets",
+        "competitor": "HubSpot",
+        "url": "https://www.hubspot.com/case-studies/swapfiets"
+       }
+      ]
+     },
+     {
+      "value": "Financial Services & Fintech",
+      "count": 1,
+      "pct": 3,
+      "label": "1 of 29 (3%)",
+      "weak": true,
+      "examples": [
+       {
+        "customer": "Katapult",
+        "competitor": "HubSpot",
+        "url": "https://www.hubspot.com/case-studies/katapult"
+       }
+      ]
+     },
+     {
+      "value": "Professional & Business Services",
+      "count": 1,
+      "pct": 3,
+      "label": "1 of 29 (3%)",
+      "weak": true,
+      "examples": [
+       {
+        "customer": "Checkwriters",
+        "competitor": "HubSpot",
+        "url": "https://www.hubspot.com/case-studies/checkwriters"
+       }
+      ]
+     },
+     {
+      "value": "Healthcare & Life Sciences",
+      "count": 1,
+      "pct": 3,
+      "label": "1 of 29 (3%)",
+      "weak": true,
+      "examples": [
+       {
+        "customer": "FitForMe",
+        "competitor": "HubSpot",
+        "url": "https://www.hubspot.com/case-studies/fitforme"
+       }
+      ]
+     },
+     {
+      "value": "Marketing & Advertising",
+      "count": 1,
+      "pct": 3,
+      "label": "1 of 29 (3%)",
+      "weak": true,
+      "examples": [
+       {
+        "customer": "Six & Flow",
+        "competitor": "HubSpot",
+        "url": "https://www.hubspot.com/case-studies/six-flow"
+       }
+      ]
+     },
+     {
+      "value": "Retail & E-commerce",
+      "count": 1,
+      "pct": 3,
+      "label": "1 of 29 (3%)",
+      "weak": true,
+      "examples": [
+       {
+        "customer": "Megaworld Lifestyle Malls",
+        "competitor": "HubSpot",
+        "url": "https://www.hubspot.com/case-studies/megaworld-lifestyle-malls"
+       }
+      ]
+     },
+     {
+      "value": "Energy & Utilities",
+      "count": 1,
+      "pct": 3,
+      "label": "1 of 29 (3%)",
+      "weak": true,
+      "examples": [
+       {
+        "customer": "EnergySage",
+        "competitor": "HubSpot",
+        "url": "https://www.hubspot.com/case-studies/how-energysage-became-a-faster-more-trusted-partner-to-every-homeowner-going-solar-with-hubspot-agent-cli-cutting-weeks-of-work-to-a-single-day"
+       }
+      ]
+     },
+     {
+      "value": "Government & Nonprofit",
+      "count": 1,
+      "pct": 3,
+      "label": "1 of 29 (3%)",
+      "weak": true,
+      "examples": [
+       {
+        "customer": "Youth on Course",
+        "competitor": "HubSpot",
+        "url": "https://www.hubspot.com/case-studies/youth-on-course"
+       }
+      ]
+     },
+     {
+      "value": "unknown",
+      "count": 0,
+      "pct": 0,
+      "label": "0 of 29 (0%)",
+      "weak": false,
+      "examples": []
+     }
+    ]
+   },
+   "department_table": {
+    "n": 29,
+    "unknown": 3,
+    "rows": [
+     {
+      "value": "IT",
+      "count": 7,
+      "pct": 24,
+      "label": "7 of 29 (24%)",
+      "weak": false,
+      "examples": [
+       {
+        "customer": "Amadori",
+        "competitor": "HubSpot",
+        "url": "https://www.hubspot.com/case-studies/amadori"
+       },
+       {
+        "customer": "Camplify",
+        "competitor": "HubSpot",
+        "url": "https://www.hubspot.com/case-studies/camplify"
+       },
+       {
+        "customer": "EnergySage",
+        "competitor": "HubSpot",
+        "url": "https://www.hubspot.com/case-studies/how-energysage-became-a-faster-more-trusted-partner-to-every-homeowner-going-solar-with-hubspot-agent-cli-cutting-weeks-of-work-to-a-single-day"
+       }
+      ]
+     },
+     {
+      "value": "Support",
+      "count": 6,
+      "pct": 21,
+      "label": "6 of 29 (21%)",
+      "weak": false,
+      "examples": [
+       {
+        "customer": "ISSA",
+        "competitor": "HubSpot",
+        "url": "https://www.hubspot.com/case-studies/issa-customer-agent"
+       },
+       {
+        "customer": "Kaplan Early Learning Company",
+        "competitor": "HubSpot",
+        "url": "https://www.hubspot.com/case-studies/kaplan"
+       },
+       {
+        "customer": "Megaworld Lifestyle Malls",
+        "competitor": "HubSpot",
+        "url": "https://www.hubspot.com/case-studies/megaworld-lifestyle-malls"
+       }
+      ]
+     },
+     {
+      "value": "Marketing",
+      "count": 5,
+      "pct": 17,
+      "label": "5 of 29 (17%)",
+      "weak": false,
+      "examples": [
+       {
+        "customer": "Boyd Corporation",
+        "competitor": "HubSpot",
+        "url": "https://www.hubspot.com/case-studies/boydcorporation"
+       },
+       {
+        "customer": "Katapult",
+        "competitor": "HubSpot",
+        "url": "https://www.hubspot.com/case-studies/katapult"
+       },
+       {
+        "customer": "ResellerRatings",
+        "competitor": "HubSpot",
+        "url": "https://www.hubspot.com/case-studies/resellerratings"
+       }
+      ]
+     },
+     {
+      "value": "Ops",
+      "count": 4,
+      "pct": 14,
+      "label": "4 of 29 (14%)",
+      "weak": true,
+      "examples": [
+       {
+        "customer": "Bitfocus",
+        "competitor": "HubSpot",
+        "url": "https://www.hubspot.com/case-studies/bitfocus-customer-agent"
+       },
+       {
+        "customer": "Kuntze Instruments",
+        "competitor": "HubSpot",
+        "url": "https://www.hubspot.com/case-studies/kuntze"
+       },
+       {
+        "customer": "Riverside Insights",
+        "competitor": "HubSpot",
+        "url": "https://www.hubspot.com/case-studies/riverside-insights-unified-crm"
+       }
+      ]
+     },
+     {
+      "value": "Exec",
+      "count": 3,
+      "pct": 10,
+      "label": "3 of 29 (10%)",
+      "weak": true,
+      "examples": [
+       {
+        "customer": "Checkwriters",
+        "competitor": "HubSpot",
+        "url": "https://www.hubspot.com/case-studies/checkwriters"
+       },
+       {
+        "customer": "SPOC Automation",
+        "competitor": "HubSpot",
+        "url": "https://www.hubspot.com/case-studies/spoc-automation"
+       },
+       {
+        "customer": "Six & Flow",
+        "competitor": "HubSpot",
+        "url": "https://www.hubspot.com/case-studies/six-flow"
+       }
+      ]
+     },
+     {
+      "value": "Sales",
+      "count": 1,
+      "pct": 3,
+      "label": "1 of 29 (3%)",
+      "weak": true,
+      "examples": [
+       {
+        "customer": "Bluesun Hotels & Resorts",
+        "competitor": "HubSpot",
+        "url": "https://www.hubspot.com/case-studies/bluesun-hotels-resorts"
+       }
+      ]
+     },
+     {
+      "value": "unknown",
+      "count": 3,
+      "pct": 10,
+      "label": "3 of 29 (10%)",
+      "weak": false,
+      "examples": []
+     }
+    ]
+   }
+  },
+  "Intercom": {
+   "n": 30,
+   "industry": {
+    "value": "Software & SaaS",
+    "count": 15,
+    "label": "15 of 30 (50%)",
+    "weak": false,
+    "tied": 1
+   },
+   "department": {
+    "value": "Support",
+    "count": 16,
+    "label": "16 of 30 (53%)",
+    "weak": false,
+    "tied": 1
+   },
+   "region": {
+    "value": "North America",
+    "count": 13,
+    "label": "13 of 30 (43%)",
+    "weak": false,
+    "tied": 1
+   },
+   "size": {
+    "value": "no clear top (4 values tied)",
+    "count": 1,
+    "label": "1 of 30 (3%) each",
+    "weak": true,
+    "tied": 4
+   },
+   "size_known": "4 of 30 (13%)",
+   "metric_type": {
+    "value": "Efficiency / automation / Time saved / speed",
+    "count": 21,
+    "label": "21 of 30 (70%) each",
+    "weak": false,
+    "tied": 2
+   },
+   "industry_table": {
+    "n": 30,
+    "unknown": 0,
+    "rows": [
+     {
+      "value": "Software & SaaS",
+      "count": 15,
+      "pct": 50,
+      "label": "15 of 30 (50%)",
+      "weak": false,
+      "examples": [
+       {
+        "customer": "AI21 Labs",
+        "competitor": "Intercom",
+        "url": "https://www.intercom.com/customers/ai21-labs"
+       },
+       {
+        "customer": "AgriWebb",
+        "competitor": "Intercom",
+        "url": "https://www.intercom.com/customers/agriwebb"
+       },
+       {
+        "customer": "Atlassian",
+        "competitor": "Intercom",
+        "url": "https://www.intercom.com/customers/atlassian"
+       }
+      ]
+     },
+     {
+      "value": "Financial Services & Fintech",
+      "count": 6,
+      "pct": 20,
+      "label": "6 of 30 (20%)",
+      "weak": false,
+      "examples": [
+       {
+        "customer": "3Commas",
+        "competitor": "Intercom",
+        "url": "https://www.intercom.com/customers/3commas"
+       },
+       {
+        "customer": "Fathom",
+        "competitor": "Intercom",
+        "url": "https://www.intercom.com/customers/fathom"
+       },
+       {
+        "customer": "Inter",
+        "competitor": "Intercom",
+        "url": "https://www.intercom.com/customers/inter"
+       }
+      ]
+     },
+     {
+      "value": "Retail & E-commerce",
+      "count": 5,
+      "pct": 17,
+      "label": "5 of 30 (17%)",
+      "weak": false,
+      "examples": [
+       {
+        "customer": "Appliances Online",
+        "competitor": "Intercom",
+        "url": "https://www.intercom.com/customers/appliances-online"
+       },
+       {
+        "customer": "Bailey Nelson",
+        "competitor": "Intercom",
+        "url": "https://www.intercom.com/customers/bailey-nelson"
+       },
+       {
+        "customer": "Ideris",
+        "competitor": "Intercom",
+        "url": "https://www.intercom.com/customers/ideris"
+       }
+      ]
+     },
+     {
+      "value": "Healthcare & Life Sciences",
+      "count": 2,
+      "pct": 7,
+      "label": "2 of 30 (7%)",
+      "weak": true,
+      "examples": [
+       {
+        "customer": "Dental Intelligence",
+        "competitor": "Intercom",
+        "url": "https://www.intercom.com/customers/dental-intelligence"
+       },
+       {
+        "customer": "Birdie Care",
+        "competitor": "Intercom",
+        "url": "https://www.intercom.com/customers/birdie-care"
+       }
+      ]
+     },
+     {
+      "value": "Education",
+      "count": 2,
+      "pct": 7,
+      "label": "2 of 30 (7%)",
+      "weak": true,
+      "examples": [
+       {
+        "customer": "Otus",
+        "competitor": "Intercom",
+        "url": "https://www.intercom.com/customers/otus"
+       },
+       {
+        "customer": "Outschool",
+        "competitor": "Intercom",
+        "url": "https://www.intercom.com/customers/outschool"
+       }
+      ]
+     },
+     {
+      "value": "unknown",
+      "count": 0,
+      "pct": 0,
+      "label": "0 of 30 (0%)",
+      "weak": false,
+      "examples": []
+     }
+    ]
+   },
+   "department_table": {
+    "n": 30,
+    "unknown": 0,
+    "rows": [
+     {
+      "value": "Support",
+      "count": 16,
+      "pct": 53,
+      "label": "16 of 30 (53%)",
+      "weak": false,
+      "examples": [
+       {
+        "customer": "3Commas",
+        "competitor": "Intercom",
+        "url": "https://www.intercom.com/customers/3commas"
+       },
+       {
+        "customer": "AI21 Labs",
+        "competitor": "Intercom",
+        "url": "https://www.intercom.com/customers/ai21-labs"
+       },
+       {
+        "customer": "Appliances Online",
+        "competitor": "Intercom",
+        "url": "https://www.intercom.com/customers/appliances-online"
+       }
+      ]
+     },
+     {
+      "value": "Ops",
+      "count": 5,
+      "pct": 17,
+      "label": "5 of 30 (17%)",
+      "weak": false,
+      "examples": [
+       {
+        "customer": "Fresh Technology",
+        "competitor": "Intercom",
+        "url": "https://www.intercom.com/customers/fresh-technology"
+       },
+       {
+        "customer": "Mebit",
+        "competitor": "Intercom",
+        "url": "https://www.intercom.com/customers/mebit"
+       },
+       {
+        "customer": "Outschool",
+        "competitor": "Intercom",
+        "url": "https://www.intercom.com/customers/outschool"
+       }
+      ]
+     },
+     {
+      "value": "Exec",
+      "count": 4,
+      "pct": 13,
+      "label": "4 of 30 (13%)",
+      "weak": true,
+      "examples": [
+       {
+        "customer": "GreenPal",
+        "competitor": "Intercom",
+        "url": "https://www.intercom.com/customers/greenpal"
+       },
+       {
+        "customer": "Hospitable",
+        "competitor": "Intercom",
+        "url": "https://www.intercom.com/customers/hospitable"
+       },
+       {
+        "customer": "Living Spaces",
+        "competitor": "Intercom",
+        "url": "https://www.intercom.com/customers/livingspaces"
+       }
+      ]
+     },
+     {
+      "value": "Marketing",
+      "count": 2,
+      "pct": 7,
+      "label": "2 of 30 (7%)",
+      "weak": true,
+      "examples": [
+       {
+        "customer": "Code for America",
+        "competitor": "Intercom",
+        "url": "https://www.intercom.com/customers/code-for-america"
+       },
+       {
+        "customer": "Ringostat",
+        "competitor": "Intercom",
+        "url": "https://www.intercom.com/customers/ringostat"
+       }
+      ]
+     },
+     {
+      "value": "Sales",
+      "count": 2,
+      "pct": 7,
+      "label": "2 of 30 (7%)",
+      "weak": true,
+      "examples": [
+       {
+        "customer": "AgriWebb",
+        "competitor": "Intercom",
+        "url": "https://www.intercom.com/customers/agriwebb"
+       },
+       {
+        "customer": "Envoy",
+        "competitor": "Intercom",
+        "url": "https://www.intercom.com/customers/envoy"
+       }
+      ]
+     },
+     {
+      "value": "IT",
+      "count": 1,
+      "pct": 3,
+      "label": "1 of 30 (3%)",
+      "weak": true,
+      "examples": [
+       {
+        "customer": "Retention.com",
+        "competitor": "Intercom",
+        "url": "https://www.intercom.com/customers/retention-com"
+       }
+      ]
+     },
+     {
+      "value": "unknown",
+      "count": 0,
+      "pct": 0,
+      "label": "0 of 30 (0%)",
+      "weak": false,
+      "examples": []
+     }
+    ]
+   }
+  },
+  "Zendesk": {
+   "n": 29,
+   "industry": {
+    "value": "Financial Services & Fintech",
+    "count": 9,
+    "label": "9 of 29 (31%)",
+    "weak": false,
+    "tied": 1
+   },
+   "department": {
+    "value": "Support",
+    "count": 15,
+    "label": "15 of 29 (52%)",
+    "weak": false,
+    "tied": 1
+   },
+   "region": {
+    "value": "APAC",
+    "count": 10,
+    "label": "10 of 29 (34%)",
+    "weak": false,
+    "tied": 1
+   },
+   "size": {
+    "value": "1001-5000 / 201-1000",
+    "count": 5,
+    "label": "5 of 29 (17%) each",
+    "weak": false,
+    "tied": 2
+   },
+   "size_known": "12 of 29 (41%)",
+   "metric_type": {
+    "value": "Efficiency / automation",
+    "count": 24,
+    "label": "24 of 29 (83%)",
+    "weak": false,
+    "tied": 1
+   },
+   "industry_table": {
+    "n": 29,
+    "unknown": 0,
+    "rows": [
+     {
+      "value": "Financial Services & Fintech",
+      "count": 9,
+      "pct": 31,
+      "label": "9 of 29 (31%)",
+      "weak": false,
+      "examples": [
+       {
+        "customer": "Asaas",
+        "competitor": "Zendesk",
+        "url": "https://www.zendesk.com/customer/asaas/"
+       },
+       {
+        "customer": "BGL",
+        "competitor": "Zendesk",
+        "url": "https://www.zendesk.com/customer/bgl/"
+       },
+       {
+        "customer": "KOHO",
+        "competitor": "Zendesk",
+        "url": "https://www.zendesk.com/customer/koho/"
+       }
+      ]
+     },
+     {
+      "value": "Software & SaaS",
+      "count": 6,
+      "pct": 21,
+      "label": "6 of 29 (21%)",
+      "weak": false,
+      "examples": [
+       {
+        "customer": "DFIN",
+        "competitor": "Zendesk",
+        "url": "https://www.zendesk.com/customer/dfin/"
+       },
+       {
+        "customer": "Deputy",
+        "competitor": "Zendesk",
+        "url": "https://www.zendesk.com/customer/deputy/"
+       },
+       {
+        "customer": "Lucid Software",
+        "competitor": "Zendesk",
+        "url": "https://www.zendesk.com/customer/lucid-software-es/"
+       }
+      ]
+     },
+     {
+      "value": "Retail & E-commerce",
+      "count": 4,
+      "pct": 14,
+      "label": "4 of 29 (14%)",
+      "weak": true,
+      "examples": [
+       {
+        "customer": "Coco Republic",
+        "competitor": "Zendesk",
+        "url": "https://www.zendesk.com/customer/coco-republic/"
+       },
+       {
+        "customer": "MadeiraMadeira",
+        "competitor": "Zendesk",
+        "url": "https://www.zendesk.com/customer/madeiramadeira/"
+       },
+       {
+        "customer": "Petstock",
+        "competitor": "Zendesk",
+        "url": "https://www.zendesk.com/customer/petstock/"
+       }
+      ]
+     },
+     {
+      "value": "Manufacturing & Industrial",
+      "count": 2,
+      "pct": 7,
+      "label": "2 of 29 (7%)",
+      "weak": true,
+      "examples": [
+       {
+        "customer": "Nortek",
+        "competitor": "Zendesk",
+        "url": "https://www.zendesk.com/customer/nortek/"
+       },
+       {
+        "customer": "Sealy",
+        "competitor": "Zendesk",
+        "url": "https://www.zendesk.com/customer/sealy-of-australia/"
+       }
+      ]
+     },
+     {
+      "value": "Government & Nonprofit",
+      "count": 2,
+      "pct": 7,
+      "label": "2 of 29 (7%)",
+      "weak": true,
+      "examples": [
+       {
+        "customer": "GiveDirectly",
+        "competitor": "Zendesk",
+        "url": "https://www.zendesk.com/customer/givedirectly/"
+       },
+       {
+        "customer": "The Smith Family",
+        "competitor": "Zendesk",
+        "url": "https://www.zendesk.com/customer/the-smith-family/"
+       }
+      ]
+     },
+     {
+      "value": "Other",
+      "count": 1,
+      "pct": 3,
+      "label": "1 of 29 (3%)",
+      "weak": true,
+      "examples": [
+       {
+        "customer": "Perk",
+        "competitor": "Zendesk",
+        "url": "https://www.zendesk.com/customer/perk-es/"
+       }
+      ]
+     },
+     {
+      "value": "Media, Entertainment & Gaming",
+      "count": 1,
+      "pct": 3,
+      "label": "1 of 29 (3%)",
+      "weak": true,
+      "examples": [
+       {
+        "customer": "Catapult",
+        "competitor": "Zendesk",
+        "url": "https://www.zendesk.com/customer/catapult/"
+       }
+      ]
+     },
+     {
+      "value": "Transportation & Logistics",
+      "count": 1,
+      "pct": 3,
+      "label": "1 of 29 (3%)",
+      "weak": true,
+      "examples": [
+       {
+        "customer": "Motiva",
+        "competitor": "Zendesk",
+        "url": "https://www.zendesk.com/customer/motiva/"
+       }
+      ]
+     },
+     {
+      "value": "Telecommunications",
+      "count": 1,
+      "pct": 3,
+      "label": "1 of 29 (3%)",
+      "weak": true,
+      "examples": [
+       {
+        "customer": "Star21",
+        "competitor": "Zendesk",
+        "url": "https://www.zendesk.com/customer/star21/"
+       }
+      ]
+     },
+     {
+      "value": "Consumer Services",
+      "count": 1,
+      "pct": 3,
+      "label": "1 of 29 (3%)",
+      "weak": true,
+      "examples": [
+       {
+        "customer": "Qantas Loyalty",
+        "competitor": "Zendesk",
+        "url": "https://www.zendesk.com/customer/qantas-loyalty/"
+       }
+      ]
+     },
+     {
+      "value": "Travel, Hospitality & Food",
+      "count": 1,
+      "pct": 3,
+      "label": "1 of 29 (3%)",
+      "weak": true,
+      "examples": [
+       {
+        "customer": "Stonegate Group",
+        "competitor": "Zendesk",
+        "url": "https://www.zendesk.com/customer/stonegate-group/"
+       }
+      ]
+     },
+     {
+      "value": "unknown",
+      "count": 0,
+      "pct": 0,
+      "label": "0 of 29 (0%)",
+      "weak": false,
+      "examples": []
+     }
+    ]
+   },
+   "department_table": {
+    "n": 29,
+    "unknown": 0,
+    "rows": [
+     {
+      "value": "Support",
+      "count": 15,
+      "pct": 52,
+      "label": "15 of 29 (52%)",
+      "weak": false,
+      "examples": [
+       {
+        "customer": "BGL",
+        "competitor": "Zendesk",
+        "url": "https://www.zendesk.com/customer/bgl/"
+       },
+       {
+        "customer": "Catapult",
+        "competitor": "Zendesk",
+        "url": "https://www.zendesk.com/customer/catapult/"
+       },
+       {
+        "customer": "Coco Republic",
+        "competitor": "Zendesk",
+        "url": "https://www.zendesk.com/customer/coco-republic/"
+       }
+      ]
+     },
+     {
+      "value": "Exec",
+      "count": 7,
+      "pct": 24,
+      "label": "7 of 29 (24%)",
+      "weak": false,
+      "examples": [
+       {
+        "customer": "Asaas",
+        "competitor": "Zendesk",
+        "url": "https://www.zendesk.com/customer/asaas/"
+       },
+       {
+        "customer": "MadeiraMadeira",
+        "competitor": "Zendesk",
+        "url": "https://www.zendesk.com/customer/madeiramadeira/"
+       },
+       {
+        "customer": "Motiva",
+        "competitor": "Zendesk",
+        "url": "https://www.zendesk.com/customer/motiva/"
+       }
+      ]
+     },
+     {
+      "value": "Ops",
+      "count": 4,
+      "pct": 14,
+      "label": "4 of 29 (14%)",
+      "weak": true,
+      "examples": [
+       {
+        "customer": "Lucid Software",
+        "competitor": "Zendesk",
+        "url": "https://www.zendesk.com/customer/lucid-software-es/"
+       },
+       {
+        "customer": "Nortek",
+        "competitor": "Zendesk",
+        "url": "https://www.zendesk.com/customer/nortek/"
+       },
+       {
+        "customer": "Perk",
+        "competitor": "Zendesk",
+        "url": "https://www.zendesk.com/customer/perk-es/"
+       }
+      ]
+     },
+     {
+      "value": "IT",
+      "count": 3,
+      "pct": 10,
+      "label": "3 of 29 (10%)",
+      "weak": true,
+      "examples": [
+       {
+        "customer": "DFIN",
+        "competitor": "Zendesk",
+        "url": "https://www.zendesk.com/customer/dfin/"
+       },
+       {
+        "customer": "GiveDirectly",
+        "competitor": "Zendesk",
+        "url": "https://www.zendesk.com/customer/givedirectly/"
+       },
+       {
+        "customer": "Thoughtworks",
+        "competitor": "Zendesk",
+        "url": "https://www.zendesk.com/customer/thoughtworks/"
+       }
+      ]
+     },
+     {
+      "value": "unknown",
+      "count": 0,
+      "pct": 0,
+      "label": "0 of 29 (0%)",
+      "weak": false,
+      "examples": []
+     }
+    ]
+   }
+  }
+ },
+ "strongest_metrics": {
+  "Time saved / speed": [
+   {
+    "metric": "100% - more work complete in the same amount of time",
+    "customer": "Katapult",
+    "competitor": "HubSpot",
+    "url": "https://www.hubspot.com/case-studies/katapult"
+   },
+   {
+    "metric": "98% - Decrease in email response time",
+    "customer": "Sealy",
+    "competitor": "Zendesk",
+    "url": "https://www.zendesk.com/customer/sealy-of-australia/"
+   }
+  ],
+  "Cost saved": [
+   {
+    "metric": "100% - increase in tickets resolved with no additional headcount",
+    "customer": "Fresh Technology",
+    "competitor": "Intercom",
+    "url": "https://www.intercom.com/customers/fresh-technology"
+   },
+   {
+    "metric": "30% - reduced the expected headcount the team would need",
+    "customer": "Birdie Care",
+    "competitor": "Intercom",
+    "url": "https://www.intercom.com/customers/birdie-care"
+   }
+  ],
+  "Revenue / conversion": [
+   {
+    "metric": "224% - increase in forecasted against goal versus previous year with Salesforce",
+    "customer": "ResellerRatings",
+    "competitor": "HubSpot",
+    "url": "https://www.hubspot.com/case-studies/resellerratings"
+   },
+   {
+    "metric": "200% - increase in lead conversion through the Messenger",
+    "customer": "Appliances Online",
+    "competitor": "Intercom",
+    "url": "https://www.intercom.com/customers/appliances-online"
+   }
+  ],
+  "CSAT / NPS": [
+   {
+    "metric": "100% - CSAT achieved in March 2024",
+    "customer": "PayShepherd",
+    "competitor": "Intercom",
+    "url": "https://www.intercom.com/customers/payshepherd"
+   },
+   {
+    "metric": "99% - employee satisfaction",
+    "customer": "DFIN",
+    "competitor": "Zendesk",
+    "url": "https://www.zendesk.com/customer/dfin/"
+   }
+  ],
+  "Efficiency / automation": [
+   {
+    "metric": "300% - increase in conversations received every week at the height of the pandemic",
+    "customer": "Code for America",
+    "competitor": "Intercom",
+    "url": "https://www.intercom.com/customers/code-for-america"
+   },
+   {
+    "metric": "233% - more conversations managed simultaneously by support agents",
+    "customer": "Dental Intelligence",
+    "competitor": "Intercom",
+    "url": "https://www.intercom.com/customers/dental-intelligence"
+   }
+  ],
+  "Other": [
+   {
+    "metric": "968% - increase in total video views",
+    "customer": "SPOC Automation",
+    "competitor": "HubSpot",
+    "url": "https://www.hubspot.com/case-studies/spoc-automation"
+   },
+   {
+    "metric": "453% - Messaging volume growth",
+    "customer": "BGL",
+    "competitor": "Zendesk",
+    "url": "https://www.zendesk.com/customer/bgl/"
+   }
+  ]
+ },
+ "unknown_rates": {
+  "industry_category": {
+   "unknown": 0,
+   "n": 88,
+   "label": "0 of 88 (0%)"
+  },
+  "company_size_bucket": {
+   "unknown": 70,
+   "n": 88,
+   "label": "70 of 88 (80%)"
+  },
+  "size_label": {
+   "unknown": 59,
+   "n": 88,
+   "label": "59 of 88 (67%)"
+  },
+  "region": {
+   "unknown": 18,
+   "n": 88,
+   "label": "18 of 88 (20%)"
+  },
+  "buyer_job_title": {
+   "unknown": 4,
+   "n": 88,
+   "label": "4 of 88 (5%)"
+  },
+  "buyer_department": {
+   "unknown": 3,
+   "n": 88,
+   "label": "3 of 88 (3%)"
+  },
+  "problem_before": {
+   "unknown": 0,
+   "n": 88,
+   "label": "0 of 88 (0%)"
+  },
+  "trigger": {
+   "unknown": 1,
+   "n": 88,
+   "label": "1 of 88 (1%)"
+  },
+  "previous_tool": {
+   "unknown": 36,
+   "n": 88,
+   "label": "36 of 88 (41%)"
+  },
+  "size (band or label)": {
+   "unknown": 43,
+   "n": 88,
+   "label": "43 of 88 (49%)"
+  },
+  "key_metrics (none)": {
+   "unknown": 1,
+   "n": 88,
+   "label": "1 of 88 (1%)"
+  }
+ },
+ "inferred_industry": [
+  {
+   "customer": "Canva",
+   "competitor": "Zendesk",
+   "industry": "Software & SaaS"
+  }
+ ],
+ "theme_descriptions": {
+  "problem": {
+   "Fragmented Systems and Silos": "Using multiple disconnected tools and databases for sales, marketing, and support.",
+   "Support Overload and Backlogs": "High volumes of tickets and repetitive questions overwhelming small support teams.",
+   "Outdated Legacy Technology": "Relying on old software and manual workflows that lack modern automation and scalability.",
+   "Communication Channel Gaps": "Sole reliance on basic email or phone channels without integrated digital options.",
+   "Lack of Visibility and Data": "Inability to track customer interactions, report metrics, or maintain a single source of truth.",
+   "Scaling and Headcount Pressures": "Inability to grow support operations efficiently without dramatically increasing staff."
+  },
+  "trigger": {
+   "Rapid Business Growth": "Surging customer base, transactions, and geographic expansion placing heavy loads on systems.",
+   "Mergers and Digital Transformation": "Corporate restructuring, acquisitions, and strategic modernization initiatives.",
+   "Contract Expiration and Tool Replacement": "Existing software renewals ending or failing completely during critical periods.",
+   "Pandemic and External Surges": "Unexpected market events and global crises causing sudden spikes in demand.",
+   "Adopting Automation and AI": "A strategic push to leverage modern artificial intelligence, automation, and self-service."
+  }
+ }
+}

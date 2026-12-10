@@ -1,0 +1,34 @@
+# Secrets: never commit
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Caches and outputs (made on each machine)
+# data/ holds data/pages/: full scraped page text is other companies' content. Never publish it.
+cache/*
+!cache/.gitkeep
+data/*
+!data/.gitkeep
+
+# Local working notes (have local paths)
+CLAUDE.md
+.claude/
+
+# Temp files, logs, editors, OS
+*.log
+*.tmp
+*.bak
+~$*
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+.DS_Store

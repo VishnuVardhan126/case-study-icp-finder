@@ -1,0 +1,79 @@
+{
+ "company": "Freshdesk",
+ "about": "customer service and help desk software: ticketing, omnichannel support, self-service, AI agents",
+ "competitors": [
+  "Zendesk",
+  "Intercom",
+  "HubSpot",
+  "ServiceNow"
+ ],
+ "mode": "mixed",
+ "exclude_inferred": false,
+ "keywords": [
+  "help desk",
+  "customer support",
+  "ticketing",
+  "omnichannel support",
+  "self service",
+  "ai agents",
+  "service hub",
+  "service cloud"
+ ],
+ "broad_keywords": [
+  "support"
+ ],
+ "n": 88,
+ "per_competitor": {
+  "HubSpot": 29,
+  "Intercom": 30,
+  "Zendesk": 29
+ },
+ "sampling": [
+  {
+   "competitor": "Zendesk",
+   "slug": "zendesk",
+   "status": "ok",
+   "found": 359,
+   "used": 29,
+   "how": "newest by sitemap date",
+   "mode": "newest",
+   "limit": 30,
+   "notes": ""
+  },
+  {
+   "competitor": "Intercom",
+   "slug": "intercom",
+   "status": "ok",
+   "found": 43,
+   "used": 30,
+   "how": "first in sitemap order (no dates)",
+   "mode": "newest",
+   "limit": 30,
+   "notes": "Found case studies in customer sitemaps; skipped 7 other sitemaps."
+  },
+  {
+   "competitor": "HubSpot",
+   "slug": "hubspot",
+   "status": "ok",
+   "found": 428,
+   "used": 29,
+   "how": "most relevant to the keywords: read the newest 428 and scored them; 162 of 428 screened pages matched the keywords",
+   "mode": "relevant",
+   "limit": 30,
+   "notes": ""
+  },
+  {
+   "competitor": "ServiceNow",
+   "slug": "servicenow",
+   "status": "blocked",
+   "found": 0,
+   "used": 0,
+   "how": "first in sitemap order (no dates)",
+   "mode": "newest",
+   "limit": 30,
+   "notes": "Homepage with requests: timeout (no answer); Homepage with browser too: HTTP 403"
+  }
+ ],
+ "made_at": "2026-12-09",
+ "website": "https://www.freshworks.com/freshdesk"
+}

@@ -1,6 +1,11 @@
 [browser]
 gatherUsageStats = false
 
+[theme]
+# Fixed light theme: the app looks the same whatever the visitor's system theme is.
+base = "light"
+primaryColor = "#C53948"
+
 [client]
 # Hide the developer menu (Deploy, Rerun...) for visitors.
 toolbarMode = "minimal"

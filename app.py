@@ -27,6 +27,17 @@ st.set_page_config(page_title="Case Study ICP Finder", page_icon="🎯", layout=
 st.markdown("""<style>
 .block-container {max-width: 1180px; padding-top: 2.2rem;}
 div[data-testid="stMetricValue"] {font-size: 1.6rem;}
+/* Long values ("Software & SaaS") wrap instead of being cut to "Software …" on narrow screens. */
+div[data-testid="stMetricValue"], div[data-testid="stMetricValue"] *,
+[data-testid="stMetricLabel"], [data-testid="stMetricLabel"] * {
+  white-space: normal !important; overflow: visible !important; text-overflow: clip !important;
+  line-height: 1.25;}
+div[data-testid="stDownloadButton"] button {padding-left: 0.35rem !important; padding-right: 0.35rem !important;}
+/* Sidebar buttons: explicit colors, so they never show as empty boxes whatever the visitor's theme. */
+section[data-testid="stSidebar"] button[kind="primary"] {background:#C53948 !important; border-color:#C53948 !important;}
+section[data-testid="stSidebar"] button[kind="primary"] * {color:#FFFFFF !important;}
+section[data-testid="stSidebar"] button[kind="secondary"] {background:#FFFFFF !important; border:1px solid #D6D3CE !important;}
+section[data-testid="stSidebar"] button[kind="secondary"] * {color:#2F2D2B !important;}
 </style>""", unsafe_allow_html=True)
 
 ss = st.session_state
@@ -89,10 +100,10 @@ def explain_error(e: Exception) -> str:
 with st.sidebar:
     st.markdown("### 🎯 Case Study ICP Finder")
     st.caption("Finds who your competitors win, from their public customer case studies.")
-    if st.button("▶ View demo", type="primary", width="stretch",
+    if st.button("View demo", type="primary", width="stretch",
                  help="Saved results for Freshdesk: no API key, no scraping"):
         go("results", run_dir=pipeline.DEMO_DIR / pipeline.DEMO_NAME, is_demo=True)
-    if st.button("＋ New analysis", width="stretch"):
+    if st.button("New analysis", width="stretch"):
         go("input", run_dir=None, is_demo=False, comps=[], keywords_text="", broad_text="", error=None)
 
     st.divider()

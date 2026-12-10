@@ -16,6 +16,26 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import analysis as an  # noqa: E402
 import report  # noqa: E402
 
+# Fake report text: each advice field names a finding its own facts field shows (r8 rule).
+FACT_TEXT = {"industries": "Software & SaaS leads with 4 of 6 (67%).", "sizes": "Too thin.",
+             "regions": "North America: 3 of 6 (50%).", "personas": "Support.", "pains": "Slow support.",
+             "proof": "CSAT / NPS.", "competitors": "Zendesk: 3 of 3 (100%).", "gaps": "Education has 9 wins."}
+ADVICE = {"industries_advice": "Show Software & SaaS stories.",
+          "sizes_advice": "The size data is too thin for a strong size recommendation.",
+          "regions_advice": "Start with North America.", "personas_advice": "Talk to Support.",
+          "pains_advice": "Lead with Slow support stories.", "proof_advice": "Show CSAT / NPS results.",
+          "competitors_advice": "Study the Zendesk stories.", "gaps_advice": "Check Education again."}
+
+
+def fake_theme_answer(prompt, schema, names=("Slow support", "Growth")):
+    """Fake Gemini for both theme steps: the lists, then the enum-locked assignment."""
+    import re as _re
+    if "assignments" in schema.model_fields:
+        ids = [int(m) for m in _re.findall(r"^(\d+)\. problem:", prompt, _re.M)]
+        return schema(assignments=[{"id": i, "problem_theme": names[0], "trigger_theme": names[1]} for i in ids])
+    return schema(problem_themes=[{"name": names[0], "description": "Replies took too long"}],
+                  trigger_themes=[{"name": names[1], "description": "More customers"}])
+
 COLUMNS = ["competitor", "customer_name", "industry_raw", "industry_category", "industry_basis",
            "company_size_bucket", "size_label", "region", "buyer_job_title", "buyer_department",
            "problem_before", "trigger", "previous_tool", "products_used", "key_metrics",
@@ -140,7 +160,9 @@ class CountTests(unittest.TestCase):
         self.assertTrue(f["size_known"]["enough_for_strong_advice"], "67% >= 60%")
         f2 = an.analyze(df(ROWS[:3] + [row("Hubspot", "Gus", "Education")] * 3))
         self.assertFalse(f2["size_known"]["enough_for_strong_advice"], "2 of 6 known")
-        self.assertIn("Education", [g["value"] for g in f["gaps"]["industries"]])
+        self.assertIn("Education", f["gaps"]["not_seen_industries"], "0 wins = not seen, not an opportunity")
+        self.assertNotIn("Education", [g["value"] for g in f["gaps"]["industries"]])
+        self.assertTrue(all(g["count"] > 0 for g in f["gaps"]["industries"] + f["gaps"]["regions"]))
         self.assertEqual(f["competitors"]["Zendesk"]["industry"]["label"], "3 of 3 (100%)")
         self.assertEqual(f["competitors"]["Hubspot"]["department"]["label"], "2 of 3 (67%)")
         self.assertEqual(f["unknown_rates"]["region"]["label"], "1 of 6 (17%)")
@@ -159,6 +181,178 @@ class ThemeTests(unittest.TestCase):
         self.assertEqual(len(info["problems"]), 2)          # id 4 bad name, id 5 missing
         self.assertIn("Other (unmatched)", [p for p, _ in mapping.values()])
         self.assertIn("unassigned", [p for p, _ in mapping.values()])
+
+
+class ThemeEnumTests(unittest.TestCase):
+    """Theme names are locked by an enum in the answer format; missing ids are asked again."""
+    def setUp(self):
+        self.tmp = Path(tempfile.mkdtemp())
+        self.p = mock.patch.object(an, "THEMES_CACHE", self.tmp)
+        self.p.start()
+
+    def tearDown(self):
+        self.p.stop()
+        shutil.rmtree(self.tmp, ignore_errors=True)
+
+    def test_schema_only_allows_listed_names(self):
+        from pydantic import ValidationError
+        S = an.assignment_schema(["Slow support"], ["Growth"])
+        S(assignments=[{"id": 0, "problem_theme": "Slow support", "trigger_theme": "Growth"}])
+        for bad in ("Made-up theme", "unknown"):     # "unknown" is set by code, never chosen by Gemini
+            with self.assertRaises(ValidationError):
+                S(assignments=[{"id": 0, "problem_theme": bad, "trigger_theme": "Growth"}])
+
+    def test_competitor_share_is_a_real_pair(self):
+        facts = an.analyze(df())
+        n_zd = facts["per_competitor"]["Zendesk"]
+        _, fixed, flagged = report.check_numbers(f"Zendesk: {n_zd} of {facts['n']} case studies.", facts)
+        self.assertEqual(flagged, [])
+
+    def test_missing_ids_are_retried_and_none_unmatched(self):
+        asked = []
+
+        def flaky(prompt, schema, temperature):
+            if "assignments" not in schema.model_fields:
+                return fake_theme_answer(prompt, schema)
+            import re as _re
+            ids = [int(m) for m in _re.findall(r"^(\d+)\. problem:", prompt, _re.M)]
+            asked.append(ids)
+            keep = ids[: max(1, len(ids) // 2)] if len(asked) == 1 else ids   # 1st answer drops half
+            return schema(assignments=[{"id": i, "problem_theme": "Slow support", "trigger_theme": "Growth"}
+                                       for i in keep])
+        d = df()
+        out, info = an.add_themes(d, flaky)
+        self.assertEqual(len(asked), 2, "one retry, only for the missing ids")
+        self.assertEqual(asked[1], [i for i in asked[0] if i not in asked[0][: len(asked[0]) // 2]])
+        self.assertEqual(info["problems"], [])
+        self.assertNotIn("Other (unmatched)", set(out["problem_theme"]) | set(out["trigger_theme"]))
+        self.assertEqual(len(list(self.tmp.glob("*.json"))), 1, "complete answer cached")
+
+    def test_incomplete_answer_is_not_cached(self):
+        def lazy(prompt, schema, temperature):
+            if "assignments" not in schema.model_fields:
+                return fake_theme_answer(prompt, schema)
+            return schema(assignments=[])
+        out, info = an.add_themes(df(), lazy)
+        self.assertTrue(any("not assigned" in p for p in info["problems"]), "reported, not hidden")
+        self.assertEqual(list(self.tmp.glob("*.json")), [], "a re-run asks again")
+
+
+class SectionSplitTests(unittest.TestCase):
+    """r5: each section = facts + a separate 'What this means for you' part."""
+    def test_advice_in_a_facts_field_is_flagged(self):
+        facts = an.analyze(df())
+        text = {"summary": ["Software: 4 of 6 (67%)."], "industries": "You should target Software & SaaS.",
+                "industries_advice": "Target Software & SaaS."}
+        _, _, flagged = report.check_all(text, facts)
+        self.assertTrue(any(f.startswith("industries:") for f in flagged))
+        self.assertFalse(any(f.startswith("industries_advice:") for f in flagged), "advice belongs there")
+        ok = {"summary": [], "sizes": "The size data is too thin for a strong size recommendation.",
+              "sizes_advice": "The size data is too thin for a strong size recommendation."}
+        self.assertEqual(report.check_all(ok, facts)[2], [], "the required size sentence is not advice")
+        self.assertEqual(report.check_facts_only(["HubSpot wins Enterprise, with a focus on IT."]), [])
+        self.assertEqual(len(report.check_facts_only(["Focus on IT teams."])), 1)
+
+    def test_lowercase_word_is_not_a_one_word_group(self):
+        groups = {"Support": {"Acme"}, "Fragmented systems": {"Beta"}}
+        _, flagged = report.check_names("Help teams with omnichannel support like Beta.", groups, ["Acme", "Beta"])
+        self.assertEqual(flagged, [])
+        _, flagged = report.check_names("Support teams such as Beta.", groups, ["Acme", "Beta"])
+        self.assertEqual(len(flagged), 1, "capitalised group name still checked")
+
+
+class AdviceCheckTests(unittest.TestCase):
+    """r8 (decided 2026-12-10): advice must come from the data. The bad sentences are
+    real r7 demo text (Freshdesk): pricing, speed, "IT dominance" at 24%, "metric type sought"."""
+    ABOUT = "customer service and help desk software: ticketing, omnichannel support, self-service, AI agents"
+
+    def setUp(self):
+        self.facts = an.analyze(df())   # Software & SaaS 4 of 6; Support 3 of 6 (50%); Hubspot: Marketing 2 of 3
+
+    def problems(self, text):
+        return report.problems_list(report.advice_problems(text, self.facts, "Freshdesk", self.ABOUT))
+
+    def test_advice_must_name_a_finding_of_its_section(self):
+        ok = {"industries": "Software & SaaS leads with 4 of 6 (67%).",
+              "industries_advice": "Lead with Software & SaaS stories."}
+        self.assertEqual(self.problems(ok), [])
+        bad = {"industries": "Software & SaaS leads.",
+               "industries_advice": "Tailor your messaging to the complex workflows typical in these sectors."}
+        self.assertTrue(any("does not point to a finding" in p for p in self.problems(bad)))
+        other = {"industries": "Software & SaaS leads.", "regions": "Europe: 2 of 6.",
+                 "industries_advice": "Run campaigns in Europe."}   # a finding, but from another section
+        self.assertTrue(any("does not point to a finding" in p for p in self.problems(other)))
+
+    def test_no_product_claims_beyond_what_you_sell(self):
+        for s in ("Emphasize superior pricing models against Zendesk.",
+                  "Show faster implementation times than Zendesk.",
+                  "Highlight how your platform reduces Zendesk customers' workload.",
+                  "Highlight your unified omnichannel support capabilities to Zendesk switchers."):
+            text = {"competitors": "Zendesk: 3 of 6.", "competitors_advice": s}
+            self.assertTrue(any("claim" in p for p in self.problems(text)), s)
+        typed = {"competitors": "Zendesk: 3 of 6.",
+                 "competitors_advice": "Show your omnichannel support and AI agents to Zendesk switchers."}
+        self.assertEqual(self.problems(typed), [], "features the user typed are fine")
+        pitch = {"industries": "Software & SaaS leads.",
+                 "industries_advice": "Test your pitch for Software & SaaS with ticketing demos."}
+        self.assertEqual(self.problems(pitch), [], '"Software" in "Software & SaaS" is a group, not a product word')
+        copied = {"industries": "Software & SaaS leads.",
+                  "industries_advice": f"Lead with Software & SaaS using {self.ABOUT}."}
+        self.assertTrue(any("word for word" in p for p in self.problems(copied)))
+        part = {"industries": "Software & SaaS leads.", "industries_advice":
+                "Lead with Software & SaaS using customer service and help desk software: ticketing."}
+        self.assertTrue(any("word for word" in p for p in self.problems(part)), "a 5-word piece counts too")
+        feat = {"regions": "Europe: 2 of 6.", "regions_advice": "Show regional compliance capabilities in Europe."}
+        self.assertTrue(any("compliance" in p for p in self.problems(feat)), "invented feature, no 'your' needed")
+        named = report.advice_problems({"industries": "Software & SaaS leads, such as Acme.",
+                                        "industries_advice": "Lead with Software & SaaS stories like Acme."},
+                                       self.facts, "Freshdesk", self.ABOUT, ["Acme"])
+        self.assertTrue(any("Acme" in p for p in report.problems_list(named)), "no customers in advice")
+
+    def test_strong_words_need_more_than_half(self):
+        weak = {"competitors": "Hubspot: 3 of 6.", "competitors_advice": "Counter Hubspot's Sales dominance."}
+        self.assertTrue(any("dominance" in p for p in self.problems(weak)))   # Sales 1 of 3 at Hubspot
+        strong = {"competitors": "Hubspot: 3 of 6.", "competitors_advice": "Counter Hubspot's Marketing dominance."}
+        self.assertEqual(self.problems(strong), [], "Marketing is 2 of 3 (67%) at Hubspot")
+        self.assertTrue(self.problems({"summary": ["Support is dominant at 3 of 6 (50%)."]}), "50% is not above half")
+        self.assertEqual(self.problems({"summary": ["Software & SaaS is dominant at 4 of 6 (67%)."]}), [])
+
+    def test_metrics_are_shown_not_sought(self):
+        bad = {"summary": ["Efficiency & automation is the most common metric type sought at 4 of 6 (67%)."]}
+        self.assertTrue(any("sought" in p for p in self.problems(bad)))
+        self.assertEqual(self.problems({"summary": ["CSAT / NPS is the result type shown most, 3 of 6 (50%)."]}), [])
+
+    def test_not_seen_only_for_zero_wins(self):
+        zero = self.facts["gaps"]["not_seen_industries"][0]          # an industry with 0 rows
+        ok = {"gaps": f"Retail & E-commerce has 1 of 6, and {zero} is not seen in this sample."}
+        self.assertEqual(self.problems(ok), [])
+        bad = {"gaps": "Treat Retail & E-commerce as a gap not seen in this sample."}   # it has 1 row
+        self.assertTrue(any("not seen" in p for p in self.problems(bad)))
+
+    def test_flagged_sentence_is_marked_and_retried_once(self):
+        calls = []
+
+        def ask(prompt, schema, temperature):
+            calls.append(prompt)
+            adv = "Emphasize superior pricing." if len(calls) == 1 else "Study the Zendesk stories."
+            return schema(summary=["x"] * 5, **{**FACT_TEXT, "competitors_advice": adv},
+                          **{k: v for k, v in ADVICE.items() if k != "competitors_advice"})
+        with tempfile.TemporaryDirectory() as tmp, mock.patch.object(report, "REPORT_CACHE", Path(tmp)):
+            text, _, _ = report.write_text("Freshdesk", self.ABOUT, self.facts, ask)
+        self.assertEqual(len(calls), 2)
+        self.assertIn("superior", calls[1], "the retry lists what was wrong")
+        self.assertEqual(text["competitors_advice"], "Study the Zendesk stories.")
+        marked, _, flagged = report.check_all({"competitors": "Zendesk: 3 of 6.",
+                                               "competitors_advice": "Emphasize superior pricing."},
+                                              self.facts, company="Freshdesk", about=self.ABOUT)
+        self.assertIn(report.ADVICE_FLAG.strip(), marked["competitors_advice"])
+        self.assertTrue(any("competitors_advice" in f for f in flagged))
+        two = {"competitors": "Zendesk: 3 of 6.",
+               "competitors_advice": "Study the Zendesk stories. Emphasize superior pricing."}
+        out, fixed, flagged = report.check_all(two, self.facts, company="Freshdesk", about=self.ABOUT)
+        self.assertEqual(out["competitors_advice"], "Study the Zendesk stories.", "bad sentence removed")
+        self.assertEqual(flagged, [], "removed, so not also flagged")
+        self.assertIn("1 advice sentence not backed by the data removed", report.summarize_fixes(fixed))
 
 
 class NumberCheckTests(unittest.TestCase):
@@ -254,19 +448,12 @@ class ReportRunTests(unittest.TestCase):
 
     def fake_themes(self, prompt, schema, temperature):
         self.calls += 1
-        n = prompt.count("problem:")
-        return schema(problem_themes=[{"name": "Slow support", "description": "Replies took too long"}],
-                      trigger_themes=[{"name": "Growth", "description": "More customers"}],
-                      assignments=[{"id": i, "problem_theme": "Slow support", "trigger_theme": "Growth"}
-                                   for i in range(n)])
+        return fake_theme_answer(prompt, schema)
 
     def fake_text(self, prompt, schema, temperature):
         self.calls += 1
         self.assertNotIn("https://", prompt, "Gemini never sees links: code adds them")
-        return schema(summary=["Software wins 4 of 6 (70%)."] * 5, industries="Software leads with 4 of 6 (67%).",
-                      sizes="Too thin.", regions="North America: 3 of 6 (50%).", personas="Support.",
-                      pains="Slow support.", proof="CSAT.", competitors="Zendesk: 3 of 3 (100%).",
-                      gaps="Education has 9 wins.")
+        return schema(summary=["Software wins 4 of 6 (70%)."] * 5, **FACT_TEXT, **ADVICE)
 
     def test_report_written_checked_and_cached(self):
         out = report.run("Freshdesk", ["zendesk", "hubspot"], png=False, ask=self.fake_text,
@@ -274,15 +461,18 @@ class ReportRunTests(unittest.TestCase):
         md = (out["dir"] / "report.md").read_text(encoding="utf-8")
         self.assertIn("4 of 6 (67%)", md)
         self.assertIn("- Software wins 4 of 6 (67%).", md, "wrong percent fixed in the text")
+        self.assertIn("> **What this means for you:** Start with North America.", md,
+                      "advice shown apart from the facts")
+        self.assertNotIn("not from the data", md, "advice that names its section's finding passes")
         self.assertIn("Corrected: 5 wrong percents next to a right count.", md,
                       "the fixes are one summary line in the confidence section, not one line each")
         self.assertIn("9 ⚠️[unverified] wins", md, "invented number flagged")
         self.assertIn("[Acme](https://zendesk.com/c/acme) (Zendesk)", md)
         self.assertIn("Too thin for strong size advice", md) if not out["facts"]["size_known"]["enough_for_strong_advice"] else None
         self.assertTrue((out["dir"] / "charts" / "industries.html").exists())
-        self.assertEqual(self.calls, 2)
+        self.assertEqual(self.calls, 3, "themes: list + assignment; text: 1")
         report.run("Freshdesk", ["zendesk", "hubspot"], png=False, ask=self.fake_text, themes_ask=self.fake_themes)
-        self.assertEqual(self.calls, 2, "second run: themes and text from cache")
+        self.assertEqual(self.calls, 3, "second run: themes and text from cache")
 
     def test_competitor_names_spelled_as_entered(self):
         # Rows were saved as "Hubspot"; the user typed "HubSpot": header, notes and "Won by" use "HubSpot".
@@ -298,18 +488,17 @@ class ReportRunTests(unittest.TestCase):
         def typo_text(prompt, schema, temperature):
             self.calls += 1
             return schema(summary=["Canvaa is one example.", "Software: 4 of 6 (67%)."] + ["x"] * 3,
-                          industries="Such as Canvaa.", sizes="", regions="", personas="", pains="", proof="",
-                          competitors="", gaps="")
+                          **{**FACT_TEXT, "industries": "Software & SaaS, such as Canvaa."}, **ADVICE)
         out = report.run("Freshdesk", ["zendesk", "hubspot"], png=False, ask=typo_text, themes_ask=self.fake_themes)
         cached = json.loads(next((self.tmp / "report").glob("*.json")).read_text(encoding="utf-8"))
-        self.assertEqual(cached["industries"], "Such as Canva.", "the SAVED text is already corrected")
+        self.assertEqual(cached["industries"], "Software & SaaS, such as Canva.", "the SAVED text is already corrected")
         self.assertEqual(len(cached[report.NAME_FIXES_KEY]), 2)
         md = (out["dir"] / "report.md").read_text(encoding="utf-8")
         self.assertIn('Corrected: 1 misspelt customer name ("Canvaa" → "Canva", 2 places).', md)
         self.assertNotIn("Canvaa", md.split("## 9.")[0])
         # from the cache: same summary line, no second call
         out2 = report.run("Freshdesk", ["zendesk", "hubspot"], png=False, ask=typo_text, themes_ask=self.fake_themes)
-        self.assertEqual(self.calls, 2)
+        self.assertEqual(self.calls, 3, "themes 2 + text 1, nothing on the second run")
         self.assertEqual(len(out2["fixed"]), 2)
 
 

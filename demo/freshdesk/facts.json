@@ -3181,9 +3181,9 @@
   "rows": [
    {
     "value": "Fragmented Systems and Silos",
-    "count": 37,
-    "pct": 42,
-    "label": "37 of 88 (42%)",
+    "count": 32,
+    "pct": 36,
+    "label": "32 of 88 (36%)",
     "weak": false,
     "examples": [
      {
@@ -3192,9 +3192,9 @@
       "url": "https://www.hubspot.com/case-studies/amadori"
      },
      {
-      "customer": "Appliances Online",
+      "customer": "Fathom",
       "competitor": "Intercom",
-      "url": "https://www.intercom.com/customers/appliances-online"
+      "url": "https://www.intercom.com/customers/fathom"
      },
      {
       "customer": "Asaas",
@@ -3205,9 +3205,9 @@
    },
    {
     "value": "Support Overload and Backlogs",
-    "count": 17,
-    "pct": 19,
-    "label": "17 of 88 (19%)",
+    "count": 22,
+    "pct": 25,
+    "label": "22 of 88 (25%)",
     "weak": false,
     "examples": [
      {
@@ -3216,9 +3216,9 @@
       "url": "https://www.hubspot.com/case-studies/bitfocus-customer-agent"
      },
      {
-      "customer": "Bailey Nelson",
+      "customer": "3Commas",
       "competitor": "Intercom",
-      "url": "https://www.intercom.com/customers/bailey-nelson"
+      "url": "https://www.intercom.com/customers/3commas"
      },
      {
       "customer": "BGL",
@@ -3228,21 +3228,21 @@
     ]
    },
    {
-    "value": "Other (unmatched)",
-    "count": 13,
-    "pct": 15,
-    "label": "13 of 88 (15%)",
+    "value": "Communication Channel Gaps",
+    "count": 14,
+    "pct": 16,
+    "label": "14 of 88 (16%)",
     "weak": false,
     "examples": [
      {
-      "customer": "SPOC Automation",
+      "customer": "Youth on Course",
       "competitor": "HubSpot",
-      "url": "https://www.hubspot.com/case-studies/spoc-automation"
+      "url": "https://www.hubspot.com/case-studies/youth-on-course"
      },
      {
-      "customer": "3Commas",
+      "customer": "AI21 Labs",
       "competitor": "Intercom",
-      "url": "https://www.intercom.com/customers/3commas"
+      "url": "https://www.intercom.com/customers/ai21-labs"
      },
      {
       "customer": "GiveDirectly",
@@ -3253,9 +3253,9 @@
    },
    {
     "value": "Outdated Legacy Technology",
-    "count": 12,
-    "pct": 14,
-    "label": "12 of 88 (14%)",
+    "count": 10,
+    "pct": 11,
+    "label": "10 of 88 (11%)",
     "weak": false,
     "examples": [
      {
@@ -3264,9 +3264,9 @@
       "url": "https://www.hubspot.com/case-studies/boydcorporation"
      },
      {
-      "customer": "AI21 Labs",
+      "customer": "Envoy",
       "competitor": "Intercom",
-      "url": "https://www.intercom.com/customers/ai21-labs"
+      "url": "https://www.intercom.com/customers/envoy"
      },
      {
       "customer": "MadeiraMadeira",
@@ -3293,23 +3293,28 @@
       "url": "https://www.intercom.com/customers/inter"
      },
      {
-      "customer": "KOHO",
-      "competitor": "Zendesk",
-      "url": "https://www.zendesk.com/customer/koho/"
+      "customer": "EnergySage",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/how-energysage-became-a-faster-more-trusted-partner-to-every-homeowner-going-solar-with-hubspot-agent-cli-cutting-weeks-of-work-to-a-single-day"
      }
     ]
    },
    {
     "value": "Lack of Visibility and Data",
-    "count": 2,
-    "pct": 2,
-    "label": "2 of 88 (2%)",
+    "count": 3,
+    "pct": 3,
+    "label": "3 of 88 (3%)",
     "weak": true,
     "examples": [
      {
-      "customer": "Atlassian",
-      "competitor": "Intercom",
-      "url": "https://www.intercom.com/customers/atlassian"
+      "customer": "InspectionXpert",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/inspectionxpert"
+     },
+     {
+      "customer": "Perk",
+      "competitor": "Zendesk",
+      "url": "https://www.zendesk.com/customer/perk-es/"
      },
      {
       "customer": "Canva",
@@ -3334,9 +3339,9 @@
   "rows": [
    {
     "value": "Rapid Business Growth",
-    "count": 51,
-    "pct": 58,
-    "label": "51 of 88 (58%)",
+    "count": 47,
+    "pct": 53,
+    "label": "47 of 88 (53%)",
     "weak": false,
     "examples": [
      {
@@ -3357,10 +3362,34 @@
     ]
    },
    {
+    "value": "Contract Expiration and Tool Replacement",
+    "count": 17,
+    "pct": 19,
+    "label": "17 of 88 (19%)",
+    "weak": false,
+    "examples": [
+     {
+      "customer": "Boyd Corporation",
+      "competitor": "HubSpot",
+      "url": "https://www.hubspot.com/case-studies/boydcorporation"
+     },
+     {
+      "customer": "AgriWebb",
+      "competitor": "Intercom",
+      "url": "https://www.intercom.com/customers/agriwebb"
+     },
+     {
+      "customer": "DFIN",
+      "competitor": "Zendesk",
+      "url": "https://www.zendesk.com/customer/dfin/"
+     }
+    ]
+   },
+   {
     "value": "Mergers and Digital Transformation",
-    "count": 11,
-    "pct": 12,
-    "label": "11 of 88 (12%)",
+    "count": 8,
+    "pct": 9,
+    "label": "8 of 88 (9%)",
     "weak": false,
     "examples": [
      {
@@ -3374,24 +3403,19 @@
       "url": "https://www.intercom.com/customers/atlassian"
      },
      {
-      "customer": "Colnago",
-      "competitor": "HubSpot",
-      "url": "https://www.hubspot.com/case-studies/colnago"
+      "customer": "Serasa Experian",
+      "competitor": "Zendesk",
+      "url": "https://www.zendesk.com/customer/serasa-experian/"
      }
     ]
    },
    {
     "value": "Adopting Automation and AI",
-    "count": 10,
-    "pct": 11,
-    "label": "10 of 88 (11%)",
+    "count": 8,
+    "pct": 9,
+    "label": "8 of 88 (9%)",
     "weak": false,
     "examples": [
-     {
-      "customer": "InspectionXpert",
-      "competitor": "HubSpot",
-      "url": "https://www.hubspot.com/case-studies/inspectionxpert"
-     },
      {
       "customer": "AI21 Labs",
       "competitor": "Intercom",
@@ -3401,38 +3425,19 @@
       "customer": "Catapult",
       "competitor": "Zendesk",
       "url": "https://www.zendesk.com/customer/catapult/"
-     }
-    ]
-   },
-   {
-    "value": "Contract Expiration and Tool Replacement",
-    "count": 8,
-    "pct": 9,
-    "label": "8 of 88 (9%)",
-    "weak": false,
-    "examples": [
-     {
-      "customer": "Boyd Corporation",
-      "competitor": "HubSpot",
-      "url": "https://www.hubspot.com/case-studies/boydcorporation"
      },
      {
-      "customer": "Ideris",
+      "customer": "Bailey Nelson",
       "competitor": "Intercom",
-      "url": "https://www.intercom.com/customers/ideris"
-     },
-     {
-      "customer": "DFIN",
-      "competitor": "Zendesk",
-      "url": "https://www.zendesk.com/customer/dfin/"
+      "url": "https://www.intercom.com/customers/bailey-nelson"
      }
     ]
    },
    {
     "value": "Pandemic and External Surges",
-    "count": 6,
-    "pct": 7,
-    "label": "6 of 88 (7%)",
+    "count": 7,
+    "pct": 8,
+    "label": "7 of 88 (8%)",
     "weak": false,
     "examples": [
      {
@@ -3449,20 +3454,6 @@
       "customer": "GiveDirectly",
       "competitor": "Zendesk",
       "url": "https://www.zendesk.com/customer/givedirectly/"
-     }
-    ]
-   },
-   {
-    "value": "Other (unmatched)",
-    "count": 1,
-    "pct": 1,
-    "label": "1 of 88 (1%)",
-    "weak": true,
-    "examples": [
-     {
-      "customer": "Sticos",
-      "competitor": "HubSpot",
-      "url": "https://www.hubspot.com/case-studies/sticos"
      }
     ]
    },
@@ -3501,11 +3492,6 @@
     "label": "1 of 88 (1%)"
    },
    {
-    "value": "Real Estate & Construction",
-    "count": 0,
-    "label": "0 of 88 (0%)"
-   },
-   {
     "value": "Professional & Business Services",
     "count": 1,
     "label": "1 of 88 (1%)"
@@ -3538,15 +3524,16 @@
   ],
   "regions": [
    {
-    "value": "India",
-    "count": 0,
-    "label": "0 of 88 (0%)"
-   },
-   {
     "value": "Middle East & Africa",
     "count": 1,
     "label": "1 of 88 (1%)"
    }
+  ],
+  "not_seen_industries": [
+   "Real Estate & Construction"
+  ],
+  "not_seen_regions": [
+   "India"
   ]
  },
  "competitors": {

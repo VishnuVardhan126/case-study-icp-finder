@@ -20,7 +20,7 @@ import export  # noqa: E402
 import gemini_client  # noqa: E402
 import pipeline  # noqa: E402
 import report  # noqa: E402
-from test_analysis import COLUMNS, ROWS  # noqa: E402
+from test_analysis import ADVICE, COLUMNS, FACT_TEXT, ROWS, fake_theme_answer  # noqa: E402
 
 
 class MarkdownTests(unittest.TestCase):
@@ -88,16 +88,11 @@ class FolderTests(unittest.TestCase):
 
     @staticmethod
     def fake_themes(prompt, schema, temperature):
-        n = prompt.count("problem:")
-        return schema(problem_themes=[{"name": "Slow support", "description": "d"}],
-                      trigger_themes=[{"name": "Growth", "description": "d"}],
-                      assignments=[{"id": i, "problem_theme": "Slow support", "trigger_theme": "Growth"}
-                                   for i in range(n)])
+        return fake_theme_answer(prompt, schema)
 
     @staticmethod
     def fake_text(prompt, schema, temperature):
-        return schema(summary=["Software leads with 4 of 6 (67%)."] * 5, industries="i", sizes="s",
-                      regions="r", personas="p", pains="p", proof="p", competitors="c", gaps="g")
+        return schema(summary=["Software leads with 4 of 6 (67%)."] * 5, **FACT_TEXT, **ADVICE)
 
     def test_folder_complete_and_loadable(self):
         out = report.run("Freshdesk", ["zendesk", "hubspot"], png=False, ask=self.fake_text,

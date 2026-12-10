@@ -1,20 +1,22 @@
 # Who your competitors win: ICP report for Freshdesk
 
-*2026-12-09 · based on 88 public case studies: HubSpot (29), Intercom (30), Zendesk (29)*
+*2026-12-10 · based on 88 public case studies: HubSpot (29), Intercom (30), Zendesk (29)*
 
 > Counts are always **X of N (percent)**. *Weak signal* = fewer than 5 case studies. All numbers are counted by code; the AI only wrote the sentences, and every number in them was checked against the tables (see the last section).
 
 ## Top findings
 
-- Case studies show that Software & SaaS represents 26 of 88 (30%) of competitor wins.
-- Support departments account for 37 of 88 (42%) of competitor wins.
-- Manager / Lead seniority represents 25 of 88 (28%) of competitor wins.
-- Efficiency / automation is cited in 61 of 88 (69%) of competitor case studies.
-- Fragmented Systems and Silos is noted as a problem in 37 of 88 (42%) of competitor case studies.
+- Software & SaaS is the leading industry at 26 of 88 (30%) of case studies.
+- Support is the leading department at 37 of 88 (42%) of case studies.
+- Efficiency / automation is the leading metric type at 61 of 88 (69%) of case studies.
+- Rapid Business Growth is the leading trigger theme at 47 of 88 (53%) of case studies.
+- Manager / Lead is the leading seniority level at 25 of 88 (28%) of case studies.
 
 ## 1. Target industries
 
-Competitors win most often in Software & SaaS such as Bitfocus, AI21 Labs, and DFIN, as well as Financial Services & Fintech such as Katapult, 3Commas, and Asaas. You should build targeted messaging addressing software and financial workflows to counter these competitor strongholds. Note that Healthcare & Life Sciences such as FitForMe, Dental Intelligence, and Birdie Care is a weak signal at 3 of 88 (3%), so exercise caution before prioritizing this sector.
+Software & SaaS leads with 26 of 88 (30%) of the case studies, featuring companies such as Bitfocus, AI21 Labs, and DFIN. Financial Services & Fintech follows with 16 of 88 (18%) of the case studies, including Katapult, 3Commas, and Asaas. Retail & E-commerce accounts for 10 of 88 (11%) of the case studies, with examples like Megaworld Lifestyle Malls, Appliances Online, and Coco Republic.
+
+> **What this means for you:** Focus outreach on Software & SaaS teams and Financial Services & Fintech accounts. Highlight efficiency wins when contacting Retail & E-commerce companies.
 
 ![industries](charts/industries.png)
 
@@ -65,7 +67,9 @@ Competitors win most often in Software & SaaS such as Bitfocus, AI21 Labs, and D
 
 ## 2. Company sizes
 
-The size data is too thin for a strong size recommendation, showing 45 of 88 (51%) known sizes. Competitors win deals across Enterprise such as Amadori, Bluesun Hotels & Resorts, and Boyd Corporation, and Mid-Market such as Bitfocus, Camplify, and Checkwriters. You should collect more firmographic data on your target accounts to establish a clearer size-based strategy.
+The size data is too thin for a strong size recommendation as 43 of 88 (49%) are unknown, leaving 45 of 88 (51%) known. Among known sizes, Enterprise represents 13 of 88 (15%) of the case studies with examples like Amadori, Bluesun Hotels & Resorts, and Boyd Corporation, while Mid-Market represents 12 of 88 (14%) with companies such as Bitfocus, Camplify, and Checkwriters.
+
+> **What this means for you:** The size data is too thin for a strong size recommendation based on the 45 of 88 (51%) known figure. Approach Enterprise and Mid-Market organizations by asking about their scaling milestones.
 
 ![company_size](charts/company_size.png)
 
@@ -86,7 +90,9 @@ The size data is too thin for a strong size recommendation, showing 45 of 88 (51
 
 ## 3. Regions
 
-Competitors win frequently in North America such as Bitfocus, Code for America, and DFIN, and Europe such as Amadori, 3Commas, and Nortek. You should align your regional sales campaigns to target these two geographic areas where case studies are most concentrated. Note that Middle East & Africa such as AI21 Labs is a weak signal at 1 of 88 (1%), meaning it is not a primary geographic strength.
+North America leads with 23 of 88 (26%) of the case studies, featuring Bitfocus, Code for America, and DFIN. Europe closely follows with 21 of 88 (24%) of the case studies, including Amadori, 3Commas, and Nortek. APAC accounts for 18 of 88 (20%) of the case studies, with examples such as Camplify, AgriWebb, and BGL.
+
+> **What this means for you:** Engage North America and Europe accounts with regional case examples. Test messaging across APAC markets.
 
 ![regions](charts/regions.png)
 
@@ -103,7 +109,9 @@ Competitors win frequently in North America such as Bitfocus, Code for America, 
 
 ## 4. Buyer personas
 
-Competitors win primarily when selling to Support departments such as ISSA, 3Commas, and BGL, and Manager / Lead seniority such as Bluesun Hotels & Resorts, Appliances Online, and BGL. You should tailor your pitches directly to support managers who feel the immediate impact of ticket volumes. Engage these personas by highlighting how your tools reduce support backlogs and improve daily workflows.
+Support is the top department at 37 of 88 (42%) of the case studies, represented by ISSA, 3Commas, and BGL. Manager / Lead is the top seniority level at 25 of 88 (28%) of the case studies, including Bluesun Hotels & Resorts, Appliances Online, and BGL.
+
+> **What this means for you:** Target Support department leaders and Manager / Lead roles directly.
 
 ![buyers](charts/buyers.png)
 
@@ -161,7 +169,9 @@ Competitors win primarily when selling to Support departments such as ISSA, 3Com
 
 ## 5. Pain points and triggers
 
-Competitors win by solving Fragmented Systems and Silos such as Amadori, Appliances Online, and Asaas, and Rapid Business Growth such as Bitfocus, 3Commas, and Asaas. You should position your help desk software as a unified omnichannel solution that eliminates disconnected tools. Emphasize how your platform handles high ticket volumes smoothly when businesses experience rapid scaling.
+Fragmented Systems and Silos is the top problem theme at 32 of 88 (36%) of the case studies, featuring Amadori, Fathom, and Asaas. Zendesk is the top previous tool at 16 of 88 (18%) of the case studies, including Bluesun Hotels & Resorts, 3Commas, and Camplify.
+
+> **What this means for you:** Address Fragmented Systems and Silos when speaking with teams experiencing support overload. Ask former Zendesk users why they switched.
 
 ![problems](charts/problems.png)
 
@@ -169,12 +179,12 @@ Competitors win by solving Fragmented Systems and Silos such as Amadori, Applian
 
 | Problem theme | Case studies | Signal | Examples |
 |---|---|---|---|
-| Fragmented Systems and Silos — Using multiple disconnected tools and databases for sales, marketing, and support. | 37 of 88 (42%) |  | [Amadori](https://www.hubspot.com/case-studies/amadori) (HubSpot), [Appliances Online](https://www.intercom.com/customers/appliances-online) (Intercom), [Asaas](https://www.zendesk.com/customer/asaas/) (Zendesk) |
-| Support Overload and Backlogs — High volumes of tickets and repetitive questions overwhelming small support teams. | 17 of 88 (19%) |  | [Bitfocus](https://www.hubspot.com/case-studies/bitfocus-customer-agent) (HubSpot), [Bailey Nelson](https://www.intercom.com/customers/bailey-nelson) (Intercom), [BGL](https://www.zendesk.com/customer/bgl/) (Zendesk) |
-| Other (unmatched) | 13 of 88 (15%) |  | [SPOC Automation](https://www.hubspot.com/case-studies/spoc-automation) (HubSpot), [3Commas](https://www.intercom.com/customers/3commas) (Intercom), [GiveDirectly](https://www.zendesk.com/customer/givedirectly/) (Zendesk) |
-| Outdated Legacy Technology — Relying on old software and manual workflows that lack modern automation and scalability. | 12 of 88 (14%) |  | [Boyd Corporation](https://www.hubspot.com/case-studies/boydcorporation) (HubSpot), [AI21 Labs](https://www.intercom.com/customers/ai21-labs) (Intercom), [MadeiraMadeira](https://www.zendesk.com/customer/madeiramadeira/) (Zendesk) |
-| Scaling and Headcount Pressures — Inability to grow support operations efficiently without dramatically increasing staff. | 7 of 88 (8%) |  | [Checkwriters](https://www.hubspot.com/case-studies/checkwriters) (HubSpot), [Inter](https://www.intercom.com/customers/inter) (Intercom), [KOHO](https://www.zendesk.com/customer/koho/) (Zendesk) |
-| Lack of Visibility and Data — Inability to track customer interactions, report metrics, or maintain a single source of truth. | 2 of 88 (2%) | weak signal | [Atlassian](https://www.intercom.com/customers/atlassian) (Intercom), [Canva](https://www.zendesk.com/customer/canva/) (Zendesk) |
+| Fragmented Systems and Silos — Using multiple disconnected tools and databases for sales, marketing, and support. | 32 of 88 (36%) |  | [Amadori](https://www.hubspot.com/case-studies/amadori) (HubSpot), [Fathom](https://www.intercom.com/customers/fathom) (Intercom), [Asaas](https://www.zendesk.com/customer/asaas/) (Zendesk) |
+| Support Overload and Backlogs — High volumes of tickets and repetitive questions overwhelming small support teams. | 22 of 88 (25%) |  | [Bitfocus](https://www.hubspot.com/case-studies/bitfocus-customer-agent) (HubSpot), [3Commas](https://www.intercom.com/customers/3commas) (Intercom), [BGL](https://www.zendesk.com/customer/bgl/) (Zendesk) |
+| Communication Channel Gaps — Sole reliance on basic email or phone channels without integrated digital options. | 14 of 88 (16%) |  | [Youth on Course](https://www.hubspot.com/case-studies/youth-on-course) (HubSpot), [AI21 Labs](https://www.intercom.com/customers/ai21-labs) (Intercom), [GiveDirectly](https://www.zendesk.com/customer/givedirectly/) (Zendesk) |
+| Outdated Legacy Technology — Relying on old software and manual workflows that lack modern automation and scalability. | 10 of 88 (11%) |  | [Boyd Corporation](https://www.hubspot.com/case-studies/boydcorporation) (HubSpot), [Envoy](https://www.intercom.com/customers/envoy) (Intercom), [MadeiraMadeira](https://www.zendesk.com/customer/madeiramadeira/) (Zendesk) |
+| Scaling and Headcount Pressures — Inability to grow support operations efficiently without dramatically increasing staff. | 7 of 88 (8%) |  | [Checkwriters](https://www.hubspot.com/case-studies/checkwriters) (HubSpot), [Inter](https://www.intercom.com/customers/inter) (Intercom), [EnergySage](https://www.hubspot.com/case-studies/how-energysage-became-a-faster-more-trusted-partner-to-every-homeowner-going-solar-with-hubspot-agent-cli-cutting-weeks-of-work-to-a-single-day) (HubSpot) |
+| Lack of Visibility and Data — Inability to track customer interactions, report metrics, or maintain a single source of truth. | 3 of 88 (3%) | weak signal | [InspectionXpert](https://www.hubspot.com/case-studies/inspectionxpert) (HubSpot), [Perk](https://www.zendesk.com/customer/perk-es/) (Zendesk), [Canva](https://www.zendesk.com/customer/canva/) (Zendesk) |
 | unknown | 0 of 88 (0%) | not stated on the page |  |
 
 ### Why they bought now
@@ -185,12 +195,11 @@ Competitors win by solving Fragmented Systems and Silos such as Amadori, Applian
 
 | Trigger theme | Case studies | Signal | Examples |
 |---|---|---|---|
-| Rapid Business Growth — Surging customer base, transactions, and geographic expansion placing heavy loads on systems. | 51 of 88 (58%) |  | [Bitfocus](https://www.hubspot.com/case-studies/bitfocus-customer-agent) (HubSpot), [3Commas](https://www.intercom.com/customers/3commas) (Intercom), [Asaas](https://www.zendesk.com/customer/asaas/) (Zendesk) |
-| Mergers and Digital Transformation — Corporate restructuring, acquisitions, and strategic modernization initiatives. | 11 of 88 (12%) |  | [Amadori](https://www.hubspot.com/case-studies/amadori) (HubSpot), [Atlassian](https://www.intercom.com/customers/atlassian) (Intercom), [Colnago](https://www.hubspot.com/case-studies/colnago) (HubSpot) |
-| Adopting Automation and AI — A strategic push to leverage modern artificial intelligence, automation, and self-service. | 10 of 88 (11%) |  | [InspectionXpert](https://www.hubspot.com/case-studies/inspectionxpert) (HubSpot), [AI21 Labs](https://www.intercom.com/customers/ai21-labs) (Intercom), [Catapult](https://www.zendesk.com/customer/catapult/) (Zendesk) |
-| Contract Expiration and Tool Replacement — Existing software renewals ending or failing completely during critical periods. | 8 of 88 (9%) |  | [Boyd Corporation](https://www.hubspot.com/case-studies/boydcorporation) (HubSpot), [Ideris](https://www.intercom.com/customers/ideris) (Intercom), [DFIN](https://www.zendesk.com/customer/dfin/) (Zendesk) |
-| Pandemic and External Surges — Unexpected market events and global crises causing sudden spikes in demand. | 6 of 88 (7%) |  | [SPOC Automation](https://www.hubspot.com/case-studies/spoc-automation) (HubSpot), [Code for America](https://www.intercom.com/customers/code-for-america) (Intercom), [GiveDirectly](https://www.zendesk.com/customer/givedirectly/) (Zendesk) |
-| Other (unmatched) | 1 of 88 (1%) | weak signal | [Sticos](https://www.hubspot.com/case-studies/sticos) (HubSpot) |
+| Rapid Business Growth — Surging customer base, transactions, and geographic expansion placing heavy loads on systems. | 47 of 88 (53%) |  | [Bitfocus](https://www.hubspot.com/case-studies/bitfocus-customer-agent) (HubSpot), [3Commas](https://www.intercom.com/customers/3commas) (Intercom), [Asaas](https://www.zendesk.com/customer/asaas/) (Zendesk) |
+| Contract Expiration and Tool Replacement — Existing software renewals ending or failing completely during critical periods. | 17 of 88 (19%) |  | [Boyd Corporation](https://www.hubspot.com/case-studies/boydcorporation) (HubSpot), [AgriWebb](https://www.intercom.com/customers/agriwebb) (Intercom), [DFIN](https://www.zendesk.com/customer/dfin/) (Zendesk) |
+| Mergers and Digital Transformation — Corporate restructuring, acquisitions, and strategic modernization initiatives. | 8 of 88 (9%) |  | [Amadori](https://www.hubspot.com/case-studies/amadori) (HubSpot), [Atlassian](https://www.intercom.com/customers/atlassian) (Intercom), [Serasa Experian](https://www.zendesk.com/customer/serasa-experian/) (Zendesk) |
+| Adopting Automation and AI — A strategic push to leverage modern artificial intelligence, automation, and self-service. | 8 of 88 (9%) |  | [AI21 Labs](https://www.intercom.com/customers/ai21-labs) (Intercom), [Catapult](https://www.zendesk.com/customer/catapult/) (Zendesk), [Bailey Nelson](https://www.intercom.com/customers/bailey-nelson) (Intercom) |
+| Pandemic and External Surges — Unexpected market events and global crises causing sudden spikes in demand. | 7 of 88 (8%) |  | [SPOC Automation](https://www.hubspot.com/case-studies/spoc-automation) (HubSpot), [Code for America](https://www.intercom.com/customers/code-for-america) (Intercom), [GiveDirectly](https://www.zendesk.com/customer/givedirectly/) (Zendesk) |
 | unknown | 1 of 88 (1%) | not stated on the page |  |
 
 ### Tools they switched from
@@ -219,7 +228,9 @@ Competitors win by solving Fragmented Systems and Silos such as Amadori, Applian
 
 ## 6. Best proof points
 
-Competitors use metrics like Efficiency / automation seen in Amadori, 3Commas, and Asaas, and Time saved / speed seen in Bitfocus, AI21 Labs, and Asaas to validate their wins. You should incorporate similar speed and efficiency benchmarks into your customer success stories. Highlight specific figures like Code for America increasing conversations received by 300% to prove high-volume capability.
+Efficiency / automation appears in 61 of 88 (69%) of the case studies, with examples like Amadori, 3Commas, and Asaas. Time saved / speed is shown in 52 of 88 (59%) of the case studies, including Bitfocus, AI21 Labs, and Asaas.
+
+> **What this means for you:** Share metrics related to Efficiency / automation during initial discovery calls. Reference Time saved / speed figures when following up with prospects.
 
 ![result_types](charts/result_types.png)
 
@@ -246,7 +257,9 @@ Competitors use metrics like Efficiency / automation seen in Amadori, 3Commas, a
 
 ## 7. Competitor strengths
 
-Competitors include HubSpot, Intercom, and Zendesk, with Zendesk previously used by 16 of 88 (18%) of these accounts such as Bluesun Hotels & Resorts, 3Commas, and Camplify. HubSpot wins heavily in Enterprise at 13 of 29 (45%), while Intercom shows no clear top size with 4 values tied at 1 of 30 (3%) each, making Intercom's size data a weak signal. You should build displacement campaigns specifically targeting accounts currently using Zendesk or migrating away from HubSpot and Intercom.
+HubSpot wins Enterprise accounts most often at 13 of 29 (45%). Intercom wins Support departments most often at 16 of 30 (53%). Zendesk wins Efficiency / automation metric types most often at 24 of 29 (83%).
+
+> **What this means for you:** Prepare specific displacement strategies for accounts evaluating HubSpot or Intercom. Counter Zendesk by discussing automation outcomes.
 
 | Competitor | Top industry | Top buyer department | Top size | Top region | Most-used result type |
 |---|---|---|---|---|---|
@@ -256,13 +269,16 @@ Competitors include HubSpot, Intercom, and Zendesk, with Zendesk previously used
 
 ## 8. Gaps and opportunities
 
-Competitor case studies show gaps in sectors like Real Estate & Construction at 0 of 88 (0%) and Transportation & Logistics such as a single win at 1 of 88 (1%). You should explore these underserved industries where competitors have a minimal public footprint. Additionally, target regions with low representation such as India at 0 of 88 (0%) to capture unaddressed market demand.
+Healthcare & Life Sciences has 3 of 88 (3%) of the case studies, while Media, Entertainment & Gaming has 4 of 88 (5%) of the case studies. Middle East & Africa has 1 of 88 (1%) of the case studies, and Real Estate & Construction is not seen in this sample.
+
+> **What this means for you:** Test campaigns within Healthcare & Life Sciences and Media, Entertainment & Gaming as possible openings.
 
 All of these are **weak signals** (fewer than 5 case studies across all competitors). A gap can mean competitors rarely win there, or just that it is missing from this sample.
 
-- **Industries with few or no wins:** Healthcare & Life Sciences (3 of 88 (3%)), Media, Entertainment & Gaming (4 of 88 (5%)), Transportation & Logistics (1 of 88 (1%)), Real Estate & Construction (0 of 88 (0%)), Professional & Business Services (1 of 88 (1%)), Marketing & Advertising (1 of 88 (1%)), Telecommunications (1 of 88 (1%)), Government & Nonprofit (3 of 88 (3%)), Energy & Utilities (1 of 88 (1%)), Consumer Services (3 of 88 (3%))
-- **Regions with few wins:** India (0 of 88 (0%)), Middle East & Africa (1 of 88 (1%))
+- **Industries with few wins:** Healthcare & Life Sciences (3 of 88 (3%)), Media, Entertainment & Gaming (4 of 88 (5%)), Transportation & Logistics (1 of 88 (1%)), Professional & Business Services (1 of 88 (1%)), Marketing & Advertising (1 of 88 (1%)), Telecommunications (1 of 88 (1%)), Government & Nonprofit (3 of 88 (3%)), Energy & Utilities (1 of 88 (1%)), Consumer Services (3 of 88 (3%))
+- **Regions with few wins:** Middle East & Africa (1 of 88 (1%))
 - **Sizes with few wins:** 1-50 (2 of 88 (2%)), 51-200 (1 of 88 (1%)), 5000+ (3 of 88 (3%)), Small Business (1 of 88 (1%)), Large Enterprise (1 of 88 (1%))
+- **Not seen in this sample** (0 case studies, so no conclusion either way): Real Estate & Construction, India
 
 ## 9. How confident is this
 
@@ -293,7 +309,7 @@ All of these are **weak signals** (fewer than 5 case studies across all competit
 - **Inferred industries** (the page never names an industry; category picked from what the company does): 1 of 88: Canva (Zendesk, Software & SaaS). Run with --exclude-inferred to leave them out.
 - **Company size:** known for 45 of 88 (51%) (employee band or the page's size label). Too thin for strong size advice (at least 60% of rows need a known size).
 - **Weak signal** = fewer than 5 case studies. Small groups and 'gaps' can be chance: one more scrape could change them.
-- **How results were grouped:** result types use keyword rules in analysis.py (no AI); problem and trigger themes were named and assigned by Gemini in one cached call, then counted by code.
-  - Theme check found: id 18 (SPOC Automation) used a theme name that is not in the list; id 21 (Sticos) used a theme name that is not in the list; id 28 (Youth on Course) used a theme name that is not in the list; id 29 (3Commas) used a theme name that is not in the list; id 31 (AgriWebb) used a theme name that is not in the list; id 41 (Fresh Technology) used a theme name that is not in the list; id 46 (Living Spaces) used a theme name that is not in the list; id 47 (Mebit) used a theme name that is not in the list; id 50 (Otus) used a theme name that is not in the list; id 55 (Rebag) used a theme name that is not in the list; id 66 (GiveDirectly) used a theme name that is not in the list; id 74 (Perk) used a theme name that is not in the list; id 80 (Serasa Experian) used a theme name that is not in the list; id 81 (Solo by MYOB) used a theme name that is not in the list
+- **How results were grouped:** result types use keyword rules in analysis.py (no AI); problem and trigger themes were named by Gemini, then each case study was put in one theme from that fixed list (the answer format only allows those names), then counted by code. Cached.
+  - Theme check: every case study got exactly one problem and one trigger theme.
 - **Buyer department is almost never 'unknown'** (3 of 88 (3%)): Gemini picks one even when the page only describes a team. Treat it as softer than job title.
-- **Checks on the AI-written text:** every number was compared with the tables and every customer name with the data. Nothing needed correcting. Nothing flagged.
+- **Checks on the AI-written text:** every number was compared with the tables, every customer name with the data, and every piece of advice with the findings of its section. Corrected: 2 advice sentences not backed by the data removed ("Discuss operational bottlenecks with them."; "Treat Middle East & Africa as a weak signal gap not seen in this sample."). Nothing flagged.

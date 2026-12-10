@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ICP Finder — mockup: Results (demo)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="common.js"></script>
+<script src="data.js"></script>
+<style>.tip:hover .tipbox,.tip:focus .tipbox{opacity:1} html{scroll-behavior:smooth} section[id]{scroll-margin-top:5rem}</style>
+</head>
+<body class="bg-slate-50/60 font-sans text-slate-700 antialiased">
+<header class="sticky top-0 z-30 border-b border-slate-200/80 bg-white/90 backdrop-blur">
+  <div class="mx-auto flex h-16 max-w-7xl items-center justify-between gap-4 px-5" id="nav"></div>
+</header>
+
+<div class="mx-auto max-w-7xl px-5 py-8 lg:py-10">
+  <!-- Page header -->
+  <div class="flex flex-wrap items-end justify-between gap-5">
+    <div>
+      <div class="flex items-center gap-2 text-xs font-medium">
+        <span class="rounded-full bg-accent-50 px-2.5 py-1 text-accent-700">Demo</span>
+        <span class="text-slate-500">Saved analysis · no key needed</span></div>
+      <h1 class="mt-3 text-3xl font-semibold tracking-tight text-slate-900 sm:text-4xl" id="title"></h1>
+      <p class="mt-2 text-sm text-slate-500" id="meta"></p>
+    </div>
+    <div class="flex items-center gap-2" id="actions"></div>
+  </div>
+  <div id="notice" class="mt-6"></div>
+
+  <div class="mt-8 grid grid-cols-1 gap-8 lg:grid-cols-[13rem_minmax(0,1fr)]">
+    <!-- Section nav -->
+    <nav class="hidden lg:block" aria-label="Sections">
+      <ul class="sticky top-24 space-y-0.5 text-sm" id="toc"></ul>
+    </nav>
+
+    <main class="min-w-0 space-y-12">
+      <section id="takeaways">
+        <div class="grid gap-4 sm:grid-cols-2 xl:grid-cols-4" id="stats"></div>
+        <div class="mt-4 rounded-xl border border-slate-200 bg-white p-6 shadow-card">
+          <div class="flex items-center justify-between"><h2 class="font-semibold text-slate-900">Key takeaways</h2>
+            <span class="text-xs text-slate-500">Counted by code · worded by AI · every number checked</span></div>
+          <ol class="mt-4 space-y-3" id="summary"></ol>
+        </div>
+      </section>
+
+      <section id="who-win"><h2 class="sec">Who they win</h2><p class="lead">Industries, company sizes and regions of the customers in their case studies.</p>
+        <div class="mt-5 grid gap-4 xl:grid-cols-2" id="win"></div></section>
+      <section id="who-buys"><h2 class="sec">Who buys</h2><p class="lead">The team and seniority of the person quoted in each story.</p>
+        <div class="mt-5 grid gap-4 xl:grid-cols-2" id="buy"></div></section>
+      <section id="why"><h2 class="sec">Why they buy</h2><p class="lead">The problem before, and what made them act. Themes grouped by AI, counted by code.</p>
+        <div class="mt-5 grid gap-4 xl:grid-cols-2" id="why-grid"></div></section>
+      <section id="proof"><h2 class="sec">Proof points</h2><p class="lead">The kinds of results competitors put in front of buyers.</p>
+        <div class="mt-5 grid gap-4 xl:grid-cols-2" id="proof-grid"></div></section>
+      <section id="switch"><h2 class="sec">Switch stories</h2><p class="lead">Customers who moved from you or another competitor. The most useful rows for sales.</p>
+        <div class="mt-5 grid gap-3 md:grid-cols-2 xl:grid-cols-3" id="switch-grid"></div></section>
+      <section id="table"><h2 class="sec">All case studies</h2><p class="lead">Every customer behind the numbers, with a link to the original page.</p>
+        <div class="mt-5 overflow-hidden rounded-xl border border-slate-200 bg-white shadow-card" id="tbl"></div></section>
+      <section id="confidence"><h2 class="sec">How confident is this</h2><p class="lead">What the sample covers, and what it can't tell you.</p>
+        <div class="mt-5 rounded-xl border border-slate-200 bg-white p-6 text-sm leading-relaxed text-slate-600 shadow-card" id="conf"></div></section>
+    </main>
+  </div>
+</div>
+<style>.sec{font-size:1.25rem;font-weight:600;letter-spacing:-.01em;color:#0f172a}.lead{margin-top:.25rem;font-size:.875rem;color:#64748b}</style>
+
+<script>
+const D = window.DEMO;
+const openMenu = new URLSearchParams(location.search).has("menu");
+document.getElementById("nav").innerHTML = logo() + `
+  <div class="flex items-center gap-2">
+    <a href="welcome.html" class="hidden rounded-lg px-3 py-2 text-sm text-slate-600 hover:bg-slate-50 sm:block">New analysis</a>
+  </div>`;
+document.getElementById("title").textContent = `Who ${D.company}'s competitors win`;
+const comps = Object.entries(D.per_competitor).map(([c, n]) => `${c} ${n}`).join(" · ");
+document.getElementById("meta").innerHTML = `${D.n} public case studies · ${comps} · made 9 Dec 2026`;
+
+const dl = [["PDF report", "Ready to print or share"], ["Markdown", "For docs and wikis"], ["Web page (HTML)", "Opens in any browser"], ["Data (CSV)", "Every case study, for Excel"], ["Charts (ZIP)", "PNG + interactive files"]];
+document.getElementById("actions").innerHTML = `
+  <a href="welcome.html" class="h-10 rounded-lg border border-slate-300 bg-white px-4 text-sm font-medium leading-10 text-slate-800 hover:bg-slate-50">Start your own</a>
+  <div class="relative">
+    <button aria-haspopup="menu" aria-expanded="${openMenu}" class="flex h-10 items-center gap-2 rounded-lg bg-accent-600 px-4 text-sm font-medium text-white shadow-sm hover:bg-accent-700">
+      <svg class="h-4 w-4" viewBox="0 0 20 20" fill="currentColor"><path d="M10 3a1 1 0 0 1 1 1v7.6l2.3-2.3a1 1 0 1 1 1.4 1.4l-4 4a1 1 0 0 1-1.4 0l-4-4a1 1 0 1 1 1.4-1.4L9 11.6V4a1 1 0 0 1 1-1ZM4 15a1 1 0 0 1 1 1v1h10v-1a1 1 0 1 1 2 0v2a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-2a1 1 0 0 1 1-1Z"/></svg>
+      Download<svg class="h-4 w-4 opacity-80" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.2 7.2a1 1 0 0 1 1.4 0L10 10.6l3.4-3.4a1 1 0 1 1 1.4 1.4l-4.1 4.1a1 1 0 0 1-1.4 0L5.2 8.6a1 1 0 0 1 0-1.4Z"/></svg></button>
+    <div role="menu" class="${openMenu ? "" : "hidden"} absolute right-0 z-40 mt-2 w-60 rounded-xl border border-slate-200 bg-white p-1.5 shadow-lg">
+      ${dl.map(([t, s]) => `<a role="menuitem" href="#" class="block rounded-lg px-3 py-2 hover:bg-slate-50"><div class="text-sm font-medium text-slate-800">${t}</div><div class="text-xs text-slate-500">${s}</div></a>`).join("")}
+    </div></div>`;
+
+document.getElementById("notice").innerHTML = `
+  <div class="flex items-start gap-3 rounded-xl border border-amber-200 bg-amber-50/70 px-4 py-3 text-sm text-amber-900">
+    <svg class="mt-0.5 h-4 w-4 shrink-0 text-amber-600" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M18 10a8 8 0 1 1-16 0 8 8 0 0 1 16 0Zm-7-4a1 1 0 1 1-2 0 1 1 0 0 1 2 0ZM9 9a1 1 0 0 0 0 2v3a1 1 0 0 0 1 1h1a1 1 0 1 0 0-2v-3a1 1 0 0 0-1-1H9Z"/></svg>
+    <p><b class="font-semibold">ServiceNow was skipped.</b> Its website doesn't allow automated visitors, so we left it alone. Its customers are not in these numbers.</p></div>`;
+
+const toc = [["takeaways", "Key takeaways"], ["who-win", "Who they win"], ["who-buys", "Who buys"], ["why", "Why they buy"], ["proof", "Proof points"], ["switch", "Switch stories"], ["table", "All case studies"], ["confidence", "How confident is this"]];
+document.getElementById("toc").innerHTML = toc.map(([id, t], i) => `<li><a href="#${id}" class="block rounded-md px-3 py-1.5 ${i === 0 ? "bg-white font-medium text-slate-900 shadow-card ring-1 ring-slate-200" : "text-slate-600 hover:text-slate-900"}">${t}</a></li>`).join("");
+
+const topInd = D.industry.rows.find((r) => r.value !== "unknown");
+const stat = (label, value, sub, help) => `<div class="rounded-xl border border-slate-200 bg-white p-5 shadow-card">
+  <div class="text-xs font-medium text-slate-500">${help ? tip(label, help) : label}</div>
+  <div class="mt-2 text-2xl font-semibold tracking-tight text-slate-900">${value}</div>
+  <div class="mt-1 text-xs text-slate-500">${sub}</div></div>`;
+document.getElementById("stats").innerHTML =
+  stat("Case studies analyzed", D.n, "public customer stories") +
+  stat("Competitors read", `3 of ${D.competitors.length}`, "ServiceNow blocked visitors") +
+  stat("Top industry", topInd.value, topInd.label) +
+  stat("Company size known", D.size_known.label.split(" (")[0], `${D.size_known.label.match(/\((.+)\)/)[1]} · too thin for strong size advice`,
+       "Most pages don't say how many employees the customer has. We never guess, so size advice is only 'strong' when 60% of rows have a size.");
+
+document.getElementById("summary").innerHTML = D.summary.map((s, i) => `<li class="flex gap-3 text-[15px] leading-relaxed text-slate-700">
+  <span class="mt-0.5 grid h-6 w-6 shrink-0 place-items-center rounded-full bg-slate-100 text-xs font-semibold text-slate-600">${i + 1}</span><span>${countChips(s)}</span></li>`).join("");
+
+const prose = (k) => `<p class="mt-4 border-t border-slate-100 pt-4 text-sm leading-relaxed text-slate-600">${countChips(D.text[k])}</p>`;
+const weakNote = "Lighter bars with “weak” = fewer than 5 case studies. Grey = the page didn’t say.";
+const gaps = `<div class="mt-1 flex flex-wrap gap-2">${D.gaps.industries.map((g) => `<span class="rounded-full border border-dashed border-slate-300 px-3 py-1 text-xs text-slate-600">${esc(g.value)} <span class="text-slate-400">· ${g.count}</span></span>`).join("")}</div>
+  <p class="mt-3 text-xs text-slate-500">Fewer than 5 wins across all competitors. Weak signals: worth a look, not proof.</p>`;
+document.getElementById("win").innerHTML =
+  card("Industries", bars(D.industry, { max: 12, note: weakNote }) + prose("industries"), { sub: `${D.n} case studies`, cls: "xl:col-span-2" }) +
+  card("Company size", bars(D.size, { max: 10 }) + prose("sizes"), { sub: "employees, or the page's own size tag" }) +
+  card("Regions", bars(D.region) + prose("regions")) +
+  card("Opportunities: industries they rarely win", gaps, { cls: "xl:col-span-2" });
+document.getElementById("buy").innerHTML =
+  card("Department", bars(D.department)) + card("Seniority", bars(D.seniority)) +
+  card("Buyer personas", `<p class="text-sm leading-relaxed text-slate-600">${countChips(D.text.personas)}</p>`, { cls: "xl:col-span-2" });
+document.getElementById("why-grid").innerHTML =
+  card("Problems before", bars(D.problems)) + card("What made them act", bars(D.triggers)) +
+  card("Pain points and triggers", `<p class="text-sm leading-relaxed text-slate-600">${countChips(D.text.pains)}</p>`, { cls: "xl:col-span-2" });
+document.getElementById("proof-grid").innerHTML =
+  card("Result types", bars(D.metrics)) + card("Switched from", bars(D.previous_tool)) +
+  card("How they prove it", `<p class="text-sm leading-relaxed text-slate-600">${countChips(D.text.proof)}</p>`, { cls: "xl:col-span-2" });
+
+const sw = [...D.switch].sort((a, b) => b.from_you - a.from_you).slice(0, 6);
+document.getElementById("switch-grid").innerHTML = sw.map((s) => `
+  <a href="${esc(s.url)}" class="group block rounded-xl border ${s.from_you ? "border-accent-200 ring-1 ring-accent-100" : "border-slate-200"} bg-white p-4 shadow-card hover:border-slate-300">
+    <div class="flex items-start justify-between gap-2"><div class="font-semibold text-slate-900">${esc(s.customer)}</div>
+      ${s.from_you ? `<span class="shrink-0 rounded-full bg-accent-50 px-2 py-0.5 text-[11px] font-medium text-accent-700">Left ${esc(D.company)}</span>` : ""}</div>
+    <div class="mt-2 flex items-center gap-2 text-sm"><span class="text-slate-500">${esc(s.switched_from)}</span>
+      <svg class="h-4 w-4 text-slate-400" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 10a1 1 0 0 1 1-1h9.6l-3.3-3.3a1 1 0 1 1 1.4-1.4l5 5a1 1 0 0 1 0 1.4l-5 5a1 1 0 0 1-1.4-1.4l3.3-3.3H4a1 1 0 0 1-1-1Z"/></svg>
+      <span class="font-medium text-slate-800">${esc(s.won_by)}</span></div>
+    <div class="mt-3 text-xs text-slate-500">${esc(s.industry)} · ${esc(s.size)} · ${esc(s.region)}</div>
+    <div class="mt-3 text-xs font-medium text-accent-600 group-hover:underline">Read the case study ↗</div></a>`).join("") +
+  `<p class="text-xs text-slate-500 md:col-span-2 xl:col-span-3">Showing 6 of ${D.switch.length}. <a href="#" class="font-medium text-accent-600 hover:underline">Show all</a></p>`;
+
+const cols = [["customer_name", "Customer"], ["competitor", "Won by"], ["industry_category", "Industry"], ["size_group", "Size"], ["region", "Region"], ["buyer_job_title", "Buyer"]];
+const unk = (v) => (v === "unknown" || !v ? `<span class="text-slate-400">unknown</span>` : esc(v));
+document.getElementById("tbl").innerHTML = `
+  <div class="flex flex-wrap items-center gap-3 border-b border-slate-200 p-3">
+    <div class="relative min-w-[14rem] flex-1"><svg class="absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-400" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M9 3.5a5.5 5.5 0 1 0 3.4 9.8l3.4 3.4a1 1 0 0 0 1.4-1.4l-3.4-3.4A5.5 5.5 0 0 0 9 3.5ZM5.5 9a3.5 3.5 0 1 1 7 0 3.5 3.5 0 0 1-7 0Z"/></svg>
+      <input placeholder="Search customers, industries, buyers…" class="h-9 w-full rounded-lg border border-slate-300 pl-9 pr-3 text-sm outline-none focus:border-accent-500 focus:ring-4 focus:ring-accent-500/20"></div>
+    <select class="h-9 rounded-lg border border-slate-300 px-3 text-sm text-slate-700"><option>All competitors</option></select>
+  </div>
+  <div class="relative overflow-x-auto"><table class="w-full text-left text-sm">
+    <thead class="bg-slate-50 text-xs font-medium text-slate-500"><tr>${cols.map(([, t]) => `<th class="whitespace-nowrap px-4 py-2.5">${t}</th>`).join("")}<th class="px-4 py-2.5"><span class="sr-only">Link</span></th></tr></thead>
+    <tbody class="divide-y divide-slate-100">${D.rows.slice(0, 8).map((r) => `<tr class="hover:bg-slate-50/70">${cols.map(([k], i) => `<td class="whitespace-nowrap px-4 py-2.5 ${i === 0 ? "font-medium text-slate-900" : "text-slate-600"}">${unk(r[k])}</td>`).join("")}
+      <td class="px-4 py-2.5 text-right"><a href="${esc(r.url)}" class="text-accent-600 hover:underline">Open ↗</a></td></tr>`).join("")}</tbody></table></div>
+  <div class="flex items-center justify-between border-t border-slate-200 px-4 py-2.5 text-xs text-slate-500"><span>Showing 1–8 of ${D.rows.length}</span>
+    <div class="flex gap-1"><button class="rounded-md border border-slate-200 px-2.5 py-1 text-slate-400">Previous</button><button class="rounded-md border border-slate-300 px-2.5 py-1 text-slate-700">Next</button></div></div>`;
+
+document.getElementById("conf").innerHTML = md(D.confidence_md);
+</script>
+</body>
+</html>

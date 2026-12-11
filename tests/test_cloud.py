@@ -20,7 +20,7 @@ import export  # noqa: E402
 import pipeline  # noqa: E402
 import report  # noqa: E402
 
-CLOUD = {"IS_CLOUD": True, "GEMINI_API_KEY": "", "APP_DEFAULT_LIMIT": 10, "APP_MAX_LIMIT": 30,
+CLOUD = {"IS_CLOUD": True, "SHOW_MOVED_PAGE": False, "GEMINI_API_KEY": "", "APP_DEFAULT_LIMIT": 10, "APP_MAX_LIMIT": 30,
          "APP_DEFAULT_SCREEN": 60, "APP_MAX_SCREEN": 150}
 
 
@@ -92,6 +92,22 @@ class CloudAppTest(unittest.TestCase):
         self.assertFalse(at.exception)
         self.assertTrue(any("Gemini API key" in e.value for e in at.error))
         suggest.assert_not_called()
+
+    def test_cloud_shows_moved_page_by_default(self):
+        with mock.patch.multiple(config, **{**CLOUD, "SHOW_MOVED_PAGE": True}):
+            at = self.run_app()
+        self.assertFalse(at.exception)
+        self.assertEqual(at.title[0].value, "Case Study ICP Finder has moved")
+        self.assertEqual(len(at.tabs), 0)                 # nothing else runs
+        self.assertEqual(len(at.sidebar.text_input), 0)   # no key box
+
+    def test_moved_page_flag(self):
+        import importlib
+        for env, want in [({"ICP_CLOUD": "1"}, True), ({"ICP_CLOUD": "1", "ICP_STREAMLIT_FULL": "1"}, False),
+                          ({"ICP_CLOUD": ""}, False)]:
+            with mock.patch.dict("os.environ", env):
+                self.assertEqual(importlib.reload(config).SHOW_MOVED_PAGE, want, env)
+        importlib.reload(config)   # back to the real settings for the other tests
 
     def test_local_opens_on_input(self):
         at = self.run_app()

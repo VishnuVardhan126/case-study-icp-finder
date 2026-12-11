@@ -50,7 +50,7 @@ export function OpportunitiesCard({ d }: { d: Results }) {
     <ul className="flex flex-wrap gap-2">
       {xs.map((x) => (
         <li key={x.value} className="rounded-full border border-dashed border-slate-300 px-3 py-1 text-xs text-slate-700" title={x.label}>
-          {x.value} <span className="tabular-nums text-slate-400">· {x.count}</span>
+          {x.value} <span className="tabular-nums text-slate-600">· {x.count}</span>
         </li>
       ))}
     </ul>
@@ -111,7 +111,7 @@ export function CompetitorsCard({ d }: { d: Results }) {
                           {v.weak && <WeakTag />}
                         </>
                       ) : (
-                        <span className="text-slate-400">not stated</span>
+                        <span className="text-slate-500">not stated</span>
                       )}
                     </dd>
                   </div>
@@ -122,14 +122,14 @@ export function CompetitorsCard({ d }: { d: Results }) {
         ))}
       </div>
       <Card title="Industries by competitor" sub="number of case studies">
-        <div className="overflow-x-auto">
+        <div className="overflow-x-auto rounded-md focus-visible:outline-2 focus-visible:outline-accent-600" tabIndex={0} role="region" aria-label="Industries by competitor (scrolls sideways)">
           <table className="w-full min-w-[30rem] text-sm">
             <thead>
               <tr>
                 <th className="py-2 pr-3 text-left text-xs font-medium text-slate-500">Industry</th>
                 {h.cols.map((c) => (
                   <th key={c} className="px-1 py-2 text-center text-xs font-medium text-slate-500">
-                    {c} <span className="font-normal text-slate-400">({h.col_n[c]})</span>
+                    {c} <span className="font-normal text-slate-500">({h.col_n[c]})</span>
                   </th>
                 ))}
               </tr>
@@ -184,7 +184,7 @@ export function SwitchStories({ d }: { d: Results }) {
               </div>
               <div className="mt-2 flex flex-wrap items-center gap-x-2 text-sm">
                 <span className="text-slate-500">{s.switched_from}</span>
-                <span aria-label="moved to" className="text-slate-400">→</span>
+                <span aria-label="moved to" className="text-slate-500">→</span>
                 <span className="font-medium text-slate-800">{s.won_by}</span>
               </div>
               <div className="mt-3 text-xs text-slate-500">
@@ -208,7 +208,7 @@ export function SwitchStories({ d }: { d: Results }) {
 }
 
 const PAGE = 10;
-const show = (v: string) => (!v || v === "unknown" ? <span className="text-slate-400">unknown</span> : v);
+const show = (v: string) => (!v || v === "unknown" ? <span className="text-slate-500">unknown</span> : v);
 
 /** Item 7: long titles wrap (full text on hover), a "Read story" link per row, cards on phones. */
 export function CaseTable({ rows }: { rows: CaseRow[] }) {

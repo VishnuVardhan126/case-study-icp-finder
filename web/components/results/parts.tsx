@@ -27,7 +27,7 @@ export function Card({
 }
 
 export function WeakTag() {
-  return <span className="ml-1 rounded bg-slate-100 px-1 py-px text-[10px] font-medium uppercase tracking-wide text-slate-500">weak</span>;
+  return <span className="ml-1 rounded bg-slate-100 px-1 py-px text-[10px] font-medium uppercase tracking-wide text-slate-600">weak</span>;
 }
 
 /** Horizontal bars, one hue. "unknown" = grey + italic; weak (< 5 rows) = lighter + the word "weak". */

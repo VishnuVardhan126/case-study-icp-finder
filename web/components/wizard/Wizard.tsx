@@ -14,7 +14,7 @@ const STEPS = ["Your company", "Competitors", "Settings", "Analysis"] as const;
 type Row = { name: string; website: string; reason?: string; reachable?: boolean | null };
 
 const input =
-  "h-10 w-full rounded-lg border border-slate-300 bg-white px-3 text-sm outline-none placeholder:text-slate-400 focus:border-accent-500 focus:ring-4 focus:ring-accent-500/20";
+  "h-10 w-full rounded-lg border border-slate-300 bg-white px-3 text-sm outline-none placeholder:text-slate-500 focus:border-accent-500 focus:ring-4 focus:ring-accent-500/20";
 const primary =
   "inline-flex h-10 items-center justify-center gap-2 rounded-lg bg-accent-600 px-5 text-sm font-medium text-white shadow-sm hover:bg-accent-700 disabled:cursor-not-allowed disabled:opacity-60";
 const secondary =
@@ -360,13 +360,13 @@ export function Wizard() {
             </div>
             <div>
               <label htmlFor={`${id}-web`} className="block text-sm font-medium text-slate-700">
-                Website <span className="font-normal text-slate-400">(optional)</span>
+                Website <span className="font-normal text-slate-500">(optional)</span>
               </label>
               <input id={`${id}-web`} className={`${input} mt-1.5`} value={website} onChange={(e) => setWebsite(e.target.value)} maxLength={200} placeholder="e.g. freshdesk.com" inputMode="url" />
             </div>
             <div>
               <label htmlFor={`${id}-about`} className="block text-sm font-medium text-slate-700">
-                What you sell <span className="font-normal text-slate-400">(optional, helps a lot)</span>
+                What you sell <span className="font-normal text-slate-500">(optional, helps a lot)</span>
               </label>
               <textarea
                 id={`${id}-about`}

@@ -67,7 +67,7 @@ export function ResultsView({ data: d, isDemo = false, canPrint = false }: { dat
           New analysis
         </Link>
       </SiteHeader>
-      <div className="w-full bg-slate-50/60">
+      <main className="w-full bg-slate-50/60">
         <div className="mx-auto max-w-7xl px-5 py-8 lg:py-10">
           {/* Page header */}
           <div className="flex flex-wrap items-end justify-between gap-5">
@@ -124,7 +124,7 @@ export function ResultsView({ data: d, isDemo = false, canPrint = false }: { dat
               </ul>
             </nav>
 
-            <main className="min-w-0 space-y-12">
+            <div className="min-w-0 space-y-12">
               <section id="takeaways" aria-label="Key takeaways">
                 <div className="grid grid-cols-2 gap-3 sm:gap-4 xl:grid-cols-4">
                   <StatCard label="Case studies analyzed" value={d.n} sub="public customer stories" />
@@ -196,7 +196,7 @@ export function ResultsView({ data: d, isDemo = false, canPrint = false }: { dat
                         .slice(0, 6)
                         .map((r) => (
                           <li key={r.value} className="rounded-full bg-slate-100 px-3 py-1 text-xs text-slate-700">
-                            {r.value} <span className="tabular-nums text-slate-400">· {r.count}</span>
+                            {r.value} <span className="tabular-nums text-slate-600">· {r.count}</span>
                           </li>
                         ))}
                     </ul>
@@ -262,10 +262,10 @@ export function ResultsView({ data: d, isDemo = false, canPrint = false }: { dat
                   <Confidence d={d} />
                 </div>
               </section>
-            </main>
+            </div>
           </div>
         </div>
-      </div>
+      </main>
       <SiteFooter />
     </>
   );

@@ -19,6 +19,10 @@ DATA_DIR.mkdir(exist_ok=True)
 # (for testing it locally). Cloud mode: demo first, no browser fallback, smaller runs, and only the
 # visitor's own Gemini key (a key in the environment is ignored there).
 IS_CLOUD = os.getenv("ICP_CLOUD", "").strip() == "1" or ROOT.as_posix().startswith("/mount/src/")
+# The website replaced the online Streamlit app (Phase 8 D): online, app.py only points there.
+# On your own computer the full Streamlit app still runs. ICP_STREAMLIT_FULL=1 brings it back online.
+NEW_SITE_URL = "https://case-study-icp-finder.vercel.app"
+SHOW_MOVED_PAGE = IS_CLOUD and os.getenv("ICP_STREAMLIT_FULL", "").strip() != "1"
 
 # --- Gemini --------------------------------------------------------------
 GEMINI_API_KEY = "" if IS_CLOUD else os.getenv("GEMINI_API_KEY", "").strip()

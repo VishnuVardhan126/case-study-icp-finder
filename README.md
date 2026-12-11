@@ -2,9 +2,9 @@
 
 **Type your company name. Find out which companies buy from your competitors, and why, from the competitors' own public case studies.**
 
-**▶ Live demo: [case-study-icp-finder.streamlit.app](https://case-study-icp-finder-zevtddnqkgqeturasfastc.streamlit.app/)** · opens on a saved example, no sign-up or API key needed. (If it says the app is asleep, click the button to wake it up: it takes about 30 seconds.)
+**▶ Live site: [case-study-icp-finder.vercel.app](https://case-study-icp-finder.vercel.app)** · the [demo report](https://case-study-icp-finder.vercel.app/demo) needs no sign-up and no API key. New analyses run on your own free Gemini key.
 
-![Demo: View demo, then Summary, Charts and Switch stories](docs/demo.gif)
+![The demo report: who Freshdesk's competitors win](docs/screenshots/web-2-results.png)
 
 ---
 
@@ -33,7 +33,7 @@ flowchart LR
 
 1. **Competitors:** Gemini suggests 3–5 competitors. You remove or add some.
 2. **Links:** the tool reads each competitor's `robots.txt` and sitemaps and keeps only customer-story URLs (`/customers/…`, `/case-studies/…`). Blog posts, pricing pages, other languages and listing pages are filtered out, each with a reason.
-3. **Relevant pages:** big competitors sell many products. HubSpot publishes stories about marketing, sales *and* support. So the tool scores pages on keywords from "what you sell" and keeps the best 30 per competitor.
+3. **Relevant pages:** big competitors sell many products. HubSpot publishes stories about marketing, sales *and* support. So the tool scores pages on keywords from "what you sell" and keeps the best ones (30 per competitor in the demo).
 4. **Clean text:** downloads each page politely and keeps the story text, plus the tags and stat boxes at the top of the page ("Enterprise", "Industry: Retail", "~$100K saved").
 5. **Extraction:** Gemini turns each story into fixed fields. If the page doesn't say something, the answer is `unknown`. It never guesses.
 6. **Validation:** code checks everything the AI returned (next sections).
@@ -48,7 +48,7 @@ Freshdesk (help desk software) vs **Zendesk, Intercom, HubSpot and ServiceNow**:
 - **Software & SaaS** companies are the most common customers: **26 of 88 (30%)**, then Financial Services & Fintech 16 of 88 (18%).
 - The buyer is usually in **Support**: **37 of 88 (42%)**, most often at **Manager / Lead** level: 25 of 88 (28%).
 - **Efficiency / automation** is the most common result: **61 of 88 (69%)** of stories.
-- The most common problem before buying: **fragmented systems and silos**, 37 of 88 (42%).
+- The most common problem before buying: **fragmented systems and silos**, 32 of 88 (36%).
 - Company size is stated in only **45 of 88 (51%)** stories, so the report flags size advice as thin.
 
 **4 customers switched away from Freshdesk** to a competitor. These are the warmest leads for a sales team, because the stories explain why they left:
@@ -62,11 +62,32 @@ Freshdesk (help desk software) vs **Zendesk, Intercom, HubSpot and ServiceNow**:
 
 15 more stories show customers moving between the competitors themselves (for example, 7 Intercom customers who left Zendesk).
 
-The full report, charts and data are in the live demo (link at the top) and in [`demo/freshdesk/`](demo/freshdesk/) ([report.md](demo/freshdesk/report.md)).
+The full report, charts and data are in the [live demo](https://case-study-icp-finder.vercel.app/demo) and in [`demo/freshdesk/`](demo/freshdesk/) ([report.md](demo/freshdesk/report.md)).
 
-| Summary | Charts | Switch stories |
-|---|---|---|
-| ![Summary](docs/screenshots/2-summary.png) | ![Charts](docs/screenshots/3-charts.png) | ![Switch stories](docs/screenshots/6-switch-stories.png) |
+| Who they win | Switch stories | New analysis | Phone |
+|---|---|---|---|
+| ![Who they win](docs/screenshots/web-3-who-they-win.png) | ![Switch stories](docs/screenshots/web-4-switch-stories.png) | ![New analysis](docs/screenshots/web-5-new-analysis.png) | ![Phone](docs/screenshots/web-6-phone.png) |
+
+## The website
+
+```mermaid
+flowchart LR
+    U[Browser<br/>your Gemini key stays here] -->|key check| G[Google Gemini]
+    U -->|start a job, key in a header| W[Next.js site<br/>Vercel]
+    U -->|poll progress| A[FastAPI backend<br/>Render, free]
+    A -->|reads public case studies| S[Competitors' websites]
+    A -->|extraction + report text| G
+    A -->|finished results JSON| U
+    U --> I[(Your past analyses<br/>IndexedDB in the browser)]
+```
+
+- **Frontend:** Next.js (App Router, TypeScript, Tailwind) on Vercel. A welcome page with a key check, the demo report, a 4-step wizard (company → competitors → settings → analysis) and saved results.
+- **Backend:** FastAPI on Render's free plan, a thin layer over the same Python pipeline. One job at a time plus a queue of 3. Each job's folder is deleted an hour after it ends.
+- **Your key:** kept in the browser tab only (`sessionStorage`). It is checked with one tiny call straight from the browser to Google, then sent to the backend in a header for each job and dropped when the job ends. It is never saved or logged, and the server has no key of its own.
+- **Your results:** a free server can restart at any time and loses its files, so finished results (and the download files) are saved in your own browser. "Past analyses" are only visible to you.
+- **Checked for:** phones (390 px, no sideways scrolling), keyboard use (a focus ring on every stop) and colour contrast (axe-core: 0 issues on every page).
+
+The original Streamlit app ([`app.py`](app.py)) still runs locally. The old Streamlit Cloud address now only points to the website.
 
 ## How I made the AI trustworthy
 
@@ -104,7 +125,7 @@ Also always on:
 - **Company size is unknown for about half the stories** (45 of 88 known). Many pages simply don't say, and the tool won't guess. Intercom, for example, shows no size tags at all.
 - **Relevance needs reading many pages.** To find the support stories among HubSpot's 428, it has to download and score them all. Oolio, one of the 4 "switched from Freshdesk" stories, is only #259 by date.
 - **Gemini free tier:** a few requests per minute and a daily limit. Long runs can pause; everything is cached, so a re-run continues where it stopped.
-- **Online version:** fewer pages per competitor, no browser fallback for JavaScript-heavy sites, and no PDF for new analyses (the demo has all downloads). Run it locally for full runs.
+- **Online version:** 10 pages per competitor by default (max 30) and up to 150 pages screened, no browser fallback for JavaScript-heavy sites, and the PDF comes from your browser's print (the demo has a ready-made PDF). The free server sleeps when unused, so the first request can take about a minute. Run it locally for full runs.
 
 **Ideas**
 
@@ -114,11 +135,12 @@ Also always on:
 
 ## Tech stack
 
-- **Python 3.13**, **Streamlit** (app), **pandas** (all counting), **Plotly** (charts)
+- **Website:** **Next.js 16** (App Router, TypeScript, Tailwind CSS 4) on **Vercel**; **FastAPI** backend on **Render**
+- **Python 3.13**, **pandas** (all counting), **Plotly** (charts), **Streamlit** (the original local app)
 - **Google Gemini** (free tier, `google-genai` SDK, structured JSON output, temperature 0)
 - **requests + BeautifulSoup + lxml** (sitemaps, links), **trafilatura** (clean story text)
 - **Playwright** (optional: fallback for JavaScript pages, chart PNGs, PDF report)
-- **unittest**: 116 tests, no internet or API key needed
+- **unittest**: 155 tests, no internet or API key needed
 
 ## Run it locally
 
@@ -140,6 +162,13 @@ Optional, for JavaScript-heavy sites, chart PNGs and the PDF report:
 ```bash
 pip install -r requirements-browser.txt
 python -m playwright install chromium
+```
+
+To run the website locally instead (two terminals; Node.js 20+):
+
+```bash
+python -m uvicorn api.main:app --port 8000      # backend
+cd web && npm install && npm run dev           # site on http://localhost:3000 (uses the local backend)
 ```
 
 Each step also runs on its own from the command line, for example `python discover_urls.py zendesk.com`, `python scraper.py zendesk --limit 10`, `python extractor.py zendesk`, `python report.py "Freshdesk" zendesk`.

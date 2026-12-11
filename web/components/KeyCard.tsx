@@ -53,7 +53,7 @@ export function KeyCard() {
               }}
               aria-invalid={state.status === "error"}
               aria-describedby={state.status === "error" ? errorId : `${id}-privacy`}
-              className={`h-11 w-full rounded-lg border px-3.5 pr-10 text-sm outline-none placeholder:text-slate-400 focus:ring-4 ${
+              className={`h-11 w-full rounded-lg border px-3.5 pr-10 text-sm outline-none placeholder:text-slate-500 focus:ring-4 ${
                 state.status === "error"
                   ? "border-red-400 focus:border-red-500 focus:ring-red-500/15"
                   : "border-slate-300 focus:border-accent-500 focus:ring-accent-500/20"
@@ -64,7 +64,7 @@ export function KeyCard() {
               onClick={() => setShow((s) => !s)}
               aria-label={show ? "Hide key" : "Show key"}
               aria-pressed={show}
-              className="absolute right-2.5 top-1/2 -translate-y-1/2 rounded text-slate-400 hover:text-slate-600"
+              className="absolute right-2.5 top-1/2 -translate-y-1/2 rounded text-slate-500 hover:text-slate-600"
             >
               <svg className="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden>
                 <path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z" />
@@ -142,7 +142,7 @@ export function KeyCard() {
         </ol>
       </details>
 
-      <div className="my-5 flex items-center gap-3 text-xs text-slate-400">
+      <div className="my-5 flex items-center gap-3 text-xs text-slate-500">
         <span className="h-px flex-1 bg-slate-200" />
         or
         <span className="h-px flex-1 bg-slate-200" />

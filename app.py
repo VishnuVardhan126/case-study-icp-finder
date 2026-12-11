@@ -24,6 +24,21 @@ import report
 from competitors import suggest_competitors
 
 st.set_page_config(page_title="Case Study ICP Finder", page_icon="🎯", layout="wide")
+
+if config.SHOW_MOVED_PAGE:
+    # Online, the Streamlit app has been replaced by the website: one short page that points there.
+    _, mid, _ = st.columns([1, 2, 1])
+    with mid:
+        st.title("Case Study ICP Finder has moved")
+        st.write("The tool now lives on its own website: same analysis, a cleaner report, "
+                 "and your past analyses saved in your browser.")
+        a, b = st.columns(2)
+        a.link_button("Open the new website", config.NEW_SITE_URL, type="primary", use_container_width=True)
+        b.link_button("See the demo report", config.NEW_SITE_URL + "/demo", use_container_width=True)
+        st.caption("You still need your own free Gemini API key for new analyses. The demo needs none. "
+                   "The code is on [GitHub](https://github.com/VishnuVardhan126/case-study-icp-finder).")
+    st.stop()
+
 st.markdown("""<style>
 .block-container {max-width: 1180px; padding-top: 2.2rem;}
 div[data-testid="stMetricValue"] {font-size: 1.6rem;}
